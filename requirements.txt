@@ -1,0 +1,28 @@
+# Tested with Python 3.13.  pip install -r requirements.txt
+# matplotlib is needed only for figures/; modal and huggingface_hub only for the open-weight model on Modal (mas/modal_oss).
+
+# analysis, tables and tests
+numpy
+scipy
+pytest
+
+# grading of mathematics answers; the grades of the paper were computed with this version (graders/README.md)
+math-verify==0.9.0
+
+# running the experiments through the OpenAI API
+openai
+python-dotenv
+httpx
+
+# fetching problem statements, QA contexts and Codeforces tests (mas/fetch_data.py, graders/tools/fetch_cf_tests.py);
+# aiohttp is the HTTP backend of fsspec
+pyarrow
+fsspec
+aiohttp
+
+# figures only
+matplotlib
+
+# open-weight model on Modal only; the app installs vLLM 0.31.0 in its own image
+modal
+huggingface_hub

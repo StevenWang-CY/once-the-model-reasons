@@ -1,0 +1,323 @@
+{
+ "srcE_pilot_effort": {
+  "G0/E1": {
+   "different_roles_same_run": {
+    "n": 0
+   },
+   "same_role_other_runs": {
+    "n": 20,
+    "p_differ": 0.6,
+    "p_both_wrong": 0.65,
+    "p_diff_wrong_given_both_wrong": 0.615,
+    "p_exactly_one_correct": 0.2
+   },
+   "same_role_same_graph_repeat": {
+    "n": 20,
+    "p_differ": 0.6,
+    "p_both_wrong": 0.65,
+    "p_diff_wrong_given_both_wrong": 0.615,
+    "p_exactly_one_correct": 0.2
+   }
+  },
+  "G0/E2": {
+   "different_roles_same_run": {
+    "n": 0
+   },
+   "same_role_other_runs": {
+    "n": 22,
+    "p_differ": 0.409,
+    "p_both_wrong": 0.273,
+    "p_diff_wrong_given_both_wrong": 0.5,
+    "p_exactly_one_correct": 0.227
+   },
+   "same_role_same_graph_repeat": {
+    "n": 22,
+    "p_differ": 0.409,
+    "p_both_wrong": 0.273,
+    "p_diff_wrong_given_both_wrong": 0.5,
+    "p_exactly_one_correct": 0.227
+   }
+  },
+  "G0/E3": {
+   "different_roles_same_run": {
+    "n": 0
+   },
+   "same_role_other_runs": {
+    "n": 18,
+    "p_differ": 0.389,
+    "p_both_wrong": 0.333,
+    "p_diff_wrong_given_both_wrong": 0.833,
+    "p_exactly_one_correct": 0.111
+   },
+   "same_role_same_graph_repeat": {
+    "n": 18,
+    "p_differ": 0.389,
+    "p_both_wrong": 0.333,
+    "p_diff_wrong_given_both_wrong": 0.833,
+    "p_exactly_one_correct": 0.111
+   }
+  },
+  "G0/E4": {
+   "different_roles_same_run": {
+    "n": 0
+   },
+   "same_role_other_runs": {
+    "n": 23,
+    "p_differ": 0.435,
+    "p_both_wrong": 0.348,
+    "p_diff_wrong_given_both_wrong": 0.75,
+    "p_exactly_one_correct": 0.174
+   },
+   "same_role_same_graph_repeat": {
+    "n": 23,
+    "p_differ": 0.435,
+    "p_both_wrong": 0.348,
+    "p_diff_wrong_given_both_wrong": 0.75,
+    "p_exactly_one_correct": 0.174
+   }
+  },
+  "G0/E5": {
+   "different_roles_same_run": {
+    "n": 0
+   },
+   "same_role_other_runs": {
+    "n": 18,
+    "p_differ": 0.556,
+    "p_both_wrong": 0.444,
+    "p_diff_wrong_given_both_wrong": 0.75,
+    "p_exactly_one_correct": 0.222
+   },
+   "same_role_same_graph_repeat": {
+    "n": 18,
+    "p_differ": 0.556,
+    "p_both_wrong": 0.444,
+    "p_diff_wrong_given_both_wrong": 0.75,
+    "p_exactly_one_correct": 0.222
+   }
+  },
+  "G0/E6": {
+   "different_roles_same_run": {
+    "n": 0
+   },
+   "same_role_other_runs": {
+    "n": 20,
+    "p_differ": 0.45,
+    "p_both_wrong": 0.4,
+    "p_diff_wrong_given_both_wrong": 0.625,
+    "p_exactly_one_correct": 0.2
+   },
+   "same_role_same_graph_repeat": {
+    "n": 20,
+    "p_differ": 0.45,
+    "p_both_wrong": 0.4,
+    "p_diff_wrong_given_both_wrong": 0.625,
+    "p_exactly_one_correct": 0.2
+   }
+  },
+  "G0/E7": {
+   "different_roles_same_run": {
+    "n": 0
+   },
+   "same_role_other_runs": {
+    "n": 15,
+    "p_differ": 0.067,
+    "p_both_wrong": 0.0,
+    "p_diff_wrong_given_both_wrong": null,
+    "p_exactly_one_correct": 0.067
+   },
+   "same_role_same_graph_repeat": {
+    "n": 15,
+    "p_differ": 0.067,
+    "p_both_wrong": 0.0,
+    "p_diff_wrong_given_both_wrong": null,
+    "p_exactly_one_correct": 0.067
+   }
+  },
+  "parallel/E1": {
+   "different_roles_same_run": {
+    "n": 198,
+    "p_differ": 0.657,
+    "p_both_wrong": 0.545,
+    "p_diff_wrong_given_both_wrong": 0.824,
+    "p_exactly_one_correct": 0.187
+   },
+   "same_role_other_runs": {
+    "n": 77,
+    "p_differ": 0.649,
+    "p_both_wrong": 0.545,
+    "p_diff_wrong_given_both_wrong": 0.81,
+    "p_exactly_one_correct": 0.208
+   },
+   "same_role_same_graph_repeat": {
+    "n": 77,
+    "p_differ": 0.649,
+    "p_both_wrong": 0.545,
+    "p_diff_wrong_given_both_wrong": 0.81,
+    "p_exactly_one_correct": 0.208
+   }
+  },
+  "parallel/E2": {
+   "different_roles_same_run": {
+    "n": 231,
+    "p_differ": 0.485,
+    "p_both_wrong": 0.416,
+    "p_diff_wrong_given_both_wrong": 0.677,
+    "p_exactly_one_correct": 0.173
+   },
+   "same_role_other_runs": {
+    "n": 55,
+    "p_differ": 0.345,
+    "p_both_wrong": 0.455,
+    "p_diff_wrong_given_both_wrong": 0.52,
+    "p_exactly_one_correct": 0.091
+   },
+   "same_role_same_graph_repeat": {
+    "n": 55,
+    "p_differ": 0.345,
+    "p_both_wrong": 0.455,
+    "p_diff_wrong_given_both_wrong": 0.52,
+    "p_exactly_one_correct": 0.091
+   }
+  },
+  "parallel/E3": {
+   "different_roles_same_run": {
+    "n": 182,
+    "p_differ": 0.571,
+    "p_both_wrong": 0.478,
+    "p_diff_wrong_given_both_wrong": 0.713,
+    "p_exactly_one_correct": 0.225
+   },
+   "same_role_other_runs": {
+    "n": 53,
+    "p_differ": 0.434,
+    "p_both_wrong": 0.377,
+    "p_diff_wrong_given_both_wrong": 0.6,
+    "p_exactly_one_correct": 0.208
+   },
+   "same_role_same_graph_repeat": {
+    "n": 53,
+    "p_differ": 0.434,
+    "p_both_wrong": 0.377,
+    "p_diff_wrong_given_both_wrong": 0.6,
+    "p_exactly_one_correct": 0.208
+   }
+  },
+  "parallel/E4": {
+   "different_roles_same_run": {
+    "n": 210,
+    "p_differ": 0.419,
+    "p_both_wrong": 0.41,
+    "p_diff_wrong_given_both_wrong": 0.698,
+    "p_exactly_one_correct": 0.124
+   },
+   "same_role_other_runs": {
+    "n": 46,
+    "p_differ": 0.304,
+    "p_both_wrong": 0.217,
+    "p_diff_wrong_given_both_wrong": 0.9,
+    "p_exactly_one_correct": 0.109
+   },
+   "same_role_same_graph_repeat": {
+    "n": 46,
+    "p_differ": 0.304,
+    "p_both_wrong": 0.217,
+    "p_diff_wrong_given_both_wrong": 0.9,
+    "p_exactly_one_correct": 0.109
+   }
+  },
+  "parallel/E5": {
+   "different_roles_same_run": {
+    "n": 187,
+    "p_differ": 0.636,
+    "p_both_wrong": 0.545,
+    "p_diff_wrong_given_both_wrong": 0.794,
+    "p_exactly_one_correct": 0.203
+   },
+   "same_role_other_runs": {
+    "n": 52,
+    "p_differ": 0.654,
+    "p_both_wrong": 0.577,
+    "p_diff_wrong_given_both_wrong": 0.8,
+    "p_exactly_one_correct": 0.173
+   },
+   "same_role_same_graph_repeat": {
+    "n": 52,
+    "p_differ": 0.654,
+    "p_both_wrong": 0.577,
+    "p_diff_wrong_given_both_wrong": 0.8,
+    "p_exactly_one_correct": 0.173
+   }
+  },
+  "parallel/E6": {
+   "different_roles_same_run": {
+    "n": 172,
+    "p_differ": 0.57,
+    "p_both_wrong": 0.512,
+    "p_diff_wrong_given_both_wrong": 0.716,
+    "p_exactly_one_correct": 0.192
+   },
+   "same_role_other_runs": {
+    "n": 38,
+    "p_differ": 0.526,
+    "p_both_wrong": 0.5,
+    "p_diff_wrong_given_both_wrong": 0.789,
+    "p_exactly_one_correct": 0.079
+   },
+   "same_role_same_graph_repeat": {
+    "n": 38,
+    "p_differ": 0.526,
+    "p_both_wrong": 0.5,
+    "p_diff_wrong_given_both_wrong": 0.789,
+    "p_exactly_one_correct": 0.079
+   }
+  },
+  "parallel/E7": {
+   "different_roles_same_run": {
+    "n": 138,
+    "p_differ": 0.275,
+    "p_both_wrong": 0.246,
+    "p_diff_wrong_given_both_wrong": 0.412,
+    "p_exactly_one_correct": 0.116
+   },
+   "same_role_other_runs": {
+    "n": 33,
+    "p_differ": 0.303,
+    "p_both_wrong": 0.394,
+    "p_diff_wrong_given_both_wrong": 0.385,
+    "p_exactly_one_correct": 0.061
+   },
+   "same_role_same_graph_repeat": {
+    "n": 33,
+    "p_differ": 0.303,
+    "p_both_wrong": 0.394,
+    "p_diff_wrong_given_both_wrong": 0.385,
+    "p_exactly_one_correct": 0.061
+   }
+  }
+ },
+ "srcM_pilot_v2_low": {
+  "v2-low/all-graphs": {
+   "different_roles_same_run": {
+    "n": 2391,
+    "p_differ": 0.337,
+    "p_both_wrong": 0.307,
+    "p_diff_wrong_given_both_wrong": 0.636,
+    "p_exactly_one_correct": 0.113
+   },
+   "same_role_other_runs": {
+    "n": 9718,
+    "p_differ": 0.301,
+    "p_both_wrong": 0.238,
+    "p_diff_wrong_given_both_wrong": 0.627,
+    "p_exactly_one_correct": 0.122
+   },
+   "same_role_same_graph_repeat": {
+    "n": 1072,
+    "p_differ": 0.298,
+    "p_both_wrong": 0.249,
+    "p_diff_wrong_given_both_wrong": 0.588,
+    "p_exactly_one_correct": 0.118
+   }
+  }
+ }
+}

@@ -1,0 +1,1223 @@
+{
+ "_doc": [
+  "This copy is the registry of the pilot validation of Section 5 (analysis/active.py, analysis/predict.py and experiments/pilot_validation/). It holds the settings that the validation treats as new settings: every rung of gpt-5-nano on the three tasks, and the rungs of the other models on mathematics and code. Every other analysis reads analysis/jobsets.json.",
+  "Registry of job sets for the analysis. Key = (lever, effort, model, fold); value = ordered list of sources {jobset, filter}.",
+  "Rows are taken from the FIRST source whose outputs/mas_runs/<jobset>/runs.jsonl.gz exists and has completed runs that match the filter and the fold (combine='first_available', default), or from all available sources (combine='union').",
+  "filter: equality on job fields (job[k] == v), e.g. {\"single\": true, \"effort\": \"low\"} or {\"config\": \"E1\"}. The fold filter is implicit.",
+  "levers: topology (8 graphs/group, v2 design), role (role sets x shape; default-V runs are borrowed from the topology entry of the same effort when the role batch does not contain them), sa (single agent x k samples), effort_pilot (configurations of the effort pilot: G0/parallel at a per-node effort map; used for parallel-G0 and as labelled proxies).",
+  "Role-batch field names (role_field_candidates, shape_field_candidates, default/homogeneous markers) are listed under role_conventions; edit them if the runner's job schema differs.",
+  "appendix=true entries are excluded from the analysis (a lever that was not run).",
+  "Source choice: the first source whose GRADED coverage (graded canonical runs / jobs in jobs.jsonl matching the filter and fold) is >= min_coverage; if none qualifies, the source with the highest graded coverage is used and the cell is flagged 'partial'. This keeps a complete older job set (e.g. the samples of the effort pilot) in use while a newer superset (srcSA_nano) is still running.",
+  "gpt-6-luna and gpt-4.1-nano use per-lever, per-fold job sets srcLnone_*/srcLlow_*/srcAnone_* (T, R) and srcSA_<tag> (both folds); fold Q (QA) job sets srcQ_T_*, srcQ_R_*, srcSA_Q*; QA score = answer EM."
+ ],
+ "models": {
+  "nano": "gpt-5-nano-2025-08-07",
+  "luna": "gpt-6-luna",
+  "4.1-nano": "gpt-4.1-nano",
+  "gpt-oss-20b": "gpt-oss-20b"
+ },
+ "role_conventions": {
+  "role_field_candidates": [
+   "role_set",
+   "role_set_id",
+   "roleset",
+   "roles_id"
+  ],
+  "shape_field_candidates": [
+   "shape",
+   "structure"
+  ],
+  "default_ids": [
+   "V2",
+   "V",
+   "v2",
+   "default",
+   "V-default",
+   "v2-V"
+  ],
+  "homogeneous_markers": [
+   "H-A05",
+   "homog",
+   "A05#"
+  ],
+  "default_from_topology": {
+   "chain": "G0",
+   "star": "parallel"
+  }
+ },
+ "entries": [
+  {
+   "lever": "topology",
+   "effort": "minimal",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcT_min_M"
+    },
+    {
+     "jobset": "srcT_min"
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "minimal",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcT_min_C"
+    },
+    {
+     "jobset": "srcT_min"
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "low",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcM_pilot_v2_low"
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "low",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcC_pilot_v2_low"
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "medium",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcT_med_M"
+    },
+    {
+     "jobset": "srcT_med"
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "medium",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcT_med_C"
+    },
+    {
+     "jobset": "srcT_med"
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "high",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcT_high_M"
+    },
+    {
+     "jobset": "srcT_high"
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "high",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcT_high_C"
+    },
+    {
+     "jobset": "srcT_high"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "minimal",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcR_min_M"
+    },
+    {
+     "jobset": "srcR_min"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "minimal",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcR_min_C"
+    },
+    {
+     "jobset": "srcR_min"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "low",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcR_low_M"
+    },
+    {
+     "jobset": "srcR_low"
+    }
+   ],
+   "note": "V2 chain/star borrowed from the v2 low topology job sets (srcM/srcC_pilot_v2_low)"
+  },
+  {
+   "lever": "role",
+   "effort": "low",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcR_low_C"
+    },
+    {
+     "jobset": "srcR_low"
+    }
+   ],
+   "note": "V2 chain/star borrowed from the v2 low topology job sets (srcM/srcC_pilot_v2_low)"
+  },
+  {
+   "lever": "role",
+   "effort": "medium",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcR_med_M"
+    },
+    {
+     "jobset": "srcR_med"
+    }
+   ],
+   "note": "subset: the four contexts of the effort pilot per fold x n in {4,7} = 8 groups per fold; V2 chain/star borrowed from srcT_med_<fold>"
+  },
+  {
+   "lever": "role",
+   "effort": "medium",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcR_med_C"
+    },
+    {
+     "jobset": "srcR_med"
+    }
+   ],
+   "note": "subset: the four contexts of the effort pilot per fold x n in {4,7} = 8 groups per fold; V2 chain/star borrowed from srcT_med_<fold>"
+  },
+  {
+   "lever": "role",
+   "effort": "high",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcR_high_M"
+    },
+    {
+     "jobset": "srcR_high"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "high",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcR_high_C"
+    },
+    {
+     "jobset": "srcR_high"
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "minimal",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_nano",
+     "filter": {
+      "single": true,
+      "effort": "minimal"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "minimal",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_nano",
+     "filter": {
+      "single": true,
+      "effort": "minimal"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "low",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_nano",
+     "filter": {
+      "single": true,
+      "effort": "low"
+     }
+    },
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "single": true,
+      "effort": "low"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "low",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_nano",
+     "filter": {
+      "single": true,
+      "effort": "low"
+     }
+    },
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "single": true,
+      "effort": "low"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "medium",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_nano_med",
+     "filter": {
+      "single": true,
+      "effort": "medium"
+     }
+    },
+    {
+     "jobset": "srcSA_nano",
+     "filter": {
+      "single": true,
+      "effort": "medium"
+     }
+    },
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "single": true,
+      "effort": "medium"
+     }
+    }
+   ],
+   "note": "srcSA_nano_med = medium x8 at a 32k cap on all 17 contexts (the medium samples of the effort pilot and of srcSA_nano used a 16k cap with 20.6% truncation and are fallbacks only)"
+  },
+  {
+   "lever": "sa",
+   "effort": "medium",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_nano_med",
+     "filter": {
+      "single": true,
+      "effort": "medium"
+     }
+    },
+    {
+     "jobset": "srcSA_nano",
+     "filter": {
+      "single": true,
+      "effort": "medium"
+     }
+    },
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "single": true,
+      "effort": "medium"
+     }
+    }
+   ],
+   "note": "srcSA_nano_med = medium x8 at a 32k cap on all 17 contexts (the medium samples of the effort pilot and of srcSA_nano used a 16k cap with 20.6% truncation and are fallbacks only)"
+  },
+  {
+   "lever": "sa",
+   "effort": "high",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_nano_high",
+     "filter": {
+      "single": true,
+      "effort": "high"
+     }
+    },
+    {
+     "jobset": "srcSA_nano",
+     "filter": {
+      "single": true,
+      "effort": "high"
+     }
+    },
+    {
+     "jobset": "srcSA_high",
+     "filter": {
+      "single": true,
+      "effort": "high"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "high",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_nano_high",
+     "filter": {
+      "single": true,
+      "effort": "high"
+     }
+    },
+    {
+     "jobset": "srcSA_nano",
+     "filter": {
+      "single": true,
+      "effort": "high"
+     }
+    },
+    {
+     "jobset": "srcSA_high",
+     "filter": {
+      "single": true,
+      "effort": "high"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "effort_pilot",
+   "effort": "minimal",
+   "label": "E1 all minimal",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "config": "E1"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "effort_pilot",
+   "effort": "minimal",
+   "label": "E1 all minimal",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "config": "E1"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "effort_pilot",
+   "effort": "low",
+   "label": "E2 all low",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "config": "E2"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "effort_pilot",
+   "effort": "low",
+   "label": "E2 all low",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "config": "E2"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "effort_pilot",
+   "effort": "medium",
+   "proxy": "F-medium",
+   "label": "E6 F medium",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "config": "E6"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "effort_pilot",
+   "effort": "medium",
+   "proxy": "F-medium",
+   "label": "E6 F medium",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "config": "E6"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "effort_pilot",
+   "effort": "medium",
+   "proxy": "P-medium",
+   "label": "E7 P medium",
+   "model": "nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "config": "E7"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "effort_pilot",
+   "effort": "medium",
+   "proxy": "P-medium",
+   "label": "E7 P medium",
+   "model": "nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcE_pilot_effort",
+     "filter": {
+      "config": "E7"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "low",
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcT_oss_low_M"
+    }
+   ],
+   "note": "second reasoning model: the four-context subset per fold, served with vLLM"
+  },
+  {
+   "lever": "role",
+   "effort": "low",
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcR_oss_low_M"
+    }
+   ],
+   "note": "V2 chain/star borrowed from srcT_oss_low_M"
+  },
+  {
+   "lever": "sa",
+   "effort": "low",
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_oss_low",
+     "filter": {
+      "single": true,
+      "effort": "low"
+     }
+    }
+   ],
+   "note": "x8 samples per question"
+  },
+  {
+   "lever": "topology",
+   "effort": "low",
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcT_oss_low_C"
+    }
+   ],
+   "note": "second reasoning model: the four-context subset per fold, served with vLLM"
+  },
+  {
+   "lever": "role",
+   "effort": "low",
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcR_oss_low_C"
+    }
+   ],
+   "note": "V2 chain/star borrowed from srcT_oss_low_C"
+  },
+  {
+   "lever": "sa",
+   "effort": "low",
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_oss_low",
+     "filter": {
+      "single": true,
+      "effort": "low"
+     }
+    }
+   ],
+   "note": "x8 samples per question"
+  },
+  {
+   "lever": "topology",
+   "effort": "medium",
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcT_oss_med_M"
+    }
+   ],
+   "note": "second reasoning model: the four-context subset per fold, served with vLLM",
+   "design": "reduced: n4 only; topology 4 graphs (G0, chain, parallel, dense); roles V2 + H-A05 x chain/star"
+  },
+  {
+   "lever": "role",
+   "effort": "medium",
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcR_oss_med_M"
+    }
+   ],
+   "note": "V2 chain/star borrowed from srcT_oss_med_M",
+   "design": "reduced: n4 only; topology 4 graphs (G0, chain, parallel, dense); roles V2 + H-A05 x chain/star"
+  },
+  {
+   "lever": "sa",
+   "effort": "medium",
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_oss_med",
+     "filter": {
+      "single": true,
+      "effort": "medium"
+     }
+    }
+   ],
+   "note": "x8 samples per question, cap 32k"
+  },
+  {
+   "lever": "topology",
+   "effort": "medium",
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcT_oss_med_C"
+    }
+   ],
+   "note": "second reasoning model: the four-context subset per fold, served with vLLM",
+   "design": "reduced: n4 only; topology 4 graphs (G0, chain, parallel, dense); roles V2 + H-A05 x chain/star"
+  },
+  {
+   "lever": "role",
+   "effort": "medium",
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcR_oss_med_C"
+    }
+   ],
+   "note": "V2 chain/star borrowed from srcT_oss_med_C",
+   "design": "reduced: n4 only; topology 4 graphs (G0, chain, parallel, dense); roles V2 + H-A05 x chain/star"
+  },
+  {
+   "lever": "sa",
+   "effort": "medium",
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_oss_med",
+     "filter": {
+      "single": true,
+      "effort": "medium"
+     }
+    }
+   ],
+   "note": "x8 samples per question, cap 32k"
+  },
+  {
+   "lever": "topology",
+   "effort": "high",
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcT_oss_high_M"
+    }
+   ],
+   "note": "second reasoning model: the four-context subset per fold, served with vLLM",
+   "design": "reduced: n4 only; topology 4 graphs (G0, chain, parallel, dense); roles V2 + H-A05 x chain/star"
+  },
+  {
+   "lever": "role",
+   "effort": "high",
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcR_oss_high_M"
+    }
+   ],
+   "note": "V2 chain/star borrowed from srcT_oss_high_M",
+   "design": "reduced: n4 only; topology 4 graphs (G0, chain, parallel, dense); roles V2 + H-A05 x chain/star",
+   "dropped": "the role lever of gpt-oss-20b at high effort was not run",
+   "appendix": true
+  },
+  {
+   "lever": "sa",
+   "effort": "high",
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_oss_high",
+     "filter": {
+      "single": true,
+      "effort": "high"
+     }
+    }
+   ],
+   "note": "x4 samples per question on vLLM, cap 64k; truncated samples re-run at 120k"
+  },
+  {
+   "lever": "topology",
+   "effort": "high",
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcT_oss_high_C"
+    }
+   ],
+   "note": "second reasoning model: the four-context subset per fold, served with vLLM",
+   "design": "reduced: n4 only; topology 4 graphs (G0, chain, parallel, dense); roles V2 + H-A05 x chain/star"
+  },
+  {
+   "lever": "role",
+   "effort": "high",
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcR_oss_high_C"
+    }
+   ],
+   "note": "V2 chain/star borrowed from srcT_oss_high_C",
+   "design": "reduced: n4 only; topology 4 graphs (G0, chain, parallel, dense); roles V2 + H-A05 x chain/star",
+   "dropped": "the role lever of gpt-oss-20b at high effort was not run",
+   "appendix": true
+  },
+  {
+   "lever": "sa",
+   "effort": "high",
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_oss_high",
+     "filter": {
+      "single": true,
+      "effort": "high"
+     }
+    }
+   ],
+   "note": "x4 samples per question on vLLM, cap 64k; truncated samples re-run at 120k"
+  },
+  {
+   "lever": "topology",
+   "effort": "none",
+   "model": "luna",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcLnone_T_M"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "none",
+   "model": "luna",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcLnone_R_M"
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "none",
+   "model": "luna",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_Lnone",
+     "filter": {
+      "single": true,
+      "effort": "none"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "none",
+   "model": "luna",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcLnone_T_C"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "none",
+   "model": "luna",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcLnone_R_C"
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "none",
+   "model": "luna",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_Lnone",
+     "filter": {
+      "single": true,
+      "effort": "none"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "low",
+   "model": "luna",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcLlow_T_M"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "low",
+   "model": "luna",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcLlow_R_M"
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "low",
+   "model": "luna",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_Llow",
+     "filter": {
+      "single": true,
+      "effort": "low"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "low",
+   "model": "luna",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcLlow_T_C"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "low",
+   "model": "luna",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcLlow_R_C"
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "low",
+   "model": "luna",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_Llow",
+     "filter": {
+      "single": true,
+      "effort": "low"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "none",
+   "model": "4.1-nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcAnone_T_M"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "none",
+   "model": "4.1-nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcAnone_R_M"
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "none",
+   "model": "4.1-nano",
+   "fold": "M",
+   "sources": [
+    {
+     "jobset": "srcSA_Anone",
+     "filter": {
+      "single": true,
+      "effort": "none"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "none",
+   "model": "4.1-nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcAnone_T_C"
+    }
+   ]
+  },
+  {
+   "lever": "role",
+   "effort": "none",
+   "model": "4.1-nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcAnone_R_C"
+    }
+   ]
+  },
+  {
+   "lever": "sa",
+   "effort": "none",
+   "model": "4.1-nano",
+   "fold": "C",
+   "sources": [
+    {
+     "jobset": "srcSA_Anone",
+     "filter": {
+      "single": true,
+      "effort": "none"
+     }
+    }
+   ]
+  },
+  {
+   "lever": "topology",
+   "effort": "minimal",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcQ_T_min"
+    }
+   ],
+   "note": "QA fold (secondary domain, outside the Holm family)"
+  },
+  {
+   "lever": "role",
+   "effort": "minimal",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcQ_R_min"
+    }
+   ],
+   "note": "QA fold; V2 chain/star borrowed from srcQ_T_min"
+  },
+  {
+   "lever": "topology",
+   "effort": "low",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcQ_T_low"
+    }
+   ],
+   "note": "QA fold (secondary domain, outside the Holm family)"
+  },
+  {
+   "lever": "role",
+   "effort": "low",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcQ_R_low"
+    }
+   ],
+   "note": "QA fold; V2 chain/star borrowed from srcQ_T_low"
+  },
+  {
+   "lever": "topology",
+   "effort": "medium",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcQ_T_med"
+    }
+   ],
+   "note": "QA fold (secondary domain, outside the Holm family)"
+  },
+  {
+   "lever": "role",
+   "effort": "medium",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcQ_R_med"
+    }
+   ],
+   "note": "QA fold; V2 chain/star borrowed from srcQ_T_med"
+  },
+  {
+   "lever": "topology",
+   "effort": "high",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcQ_T_high"
+    }
+   ],
+   "note": "QA fold (secondary domain, outside the Holm family)"
+  },
+  {
+   "lever": "role",
+   "effort": "high",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcQ_R_high"
+    }
+   ],
+   "note": "QA fold; V2 chain/star borrowed from srcQ_T_high"
+  },
+  {
+   "lever": "sa",
+   "effort": "minimal",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcSA_Qn_min",
+     "filter": {
+      "single": true,
+      "effort": "minimal"
+     }
+    }
+   ],
+   "note": "QA single-agent samples: the single-agent instruction with the sentence-numbered paragraphs that MAS nodes see"
+  },
+  {
+   "lever": "sa",
+   "effort": "low",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcSA_Qn_low",
+     "filter": {
+      "single": true,
+      "effort": "low"
+     }
+    }
+   ],
+   "note": "QA single-agent samples: the single-agent instruction with the sentence-numbered paragraphs that MAS nodes see"
+  },
+  {
+   "lever": "sa",
+   "effort": "medium",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcSA_Qn_med",
+     "filter": {
+      "single": true,
+      "effort": "medium"
+     }
+    }
+   ],
+   "note": "QA single-agent samples: the single-agent instruction with the sentence-numbered paragraphs that MAS nodes see"
+  },
+  {
+   "lever": "sa",
+   "effort": "high",
+   "model": "nano",
+   "fold": "Q",
+   "sources": [
+    {
+     "jobset": "srcSA_Qn_high",
+     "filter": {
+      "single": true,
+      "effort": "high"
+     }
+    }
+   ],
+   "note": "QA single-agent samples: the single-agent instruction with the sentence-numbered paragraphs that MAS nodes see"
+  }
+ ],
+ "min_coverage": 0.95
+}
