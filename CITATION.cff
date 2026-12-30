@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the paper."
+title: "Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting: code, prompts and results"
+type: software
+license: MIT
+repository-code: "https://github.com/StevenWang-CY/once-the-model-reasons"
+authors:
+  - family-names: Wang
+    given-names: Shi
+    affiliation: University of Pennsylvania
+  - family-names: Wang
+    given-names: Chuyue
+    affiliation: University of Pennsylvania
+preferred-citation:
+  type: conference-paper
+  title: "Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting"
+  authors:
+    - family-names: Wang
+      given-names: Shi
+      affiliation: University of Pennsylvania
+    - family-names: Wang
+      given-names: Chuyue
+      affiliation: University of Pennsylvania
+  collection-title: "Proceedings of the 26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)"
+  conference:
+    name: "26th International Conference on Autonomous Agents and Multiagent Systems (AAMAS 2027)"
+    city: Hanoi
+    country: VN
+  publisher:
+    name: IFAAMAS
+  year: 2027

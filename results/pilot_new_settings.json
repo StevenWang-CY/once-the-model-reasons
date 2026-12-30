@@ -1,0 +1,2225 @@
+{
+ "R": 400,
+ "seed": 20261223,
+ "delta": 0.03,
+ "summary": {
+  "m=32 stratified": {
+   "settings": 30,
+   "gains": 0,
+   "ambiguous": 1,
+   "agreement": 0.9626666666666667,
+   "recall": null,
+   "false_alarm": 0.037333333333333336,
+   "false_alarm_clear": 0.030086206896551726,
+   "false_alarm_worst": 0.2475,
+   "mean_p_fail": 0.08437771508834707,
+   "fails": 0.037333333333333336,
+   "share_sure": 0.6074166666666667,
+   "sure_fails": 0.0009603512141583208
+  },
+  "m=32 uniform": {
+   "settings": 30,
+   "gains": 0,
+   "ambiguous": 1,
+   "agreement": 0.945,
+   "recall": null,
+   "false_alarm": 0.05500000000000001,
+   "false_alarm_clear": 0.04879310344827587,
+   "false_alarm_worst": 0.235,
+   "mean_p_fail": 0.08403667829700304,
+   "fails": 0.055,
+   "share_sure": 0.6335833333333334,
+   "sure_fails": 0.001315270288044193
+  },
+  "m=64 stratified": {
+   "settings": 30,
+   "gains": 0,
+   "ambiguous": 1,
+   "agreement": 0.99225,
+   "recall": null,
+   "false_alarm": 0.007750000000000002,
+   "false_alarm_clear": 0.00353448275862069,
+   "false_alarm_worst": 0.13,
+   "mean_p_fail": 0.021843069487802312,
+   "fails": 0.00775,
+   "share_sure": 0.8953333333333333,
+   "sure_fails": 9.307520476545048e-05
+  },
+  "m=64 uniform": {
+   "settings": 30,
+   "gains": 0,
+   "ambiguous": 1,
+   "agreement": 0.98625,
+   "recall": null,
+   "false_alarm": 0.013750000000000004,
+   "false_alarm_clear": 0.008879310344827586,
+   "false_alarm_worst": 0.155,
+   "mean_p_fail": 0.03232382574494876,
+   "fails": 0.01375,
+   "share_sure": 0.8434166666666667,
+   "sure_fails": 0.00029641339788558443
+  }
+ },
+ "settings": [
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.06149553571428571,
+   "ci": [
+    -0.09855552455357143,
+    -0.026237025669642863
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.06149553571428571,
+   "ci": [
+    -0.09855552455357143,
+    -0.026237025669642863
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.06149553571428571,
+   "ci": [
+    -0.09855552455357143,
+    -0.026237025669642863
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.06149553571428571,
+   "ci": [
+    -0.09855552455357143,
+    -0.026237025669642863
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.033203125,
+   "ci": [
+    -0.0703125,
+    0.001953125
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.005,
+   "error": 0.005
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.033203125,
+   "ci": [
+    -0.0703125,
+    0.001953125
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0125,
+   "error": 0.0125
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.033203125,
+   "ci": [
+    -0.0703125,
+    0.001953125
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.033203125,
+   "ci": [
+    -0.0703125,
+    0.001953125
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.0338671875,
+   "ci": [
+    -0.06539453125000001,
+    -0.005428710937500004
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.0338671875,
+   "ci": [
+    -0.06539453125000001,
+    -0.005428710937500004
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.005,
+   "error": 0.005
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.0338671875,
+   "ci": [
+    -0.06539453125000001,
+    -0.005428710937500004
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "M",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.0338671875,
+   "ci": [
+    -0.06539453125000001,
+    -0.005428710937500004
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.03672991071428572,
+   "ci": [
+    -0.0782105189732143,
+    0.0036777343749999996
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.03,
+   "error": 0.03
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.03672991071428572,
+   "ci": [
+    -0.0782105189732143,
+    0.0036777343749999996
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.035,
+   "error": 0.035
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.03672991071428572,
+   "ci": [
+    -0.0782105189732143,
+    0.0036777343749999996
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.03672991071428572,
+   "ci": [
+    -0.0782105189732143,
+    0.0036777343749999996
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.015625,
+   "ci": [
+    -0.05859375,
+    0.02734375
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0375,
+   "error": 0.0375
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.015625,
+   "ci": [
+    -0.05859375,
+    0.02734375
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.15,
+   "error": 0.15
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.015625,
+   "ci": [
+    -0.05859375,
+    0.02734375
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.015625,
+   "ci": [
+    -0.05859375,
+    0.02734375
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.02,
+   "error": 0.02
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.037812500000000006,
+   "ci": [
+    -0.07379296875000001,
+    -0.001288085937500009
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.005,
+   "error": 0.005
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.037812500000000006,
+   "ci": [
+    -0.07379296875000001,
+    -0.001288085937500009
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.015,
+   "error": 0.015
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.037812500000000006,
+   "ci": [
+    -0.07379296875000001,
+    -0.001288085937500009
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "C",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.037812500000000006,
+   "ci": [
+    -0.07379296875000001,
+    -0.001288085937500009
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L2",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.03988560267857143,
+   "ci": [
+    -0.06445556640625,
+    -0.017923758370535732
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.005,
+   "error": 0.005
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L2",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.03988560267857143,
+   "ci": [
+    -0.06445556640625,
+    -0.017923758370535732
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L2",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.03988560267857143,
+   "ci": [
+    -0.06445556640625,
+    -0.017923758370535732
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L2",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.03988560267857143,
+   "ci": [
+    -0.06445556640625,
+    -0.017923758370535732
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.04672154017857143,
+   "ci": [
+    -0.07346575055803571,
+    -0.02248814174107143
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0075,
+   "error": 0.0075
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.04672154017857143,
+   "ci": [
+    -0.07346575055803571,
+    -0.02248814174107143
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.015,
+   "error": 0.015
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.04672154017857143,
+   "ci": [
+    -0.07346575055803571,
+    -0.02248814174107143
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.04672154017857143,
+   "ci": [
+    -0.07346575055803571,
+    -0.02248814174107143
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3p",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.03467075892857144,
+   "ci": [
+    -0.05720438058035714,
+    -0.012952706473214295
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.01,
+   "error": 0.01
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3p",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.03467075892857144,
+   "ci": [
+    -0.05720438058035714,
+    -0.012952706473214295
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0075,
+   "error": 0.0075
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3p",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.03467075892857144,
+   "ci": [
+    -0.05720438058035714,
+    -0.012952706473214295
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3p",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.03467075892857144,
+   "ci": [
+    -0.05720438058035714,
+    -0.012952706473214295
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L4",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.07172154017857144,
+   "ci": [
+    -0.10015080915178572,
+    -0.047046247209821444
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L4",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.07172154017857144,
+   "ci": [
+    -0.10015080915178572,
+    -0.047046247209821444
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L4",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.07172154017857144,
+   "ci": [
+    -0.10015080915178572,
+    -0.047046247209821444
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L4",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.07172154017857144,
+   "ci": [
+    -0.10015080915178572,
+    -0.047046247209821444
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L2",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.02622767857142857,
+   "ci": [
+    -0.059549386160714285,
+    0.0072000558035714216
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.01,
+   "error": 0.01
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L2",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.02622767857142857,
+   "ci": [
+    -0.059549386160714285,
+    0.0072000558035714216
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0425,
+   "error": 0.0425
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L2",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.02622767857142857,
+   "ci": [
+    -0.059549386160714285,
+    0.0072000558035714216
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L2",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.02622767857142857,
+   "ci": [
+    -0.059549386160714285,
+    0.0072000558035714216
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L3",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.07700892857142858,
+   "ci": [
+    -0.12154157366071429,
+    -0.037886439732142875
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L3",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.07700892857142858,
+   "ci": [
+    -0.12154157366071429,
+    -0.037886439732142875
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L3",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.07700892857142858,
+   "ci": [
+    -0.12154157366071429,
+    -0.037886439732142875
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L3",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.07700892857142858,
+   "ci": [
+    -0.12154157366071429,
+    -0.037886439732142875
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.07529017857142857,
+   "ci": [
+    -0.11023646763392857,
+    -0.04274121093750003
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.07529017857142857,
+   "ci": [
+    -0.11023646763392857,
+    -0.04274121093750003
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.07529017857142857,
+   "ci": [
+    -0.11023646763392857,
+    -0.04274121093750003
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.07529017857142857,
+   "ci": [
+    -0.11023646763392857,
+    -0.04274121093750003
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L4",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.06622767857142857,
+   "ci": [
+    -0.11016713169642858,
+    -0.028022600446428583
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L4",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.06622767857142857,
+   "ci": [
+    -0.11016713169642858,
+    -0.028022600446428583
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.005,
+   "error": 0.005
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L4",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.06622767857142857,
+   "ci": [
+    -0.11016713169642858,
+    -0.028022600446428583
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "medium",
+   "rung": "L4",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.06622767857142857,
+   "ci": [
+    -0.11016713169642858,
+    -0.028022600446428583
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.01953125,
+   "ci": [
+    -0.05859375,
+    0.017578125
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0575,
+   "error": 0.0575
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.01953125,
+   "ci": [
+    -0.05859375,
+    0.017578125
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0875,
+   "error": 0.0875
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.01953125,
+   "ci": [
+    -0.05859375,
+    0.017578125
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L2",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.01953125,
+   "ci": [
+    -0.05859375,
+    0.017578125
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0025,
+   "error": 0.0025
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L3",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.072265625,
+   "ci": [
+    -0.119140625,
+    -0.02734375
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0025,
+   "error": 0.0025
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L3",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.072265625,
+   "ci": [
+    -0.119140625,
+    -0.02734375
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0075,
+   "error": 0.0075
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L3",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.072265625,
+   "ci": [
+    -0.119140625,
+    -0.02734375
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L3",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.072265625,
+   "ci": [
+    -0.119140625,
+    -0.02734375
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.0399609375,
+   "ci": [
+    -0.083244140625,
+    0.0023476562499999756
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.02,
+   "error": 0.02
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.0399609375,
+   "ci": [
+    -0.083244140625,
+    0.0023476562499999756
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.02,
+   "error": 0.02
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.0399609375,
+   "ci": [
+    -0.083244140625,
+    0.0023476562499999756
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L3p",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.0399609375,
+   "ci": [
+    -0.083244140625,
+    0.0023476562499999756
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.005,
+   "error": 0.005
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L4",
+   "N": 128,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.08695312499999999,
+   "ci": [
+    -0.133150390625,
+    -0.043591796875000005
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L4",
+   "N": 128,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.08695312499999999,
+   "ci": [
+    -0.133150390625,
+    -0.043591796875000005
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L4",
+   "N": 128,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.08695312499999999,
+   "ci": [
+    -0.133150390625,
+    -0.043591796875000005
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "gpt-oss-20b",
+   "fold": "Q",
+   "effort": "high",
+   "rung": "L4",
+   "N": 128,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.08695312499999999,
+   "ci": [
+    -0.133150390625,
+    -0.043591796875000005
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L2",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": 0.00041852678571428596,
+   "ci": [
+    -0.03263357979910714,
+    0.03298060825892857
+   ],
+   "gain": false,
+   "ambiguous": true,
+   "says_gain": 0.2475,
+   "error": 0.2475
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L2",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": 0.00041852678571428596,
+   "ci": [
+    -0.03263357979910714,
+    0.03298060825892857
+   ],
+   "gain": false,
+   "ambiguous": true,
+   "says_gain": 0.235,
+   "error": 0.235
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L2",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": 0.00041852678571428596,
+   "ci": [
+    -0.03263357979910714,
+    0.03298060825892857
+   ],
+   "gain": false,
+   "ambiguous": true,
+   "says_gain": 0.13,
+   "error": 0.13
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L2",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": 0.00041852678571428596,
+   "ci": [
+    -0.03263357979910714,
+    0.03298060825892857
+   ],
+   "gain": false,
+   "ambiguous": true,
+   "says_gain": 0.155,
+   "error": 0.155
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.03571428571428571,
+   "ci": [
+    -0.06756487165178571,
+    -0.0018690708705357138
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.065,
+   "error": 0.065
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.03571428571428571,
+   "ci": [
+    -0.06756487165178571,
+    -0.0018690708705357138
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.08,
+   "error": 0.08
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.03571428571428571,
+   "ci": [
+    -0.06756487165178571,
+    -0.0018690708705357138
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.03571428571428571,
+   "ci": [
+    -0.06756487165178571,
+    -0.0018690708705357138
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.015,
+   "error": 0.015
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3p",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.039190848214285715,
+   "ci": [
+    -0.06994217354910715,
+    -0.008701520647321449
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.05,
+   "error": 0.05
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3p",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.039190848214285715,
+   "ci": [
+    -0.06994217354910715,
+    -0.008701520647321449
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.035,
+   "error": 0.035
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3p",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.039190848214285715,
+   "ci": [
+    -0.06994217354910715,
+    -0.008701520647321449
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3p",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.039190848214285715,
+   "ci": [
+    -0.06994217354910715,
+    -0.008701520647321449
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0125,
+   "error": 0.0125
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L4",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.02630022321428571,
+   "ci": [
+    -0.058403250558035705,
+    0.00580189732142852
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0975,
+   "error": 0.0975
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L4",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.02630022321428571,
+   "ci": [
+    -0.058403250558035705,
+    0.00580189732142852
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.105,
+   "error": 0.105
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L4",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.02630022321428571,
+   "ci": [
+    -0.058403250558035705,
+    0.00580189732142852
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0125,
+   "error": 0.0125
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L4",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.02630022321428571,
+   "ci": [
+    -0.058403250558035705,
+    0.00580189732142852
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0175,
+   "error": 0.0175
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L2",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.005343191964285714,
+   "ci": [
+    -0.023486328124999997,
+    0.012277832031249996
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.05,
+   "error": 0.05
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L2",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.005343191964285714,
+   "ci": [
+    -0.023486328124999997,
+    0.012277832031249996
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.1175,
+   "error": 0.1175
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L2",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.005343191964285714,
+   "ci": [
+    -0.023486328124999997,
+    0.012277832031249996
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0025,
+   "error": 0.0025
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L2",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.005343191964285714,
+   "ci": [
+    -0.023486328124999997,
+    0.012277832031249996
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.015,
+   "error": 0.015
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.03756975446428572,
+   "ci": [
+    -0.06757812499999999,
+    -0.008412388392857142
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0325,
+   "error": 0.0325
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.03756975446428572,
+   "ci": [
+    -0.06757812499999999,
+    -0.008412388392857142
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.065,
+   "error": 0.065
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.03756975446428572,
+   "ci": [
+    -0.06757812499999999,
+    -0.008412388392857142
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.03756975446428572,
+   "ci": [
+    -0.06757812499999999,
+    -0.008412388392857142
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.005,
+   "error": 0.005
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3p",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.01989397321428571,
+   "ci": [
+    -0.04574832589285715,
+    0.0044257812499999835
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.04,
+   "error": 0.04
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3p",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.01989397321428571,
+   "ci": [
+    -0.04574832589285715,
+    0.0044257812499999835
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0675,
+   "error": 0.0675
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3p",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.01989397321428571,
+   "ci": [
+    -0.04574832589285715,
+    0.0044257812499999835
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L3p",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.01989397321428571,
+   "ci": [
+    -0.04574832589285715,
+    0.0044257812499999835
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.015,
+   "error": 0.015
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L4",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.03272600446428571,
+   "ci": [
+    -0.060154506138392856,
+    -0.00756250000000001
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0225,
+   "error": 0.0225
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L4",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.03272600446428571,
+   "ci": [
+    -0.060154506138392856,
+    -0.00756250000000001
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.025,
+   "error": 0.025
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L4",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.03272600446428571,
+   "ci": [
+    -0.060154506138392856,
+    -0.00756250000000001
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "luna",
+   "fold": "Q",
+   "effort": "low",
+   "rung": "L4",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.03272600446428571,
+   "ci": [
+    -0.060154506138392856,
+    -0.00756250000000001
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0,
+   "error": 0.0
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L2",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.008775111607142859,
+   "ci": [
+    -0.03941685267857143,
+    0.020818568638392838
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.1125,
+   "error": 0.1125
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L2",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.008775111607142859,
+   "ci": [
+    -0.03941685267857143,
+    0.020818568638392838
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.2025,
+   "error": 0.2025
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L2",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.008775111607142859,
+   "ci": [
+    -0.03941685267857143,
+    0.020818568638392838
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0525,
+   "error": 0.0525
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L2",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.008775111607142859,
+   "ci": [
+    -0.03941685267857143,
+    0.020818568638392838
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.09,
+   "error": 0.09
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.02537667410714286,
+   "ci": [
+    -0.0601025390625,
+    0.0078009905133928446
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.1,
+   "error": 0.1
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.02537667410714286,
+   "ci": [
+    -0.0601025390625,
+    0.0078009905133928446
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.1325,
+   "error": 0.1325
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.02537667410714286,
+   "ci": [
+    -0.0601025390625,
+    0.0078009905133928446
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0175,
+   "error": 0.0175
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.02537667410714286,
+   "ci": [
+    -0.0601025390625,
+    0.0078009905133928446
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.025,
+   "error": 0.025
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3p",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.033169642857142856,
+   "ci": [
+    -0.06211739676339286,
+    -0.005204729352678595
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.05,
+   "error": 0.05
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3p",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.033169642857142856,
+   "ci": [
+    -0.06211739676339286,
+    -0.005204729352678595
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0825,
+   "error": 0.0825
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3p",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.033169642857142856,
+   "ci": [
+    -0.06211739676339286,
+    -0.005204729352678595
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0025,
+   "error": 0.0025
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L3p",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.033169642857142856,
+   "ci": [
+    -0.06211739676339286,
+    -0.005204729352678595
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.005,
+   "error": 0.005
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L4",
+   "N": 256,
+   "m": 32,
+   "pilot": "stratified",
+   "delta": -0.03506417410714286,
+   "ci": [
+    -0.07131598772321429,
+    -0.0010033482142857374
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.0625,
+   "error": 0.0625
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L4",
+   "N": 256,
+   "m": 32,
+   "pilot": "uniform",
+   "delta": -0.03506417410714286,
+   "ci": [
+    -0.07131598772321429,
+    -0.0010033482142857374
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.1,
+   "error": 0.1
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L4",
+   "N": 256,
+   "m": 64,
+   "pilot": "stratified",
+   "delta": -0.03506417410714286,
+   "ci": [
+    -0.07131598772321429,
+    -0.0010033482142857374
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.015,
+   "error": 0.015
+  },
+  {
+   "model": "4.1-nano",
+   "fold": "Q",
+   "effort": "none",
+   "rung": "L4",
+   "N": 256,
+   "m": 64,
+   "pilot": "uniform",
+   "delta": -0.03506417410714286,
+   "ci": [
+    -0.07131598772321429,
+    -0.0010033482142857374
+   ],
+   "gain": false,
+   "ambiguous": false,
+   "says_gain": 0.03,
+   "error": 0.03
+  }
+ ]
+}

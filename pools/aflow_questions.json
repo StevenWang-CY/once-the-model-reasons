@@ -1,0 +1,2293 @@
+{
+"seed": 20261120,
+"pool": "qa_reserve_label",
+"questions_excluded": 960,
+"job_sets_excluded": 189,
+"sha256": "b6b507448b7d8516c4cdde5fdb8a7228fc244adbda4dd8bf8d3942e81ce863ea",
+"stored_test": [
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a74a70355429979e28829e2",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a74b94055429929fddd84d4",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a78cc5055429974737f789c",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7b5c6e5542992d025e6823",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7b70715542997c3ec9717c",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7cb7b15542990527d5550b",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a80bdbe5542992bc0c4a808",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a83a663554299123d8c2184",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a84a23f5542991dd0999d51",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a851dfc5542997175ce1f8a",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a85388f5542997b5ce3ffcd",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a88b8255542993e715ac07e",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8ba8945542997f31a41d9e",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8cb6e0554299653c1aa0f7",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab1d2ed554299722f9b4c8a",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab29772554299449642c917",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab3f7d5554299753aec5a08",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab66c7655429954757d32a4",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab81dc05542995dae37ea46",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab8769655429916710eb064",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab9d1d055429970cfb8ebbd",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abcf867554299114383a1a5",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abf2f0a5542990832d3a13d",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac2794355429963665199d0",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac55c3e5542993e66e82347",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adc267d5542994650320c92",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adc2c9355429947ff173904",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5add3bb75542997545bbbcd5",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adeeb075542995ec70e8f44",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adff35555429925eb1afb79",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae27ef55542992decbdcd2e",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae6414955429929b0807b08",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7144055542994082a3e723",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a74fd185542996c70cfae68",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a773b1d55429972597f14b1",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a77c4575542997042120b29",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7e811055429949594199e7",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8087355542992bc0c4a753",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8453d955429933447460dd",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a887540554299206df2b27c",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a89f83f55429970aeb701c4",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8b078555429971feec4623",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab2e4a45542992953946897",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab2f7535542991669774161",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab44cfc5542991779162c5f",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab507bf5542990594ba9ce0",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab54c8c5542997d4ad1f0ed",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab5bd17554299494045f04d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab7c84655429928e1fe38dc",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab9943755429970cfb8eb4d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abcc81f55429959677d6ade",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abeb9935542994516f45403",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abf0cc75542993fe9a41dcb",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac166ae5542994d76dcce12",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac3e5685542997ea680c988",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac4f07f5542996feb3fe98d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5addb5825542997545bbbdb5",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ade984b554299728e26c754",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adec74e5542995534e8c70c",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adee88555429975fa854fb6",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adfae93554299603e418362",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae004d555429925eb1afbe4",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae474d95542995dadf24340",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae5269d5542993aec5ec163",
+"t_context": "comparison"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__117515_61952",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__121505_630117",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__131278_29360",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__131828_73786",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__136633_44760",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__141868_471853",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__152899_68900",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__153004_55098",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__153026_366974",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__275076_849321",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__312861_68172",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__323282_79175",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__35466_92121",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__3648_20314",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__375699_10038",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__382303_14948",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__478519_79070",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__485481_79705",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__499621_92189",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__528481_37939",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__553369_872",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__573225_45142",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__625331_263710",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__638478_377891",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__64493_53116",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__645266_2025",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__667249_59154",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__70611_378383",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__721518_533616",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__72988_69322",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__90742_134827",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__92918_62145",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__10879_10446_10422",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__144885_65293_48285",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__154117_153005_80209",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__161436_74189_12463",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__233275_269981_787896",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__26417_449353_4077",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__295226_224131_462963",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__38547_604325_1940",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__545090_456507_80609",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__639484_10446_20649",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__659370_632690_71411",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__68160_83359_90453",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__698_669_84004",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__92903_53576_34644",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__93298_26424_581618",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop2__337255_77508_83343",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__1266_41881_375457_49140",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__145444_84360_334118_21414",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__233309_727246_158589_62462",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__297997_164954_6975_6892",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__32903_103178_799_919",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__404363_705261_41881_9427",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__45467_221169_833580_61459",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__579907_415728_50519_27211",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__62606_84660_56765_148411",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__690687_301282_65293_48285",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__758879_7258_65293_48285",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop2__72459_31688_31714_59921",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__144373_362455_28338_160498",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__197577_608613_54405_4107",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__31642_754527_577372_20507",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__405751_4520_37620_47790",
+"t_context": "3hop+4hop"
+}
+],
+"new_test": [
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a886be755429938390d3f50",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7bcc3e554299294a54aae5",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7c6dfb55429935c91b51a4",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8b8fd05542995d1e6f13f4",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab2016d554299340b52546a",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7b44625542992d025e67cf",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae63c0455429908198fa52c",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abe38cd5542993f32c2a096",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abf23a65542997ec76fd3d7",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a754b1455429916b01642e5",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7b39065542995eb53be8cf",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac308a25542990b17b154f8",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac080d4554299294b219008",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac2a695554299657fa29001",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7913e855429907847277a6",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8eca375542995a26add525",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae5d2565542993aec5ec1da",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adfe40755429925eb1afafd",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abe4ae25542991f66106127",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a777be155429949eeb29e61",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ade700a5542997c77adee2b",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac1e33b554299636651992a",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ade003a5542997dc7907116",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8f260355429918e830d1a9",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae13d375542997b2ef7d152",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abe55cd55429976d4830aee",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab61829554299488d4d9aac",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7c28005542996dd594b8a3",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abdede155429976d4830a27",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae355355542992e3233c382",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a85d4f75542997175ce2053",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abfdf5e5542997d642958f9",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abee7a75542993fe9a41d90",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a752bff5542996c70cfaea2",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab8145055429916710eafdf",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae240b6554299492dc91be9",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae3a9545542992f92d8232b",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae32f2d55429928c4239658",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab70ea65542993667793f1d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae1141f5542997b2ef7d0d4",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8bb1c95542996e8ac889df",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7ca46f55429935c91b527d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a733f2e5542992359bc32af",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7e3ba45542997cc2c47535",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7733725542993735360215",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae05a2455429945ae95933c",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab730095542993667793f78",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab7df3b5542993667794029",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adcfdbe5542992c1e3a24e9",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7cffd055429907fabef0a0",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae05775554299603e4183fe",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab862df5542990e739ec8dc",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a78e99d554299029c4b5edc",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae243ac5542996483e64949",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae1353c55429901ffe4ade8",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abfe21b5542997ec76fd468",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5add64205542992ae4cec543",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7d75745542997cc2c47457",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab5ce8b554299488d4d9a33",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7a7c415542990783324f5e",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8f7aeb5542992414482add",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae1931c554299234fd0429a",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adc3e49554299438c868d8d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a82727755429940e5e1a8b0",
+"t_context": "comparison"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__35817_49333",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__543787_114112",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__230561_62671",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__212964_54749",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__150711_15815",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__781567_10038",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__65570_28685",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__800015_60675",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__530433_333904",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__666628_60943",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__699366_50788",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__65149_68376",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__49322_85807",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__483536_36839",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__14922_15014",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__92155_11179",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__614608_565667",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__234647_737459",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__558308_134798",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__129712_777968",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__128784_351187",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__23139_23142",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__365241_754472",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__436792_59201",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__467016_21587",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__49315_787704",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__65430_69931",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__421511_748934",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__58256_96305",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__185637_92217",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__11167_11227",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__549360_37939",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__57679_587553_527472",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__314507_763924_573834",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__414890_836933_77861",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__481477_23998_24055",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__81865_106790_64745",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__32903_103178_162423",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__553668_729377_238895",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__821692_74047_576905",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__106091_81195_67444",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__312602_629330_49503",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__130739_587553_527472",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__129482_66618_440465",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__257997_104557_713063",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__295682_164954_75527",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__299857_69818_158813",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__247266_8995_63893",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__47209_83359_48661_15069",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__145532_362455_28338_160498",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__164419_608613_89818_4107",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__366739_106790_158589_62462",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__395694_464592_374130_183289",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__349594_344284_86983_516763",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__632232_164954_6975_49087",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__414353_419859_14750_86234",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__659125_39490_764770_67374",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__750545_46089_61674_1952",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__749370_715233_91861_124556",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__131024_74386_444296_179769",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__703974_789671_744084_24137",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop2__725032_81195_91861_124556",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__28235_74795_84660_42360",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__15118_31258_43153_32993",
+"t_context": "3hop+4hop"
+}
+],
+"search": [
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a906e335542995b442420af",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8db156554299068b959daf",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab426525542991751b4d6a0",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a81c1a05542990a1d231e94",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7e722355429949594199bd",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7d20eb554299452d57bb0c",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac273445542990b17b1539b",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a839e665542992ef85e2331",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7ec9c055429930675135df",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab833da55429919ba4e2262",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab53505554299637185c509",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae377245542992e3233c409",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae3fea95542995dadf242a2",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a762bb0554299109176e69d",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a828ebb55429940e5e1a8f6",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a89a2e9554299669944a55b",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae11d9455429901ffe4ada0",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae432655542996836b02c4c",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8e0a385542995085b373a4",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8c5dc45542996e8ac88a81",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8592cc5542992a431d1b2b",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac5629d5542993e66e823cb",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac3a356554299391541385c",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abbdd16554299642a094b70",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab61817554299488d4d9aab",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7226a755429971e9dc92f7",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab8aaa855429919ba4e2350",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a76ab155542993735360145",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac40cbf5542997ea680c9bd",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab5037d5542991779162d4e",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a76ffde5542994aec3b71b5",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7d004555429907fabef0a2",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8cd93c55429941ae14df11",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7145155542994082a3e734",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae71aef554299572ea546e1",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a74de705542993748c89714",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8503555542994c784ddad2",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7e94c65542994959419a12",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab8a32c55429919ba4e233e",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a820ab1554299676cceb1fb",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae089405542993d6555eba8",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abc089a55429965836003f3",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac3119d554299741d48a1a6",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8c4ca95542996e8ac88a56",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae2618b5542992decbdccdd",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adfa57055429942ec259acf",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a86642355429960ec39b68a",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a846a775542996488c2e53f",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac4b81d554299076e296de0",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac4da9f5542996feb3fe950",
+"t_context": "bridge"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ade98685542992fa25da7d7",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a72318655429971e9dc9346",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a74afde5542996c70cfadae",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abe3e5055429976d4830aa0",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a71398b5542994082a3e69e",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7e06365542995f4f402396",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac4bcbc554299076e296dee",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adc4fb45542996e685252fb",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adf9c175542992d7e9f93b7",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adfab5f554299025d62a330",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abd01fd554299114383a1cc",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8f2d9055429918e830d1c0",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab2d0f3554299545a2cfaa2",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7fd5f05542992e7d278dc0",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8861a155429938390d3f30",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac13e9a5542994ab5c67cc7",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab3f88e554299753aec5a0d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a79cfa9554299029c4b5f72",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abed8e55542994516f45455",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7ba657554299294a54aa5d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a85aed65542992a431d1b7e",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac1c8075542994ab5c67e17",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae43aa055429970de88d923",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab3e9275542992ade7c6ee0",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a86de685542996432c571fb",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab7e0675542992aa3b8c86b",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae355045542992f92d82286",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab9e3d25542994dbf019889",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a735ccf55429901807daffd",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8333c955429966c78a6b4e",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae235455542992decbdcc5f",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae49c3e55429970de88d9db",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac0d549554299294b219022",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac525af5542994611c8b3d3",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae1f1bc5542994d89d5b2da",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a77996b5542992a6e59df18",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab664a55542995eadeeffb9",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a755ff85542996c70cfaee8",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abbb4185542992ccd8e7f75",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ac3b57a554299204fd21e10",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5adc4f165542996e685252f8",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a8aa3f15542992d82986f3d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a77a8365542995d83181250",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab35dae55429976abd1bc9f",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a7fec375542994857a76853",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5a81baa55542995ce29dcc5d",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae52c2155429908b632653b",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5abec3c45542994516f45428",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ae09f5c5542993d6555ebc6",
+"t_context": "comparison"
+},
+{
+"benchmark": "hotpotqa",
+"item_id": "hotpot/train/5ab9149d5542991b5579f0e6",
+"t_context": "comparison"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__468328_34197",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__92343_63489",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__304893_377891",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__714327_699691",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__200704_378383",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__89354_70983",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__161955_599261",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__389828_44191",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__700212_124425",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__10253_65518",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__349542_185321",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__226102_70625",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__226148_759679",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__686534_541630",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__614608_131909",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__301369_835542",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__146567_33141",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__168198_24352",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__542524_5228",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__206425_55578",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__177029_78497",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__344450_160798",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__174471_160012",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__505469_333904",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__130729_81010",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__130364_45142",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__128534_561893",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__108254_235015",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__65069_90450",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__97238_154727",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__77119_261307",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__128895_54659",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__70389_13787",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__105444_91789",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__813452_42548",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__107701_598257",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__220498_36839",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__313926_22238",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__393585_50751",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__378822_217649",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__92405_64652",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__224855_47348",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__675122_31296",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__38754_25111",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__397654_25111",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__425022_71986",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__299614_748934",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__326799_278127",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__636542_2630",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/2hop__130490_555599",
+"t_context": "2hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__88885_229859_5303",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__75023_58494_90941",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__75408_46321_43712",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__498834_687783_377423",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__475407_159891_86976",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__236471_559792_25082",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__105813_62641_85523",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__386632_291186_4303",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop2__57478_51280_242202",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__318147_652332_69397",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop2__64137_77886_69951",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__737740_336227_126099",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__144079_84467_65406",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__533980_377850_78659",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__144455_6975_6892",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__161080_158722_76674",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__92902_817326_70752",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__456825_738926_127068",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__159068_84298_53741",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop2__137078_34135_35312",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__107676_145979_82523",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__382240_434040_93752",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop2__35882_18393_54090",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__161946_29217_759627",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/3hop1__161080_639509_644660",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__395694_464592_374130_159613",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__204168_9522_28235_22384",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__822796_608613_54405_4107",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__188052_32223_21987_831253",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__655498_805015_475503_32631",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__14045_93667_695397_74345",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__132458_84360_334118_41330",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__155787_497059_158847_784871",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__31642_754527_220881_20507",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__566317_578030_177838_41384",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__228811_344284_86983_516763",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__161512_10079_503957_720028",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__187479_301282_65293_48285",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__695568_769559_129926_718885",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop2__101072_81195_91861_124556",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__205937_144938_83779_69861",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop2__160763_5537_91861_124556",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__3152_3356_32417_24628",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__38130_8966_31714_52260",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__204168_9522_41885_126049",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__698_669_158722_53191",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__703974_789671_773286_24137",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop2__724536_810753_75897_36009",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop1__89787_28719_86983_516763",
+"t_context": "3hop+4hop"
+},
+{
+"benchmark": "musique",
+"item_id": "musique/train/4hop3__756618_691163_306302_65370",
+"t_context": "3hop+4hop"
+}
+]
+}

@@ -1,0 +1,7145 @@
+{
+"source": "https://codeforces.com/api/contest.list?gym=false (fetched 2026-10-09)",
+"contests": {
+"1": {
+"start": "2010-02-19",
+"name": "Codeforces Beta Round 1"
+},
+"2": {
+"start": "2010-02-25",
+"name": "Codeforces Beta Round 2"
+},
+"3": {
+"start": "2010-03-07",
+"name": "Codeforces Beta Round 3"
+},
+"4": {
+"start": "2010-03-12",
+"name": "Codeforces Beta Round 4 (Div. 2 Only)"
+},
+"5": {
+"start": "2010-03-20",
+"name": "Codeforces Beta Round 5"
+},
+"6": {
+"start": "2010-03-27",
+"name": "Codeforces Beta Round 6 (Div. 2 Only)"
+},
+"8": {
+"start": "2010-04-08",
+"name": "Codeforces Beta Round 8"
+},
+"9": {
+"start": "2010-04-11",
+"name": "Codeforces Beta Round 9 (Div. 2 Only)"
+},
+"10": {
+"start": "2010-04-15",
+"name": "Codeforces Beta Round 10"
+},
+"11": {
+"start": "2010-04-26",
+"name": "Codeforces Beta Round 11"
+},
+"12": {
+"start": "2010-04-29",
+"name": "Codeforces Beta Round 12 (Div 2 Only)"
+},
+"13": {
+"start": "2010-05-06",
+"name": "Codeforces Beta Round 13"
+},
+"14": {
+"start": "2010-05-19",
+"name": "Codeforces Beta Round 14 (Div. 2)"
+},
+"15": {
+"start": "2010-05-29",
+"name": "Codeforces Beta Round 15"
+},
+"16": {
+"start": "2010-06-03",
+"name": "Codeforces Beta Round 16 (Div. 2 Only)"
+},
+"17": {
+"start": "2010-06-10",
+"name": "Codeforces Beta Round 17"
+},
+"18": {
+"start": "2010-06-16",
+"name": "Codeforces Beta Round 18 (Div. 2 Only)"
+},
+"19": {
+"start": "2010-06-24",
+"name": "Codeforces Beta Round 19"
+},
+"20": {
+"start": "2010-06-18",
+"name": "Codeforces Alpha Round 20 (Codeforces format)"
+},
+"21": {
+"start": "2010-06-28",
+"name": "Codeforces Alpha Round 21 (Codeforces format)"
+},
+"22": {
+"start": "2010-06-29",
+"name": "Codeforces Beta Round 22 (Div. 2 Only)"
+},
+"23": {
+"start": "2010-07-09",
+"name": "Codeforces Beta Round 23"
+},
+"24": {
+"start": "2010-07-26",
+"name": "Codeforces Beta Round 24"
+},
+"25": {
+"start": "2010-08-02",
+"name": "Codeforces Beta Round 25 (Div. 2 Only)"
+},
+"26": {
+"start": "2010-08-16",
+"name": "Codeforces Beta Round 26 (Codeforces format)"
+},
+"27": {
+"start": "2010-09-10",
+"name": "Codeforces Beta Round 27 (Codeforces format, Div. 2)"
+},
+"28": {
+"start": "2010-09-17",
+"name": "Codeforces Beta Round 28 (Codeforces format)"
+},
+"29": {
+"start": "2010-09-20",
+"name": "Codeforces Beta Round 29 (Div. 2, Codeforces format)"
+},
+"30": {
+"start": "2010-09-24",
+"name": "Codeforces Beta Round 30 (Codeforces format)"
+},
+"31": {
+"start": "2010-09-27",
+"name": "Codeforces Beta Round 31 (Div. 2, Codeforces format)"
+},
+"32": {
+"start": "2010-10-02",
+"name": "Codeforces Beta Round 32 (Div. 2, Codeforces format)"
+},
+"33": {
+"start": "2010-10-07",
+"name": "Codeforces Beta Round 33 (Codeforces format)"
+},
+"34": {
+"start": "2010-10-11",
+"name": "Codeforces Beta Round 34 (Div. 2)"
+},
+"35": {
+"start": "2010-10-19",
+"name": "Codeforces Beta Round 35 (Div. 2)"
+},
+"36": {
+"start": "2010-10-19",
+"name": "Codeforces Beta Round 36"
+},
+"37": {
+"start": "2010-10-25",
+"name": "Codeforces Beta Round 37"
+},
+"38": {
+"start": "2010-10-30",
+"name": "School Personal Contest #1 (Winter Computer School 2010/11) - Codeforces Beta Round 38 (ACM-ICPC Rules)"
+},
+"39": {
+"start": "2010-10-24",
+"name": "School Team Contest 1 (Winter Computer School 2010/11)"
+},
+"40": {
+"start": "2010-11-05",
+"name": "Codeforces Beta Round 39"
+},
+"41": {
+"start": "2010-11-08",
+"name": "Codeforces Beta Round 40 (Div. 2)"
+},
+"42": {
+"start": "2010-11-18",
+"name": "Codeforces Beta Round 41"
+},
+"43": {
+"start": "2010-11-29",
+"name": "Codeforces Beta Round 42 (Div. 2)"
+},
+"44": {
+"start": "2010-11-06",
+"name": "School Team Contest 2 (Winter Computer School 2010/11)"
+},
+"45": {
+"start": "2010-11-13",
+"name": "School Team Contest 3 (Winter Computer School 2010/11)"
+},
+"46": {
+"start": "2010-12-05",
+"name": "School Personal Contest #2 (Winter Computer School 2010/11) - Codeforces Beta Round 43 (ACM-ICPC Rules)"
+},
+"47": {
+"start": "2010-12-07",
+"name": "Codeforces Beta Round 44 (Div. 2)"
+},
+"48": {
+"start": "2010-12-12",
+"name": "School Personal Contest #3 (Winter Computer School 2010/11) - Codeforces Beta Round 45 (ACM-ICPC Rules)"
+},
+"49": {
+"start": "2010-12-17",
+"name": "Codeforces Beta Round 46 (Div. 2)"
+},
+"50": {
+"start": "2010-12-20",
+"name": "Codeforces Beta Round 47"
+},
+"51": {
+"start": "2010-12-28",
+"name": "Codeforces Beta Round 48"
+},
+"52": {
+"start": "2011-01-04",
+"name": "Codeforces Testing Round 1"
+},
+"53": {
+"start": "2011-01-06",
+"name": "Codeforces Beta Round 49 (Div. 2)"
+},
+"54": {
+"start": "2011-01-11",
+"name": "Codeforces Beta Round 50"
+},
+"55": {
+"start": "2011-01-14",
+"name": "Codeforces Beta Round 51"
+},
+"56": {
+"start": "2011-01-21",
+"name": "Codeforces Beta Round 52 (Div. 2)"
+},
+"57": {
+"start": "2011-01-25",
+"name": "Codeforces Beta Round 53"
+},
+"58": {
+"start": "2011-01-31",
+"name": "Codeforces Beta Round 54 (Div. 2)"
+},
+"59": {
+"start": "2011-02-11",
+"name": "Codeforces Beta Round 55 (Div. 2)"
+},
+"60": {
+"start": "2011-02-19",
+"name": "Codeforces Beta Round 56"
+},
+"61": {
+"start": "2011-02-22",
+"name": "Codeforces Beta Round 57 (Div. 2)"
+},
+"62": {
+"start": "2011-02-25",
+"name": "Codeforces Beta Round 58"
+},
+"63": {
+"start": "2011-02-28",
+"name": "Codeforces Beta Round 59 (Div. 2)"
+},
+"65": {
+"start": "2011-03-05",
+"name": "Codeforces Beta Round 60"
+},
+"66": {
+"start": "2011-03-07",
+"name": "Codeforces Beta Round 61 (Div. 2)"
+},
+"67": {
+"start": "2011-03-13",
+"name": "Manthan 2011"
+},
+"68": {
+"start": "2011-03-18",
+"name": "Codeforces Beta Round 62"
+},
+"69": {
+"start": "2011-03-22",
+"name": "Codeforces Beta Round 63 (Div. 2)"
+},
+"70": {
+"start": "2011-03-26",
+"name": "Codeforces Beta Round 64"
+},
+"71": {
+"start": "2011-03-29",
+"name": "Codeforces Beta Round 65 (Div. 2)"
+},
+"73": {
+"start": "2011-04-10",
+"name": "Codeforces Beta Round 66"
+},
+"74": {
+"start": "2011-04-15",
+"name": "Codeforces Beta Round 68"
+},
+"75": {
+"start": "2011-04-13",
+"name": "Codeforces Beta Round 67 (Div. 2)"
+},
+"76": {
+"start": "2011-04-12",
+"name": "All-Ukrainian School Olympiad in Informatics"
+},
+"77": {
+"start": "2011-04-19",
+"name": "Codeforces Beta Round 69 (Div. 1 Only)"
+},
+"78": {
+"start": "2011-04-27",
+"name": "Codeforces Beta Round 70 (Div. 2)"
+},
+"79": {
+"start": "2011-04-30",
+"name": "Codeforces Beta Round 71"
+},
+"80": {
+"start": "2011-04-19",
+"name": "Codeforces Beta Round 69 (Div. 2 Only)"
+},
+"81": {
+"start": "2011-05-04",
+"name": "Yandex.Algorithm Open 2011: Qualification 1"
+},
+"82": {
+"start": "2011-05-06",
+"name": "Yandex.Algorithm 2011: Qualification 2"
+},
+"83": {
+"start": "2011-05-13",
+"name": "Codeforces Beta Round 72 (Div. 1 Only)"
+},
+"84": {
+"start": "2011-05-13",
+"name": "Codeforces Beta Round 72 (Div. 2 Only)"
+},
+"85": {
+"start": "2011-05-20",
+"name": "Yandex.Algorithm 2011: Round 1"
+},
+"86": {
+"start": "2011-05-22",
+"name": "Yandex.Algorithm 2011: Round 2"
+},
+"87": {
+"start": "2011-06-07",
+"name": "Codeforces Beta Round 73 (Div. 1 Only)"
+},
+"88": {
+"start": "2011-06-07",
+"name": "Codeforces Beta Round 73 (Div. 2 Only)"
+},
+"89": {
+"start": "2011-06-16",
+"name": "Codeforces Beta Round 74 (Div. 1 Only)"
+},
+"90": {
+"start": "2011-06-16",
+"name": "Codeforces Beta Round 74 (Div. 2 Only)"
+},
+"91": {
+"start": "2011-06-20",
+"name": "Codeforces Beta Round 75 (Div. 1 Only)"
+},
+"92": {
+"start": "2011-06-20",
+"name": "Codeforces Beta Round 75 (Div. 2 Only)"
+},
+"93": {
+"start": "2011-06-30",
+"name": "Codeforces Beta Round 76 (Div. 1 Only)"
+},
+"94": {
+"start": "2011-06-30",
+"name": "Codeforces Beta Round 76 (Div. 2 Only)"
+},
+"95": {
+"start": "2011-07-08",
+"name": "Codeforces Beta Round 77 (Div. 1 Only)"
+},
+"96": {
+"start": "2011-07-08",
+"name": "Codeforces Beta Round 77 (Div. 2 Only)"
+},
+"97": {
+"start": "2011-07-15",
+"name": "Yandex.Algorithm 2011: Finals"
+},
+"98": {
+"start": "2011-07-22",
+"name": "Codeforces Beta Round 78 (Div. 1 Only)"
+},
+"99": {
+"start": "2011-07-22",
+"name": "Codeforces Beta Round 78 (Div. 2 Only)"
+},
+"101": {
+"start": "2011-08-03",
+"name": "Codeforces Beta Round 79 (Div. 1 Only)"
+},
+"102": {
+"start": "2011-08-03",
+"name": "Codeforces Beta Round 79 (Div. 2 Only)"
+},
+"103": {
+"start": "2011-08-07",
+"name": "Codeforces Beta Round 80 (Div. 1 Only)"
+},
+"104": {
+"start": "2011-08-07",
+"name": "Codeforces Beta Round 80 (Div. 2 Only)"
+},
+"105": {
+"start": "2011-08-13",
+"name": "Codeforces Beta Round 81"
+},
+"106": {
+"start": "2011-08-19",
+"name": "Codeforces Beta Round 82 (Div. 2)"
+},
+"107": {
+"start": "2011-08-23",
+"name": "Codeforces Beta Round 83 (Div. 1 Only)"
+},
+"108": {
+"start": "2011-08-23",
+"name": "Codeforces Beta Round 83 (Div. 2 Only)"
+},
+"109": {
+"start": "2011-08-29",
+"name": "Codeforces Beta Round 84 (Div. 1 Only)"
+},
+"110": {
+"start": "2011-08-29",
+"name": "Codeforces Beta Round 84 (Div. 2 Only)"
+},
+"111": {
+"start": "2011-09-03",
+"name": "Codeforces Beta Round 85 (Div. 1 Only)"
+},
+"112": {
+"start": "2011-09-03",
+"name": "Codeforces Beta Round 85 (Div. 2 Only)"
+},
+"113": {
+"start": "2011-09-08",
+"name": "Codeforces Beta Round 86 (Div. 1 Only)"
+},
+"114": {
+"start": "2011-09-08",
+"name": "Codeforces Beta Round 86 (Div. 2 Only)"
+},
+"115": {
+"start": "2011-09-15",
+"name": "Codeforces Beta Round 87 (Div. 1 Only)"
+},
+"116": {
+"start": "2011-09-15",
+"name": "Codeforces Beta Round 87 (Div. 2 Only)"
+},
+"117": {
+"start": "2011-09-23",
+"name": "Codeforces Beta Round 88"
+},
+"118": {
+"start": "2011-10-07",
+"name": "Codeforces Beta Round 89 (Div. 2)"
+},
+"119": {
+"start": "2011-10-14",
+"name": "Codeforces Beta Round 90"
+},
+"120": {
+"start": "2011-10-18",
+"name": "School Regional Team Contest, Saratov, 2011"
+},
+"121": {
+"start": "2011-10-27",
+"name": "Codeforces Beta Round 91 (Div. 1 Only)"
+},
+"122": {
+"start": "2011-10-27",
+"name": "Codeforces Beta Round 91 (Div. 2 Only)"
+},
+"123": {
+"start": "2011-11-03",
+"name": "Codeforces Beta Round 92 (Div. 1 Only)"
+},
+"124": {
+"start": "2011-11-03",
+"name": "Codeforces Beta Round 92 (Div. 2 Only)"
+},
+"125": {
+"start": "2011-10-29",
+"name": "Codeforces Testing Round 2"
+},
+"126": {
+"start": "2011-11-09",
+"name": "Codeforces Beta Round 93 (Div. 1 Only)"
+},
+"127": {
+"start": "2011-11-09",
+"name": "Codeforces Beta Round 93 (Div. 2 Only)"
+},
+"128": {
+"start": "2011-11-15",
+"name": "Codeforces Beta Round 94 (Div. 1 Only)"
+},
+"129": {
+"start": "2011-11-15",
+"name": "Codeforces Beta Round 94 (Div. 2 Only)"
+},
+"131": {
+"start": "2011-11-25",
+"name": "Codeforces Beta Round 95 (Div. 2)"
+},
+"132": {
+"start": "2011-12-03",
+"name": "Codeforces Beta Round 96 (Div. 1)"
+},
+"133": {
+"start": "2011-12-03",
+"name": "Codeforces Beta Round 96 (Div. 2)"
+},
+"134": {
+"start": "2011-12-02",
+"name": "Codeforces Testing Round 3"
+},
+"135": {
+"start": "2011-12-09",
+"name": "Codeforces Beta Round 97 (Div. 1)"
+},
+"136": {
+"start": "2011-12-09",
+"name": "Codeforces Beta Round 97 (Div. 2)"
+},
+"137": {
+"start": "2011-12-16",
+"name": "Codeforces Beta Round 98 (Div. 2)"
+},
+"138": {
+"start": "2011-12-24",
+"name": "Codeforces Beta Round 99 (Div. 1)"
+},
+"139": {
+"start": "2011-12-24",
+"name": "Codeforces Beta Round 99 (Div. 2)"
+},
+"140": {
+"start": "2012-01-04",
+"name": "Codeforces Round 100"
+},
+"141": {
+"start": "2012-01-08",
+"name": "Codeforces Round 101 (Div. 2)"
+},
+"142": {
+"start": "2012-01-12",
+"name": "Codeforces Round 102 (Div. 1)"
+},
+"143": {
+"start": "2012-01-12",
+"name": "Codeforces Round 102 (Div. 2)"
+},
+"144": {
+"start": "2012-01-18",
+"name": "Codeforces Round 103 (Div. 2)"
+},
+"145": {
+"start": "2012-01-22",
+"name": "Codeforces Round 104 (Div. 1)"
+},
+"146": {
+"start": "2012-01-22",
+"name": "Codeforces Round 104 (Div. 2)"
+},
+"147": {
+"start": "2012-01-03",
+"name": "Codeforces Testing Round 4"
+},
+"148": {
+"start": "2012-02-02",
+"name": "Codeforces Round 105 (Div. 2)"
+},
+"149": {
+"start": "2012-02-10",
+"name": "Codeforces Round 106 (Div. 2)"
+},
+"150": {
+"start": "2012-02-17",
+"name": "Codeforces Round 107 (Div. 1)"
+},
+"151": {
+"start": "2012-02-17",
+"name": "Codeforces Round 107 (Div. 2)"
+},
+"152": {
+"start": "2012-02-20",
+"name": "Codeforces Round 108 (Div. 2)"
+},
+"154": {
+"start": "2012-02-24",
+"name": "Codeforces Round 109 (Div. 1)"
+},
+"155": {
+"start": "2012-02-24",
+"name": "Codeforces Round 109 (Div. 2)"
+},
+"156": {
+"start": "2012-02-29",
+"name": "Codeforces Round 110 (Div. 1)"
+},
+"157": {
+"start": "2012-02-29",
+"name": "Codeforces Round 110 (Div. 2)"
+},
+"158": {
+"start": "2012-03-03",
+"name": "VK Cup 2012 Qualification Round 1"
+},
+"159": {
+"start": "2012-03-09",
+"name": "VK Cup 2012 Qualification Round 2"
+},
+"160": {
+"start": "2012-03-06",
+"name": "Codeforces Round 111 (Div. 2)"
+},
+"161": {
+"start": "2012-03-11",
+"name": "VK Cup 2012 Round 1"
+},
+"163": {
+"start": "2012-03-25",
+"name": "VK Cup 2012 Round 2"
+},
+"164": {
+"start": "2012-04-08",
+"name": "VK Cup 2012 Round 3"
+},
+"165": {
+"start": "2012-03-16",
+"name": "Codeforces Round 112 (Div. 2)"
+},
+"166": {
+"start": "2012-03-23",
+"name": "Codeforces Round 113 (Div. 2)"
+},
+"167": {
+"start": "2012-03-27",
+"name": "Codeforces Round 114 (Div. 1)"
+},
+"168": {
+"start": "2012-03-27",
+"name": "Codeforces Round 114 (Div. 2)"
+},
+"169": {
+"start": "2012-03-25",
+"name": "VK Cup 2012 Round 2 (Unofficial Div. 2 Edition)"
+},
+"171": {
+"start": "2012-04-01",
+"name": "April Fools Day Contest"
+},
+"172": {
+"start": "2012-04-03",
+"name": "Croc Champ 2012 - Qualification Round"
+},
+"173": {
+"start": "2012-04-06",
+"name": "Croc Champ 2012 - Round 1"
+},
+"174": {
+"start": "2012-04-08",
+"name": "VK Cup 2012 Round 3 (Unofficial Div. 2 Edition)"
+},
+"175": {
+"start": "2012-04-14",
+"name": "Codeforces Round 115"
+},
+"176": {
+"start": "2012-04-20",
+"name": "Croc Champ 2012 - Round 2"
+},
+"177": {
+"start": "2012-04-21",
+"name": "ABBYY Cup 2.0 - Easy"
+},
+"178": {
+"start": "2012-04-28",
+"name": "ABBYY Cup 2.0 - Hard"
+},
+"180": {
+"start": "2012-04-22",
+"name": "Codeforces Round 116 (Div. 2, ACM-ICPC Rules)"
+},
+"181": {
+"start": "2012-04-20",
+"name": "Croc Champ 2012 - Round 2 (Unofficial Div. 2 Edition)"
+},
+"182": {
+"start": "2012-04-24",
+"name": "Codeforces Round 117 (Div. 2)"
+},
+"183": {
+"start": "2012-04-27",
+"name": "Croc Champ 2012 - Final"
+},
+"185": {
+"start": "2012-05-04",
+"name": "Codeforces Round 118 (Div. 1)"
+},
+"186": {
+"start": "2012-05-04",
+"name": "Codeforces Round 118 (Div. 2)"
+},
+"187": {
+"start": "2012-05-10",
+"name": "Codeforces Round 119 (Div. 1)"
+},
+"189": {
+"start": "2012-05-10",
+"name": "Codeforces Round 119 (Div. 2)"
+},
+"190": {
+"start": "2012-05-16",
+"name": "Codeforces Round 120 (Div. 2)"
+},
+"191": {
+"start": "2012-05-27",
+"name": "Codeforces Round 121 (Div. 1)"
+},
+"192": {
+"start": "2012-05-27",
+"name": "Codeforces Round 121 (Div. 2)"
+},
+"193": {
+"start": "2012-06-03",
+"name": "Codeforces Round 122 (Div. 1)"
+},
+"194": {
+"start": "2012-06-03",
+"name": "Codeforces Round 122 (Div. 2)"
+},
+"195": {
+"start": "2012-06-10",
+"name": "Codeforces Round 123 (Div. 2)"
+},
+"196": {
+"start": "2012-06-12",
+"name": "Codeforces Round 124 (Div. 1)"
+},
+"197": {
+"start": "2012-06-12",
+"name": "Codeforces Round 124 (Div. 2)"
+},
+"198": {
+"start": "2012-06-22",
+"name": "Codeforces Round 125 (Div. 1)"
+},
+"199": {
+"start": "2012-06-22",
+"name": "Codeforces Round 125 (Div. 2)"
+},
+"200": {
+"start": "2012-06-24",
+"name": "Codeforces Round 126 (Div. 2)"
+},
+"201": {
+"start": "2012-06-29",
+"name": "Codeforces Round 127 (Div. 1)"
+},
+"202": {
+"start": "2012-06-29",
+"name": "Codeforces Round 127 (Div. 2)"
+},
+"203": {
+"start": "2012-07-03",
+"name": "Codeforces Round 128 (Div. 2)"
+},
+"204": {
+"start": "2012-07-11",
+"name": "Codeforces Round 129 (Div. 1)"
+},
+"205": {
+"start": "2012-07-11",
+"name": "Codeforces Round 129 (Div. 2)"
+},
+"206": {
+"start": "2012-07-06",
+"name": "Abbyy Cup 2.0 - Final"
+},
+"208": {
+"start": "2012-07-23",
+"name": "Codeforces Round 130 (Div. 2)"
+},
+"209": {
+"start": "2012-07-14",
+"name": "VK Cup 2012 Finals, Practice Session"
+},
+"213": {
+"start": "2012-07-30",
+"name": "Codeforces Round 131 (Div. 1)"
+},
+"214": {
+"start": "2012-07-30",
+"name": "Codeforces Round 131 (Div. 2)"
+},
+"215": {
+"start": "2012-08-06",
+"name": "Codeforces Round 132 (Div. 2)"
+},
+"216": {
+"start": "2012-08-14",
+"name": "Codeforces Round 133 (Div. 2)"
+},
+"217": {
+"start": "2012-08-18",
+"name": "Codeforces Round 134 (Div. 1)"
+},
+"218": {
+"start": "2012-08-18",
+"name": "Codeforces Round 134 (Div. 2)"
+},
+"219": {
+"start": "2012-08-27",
+"name": "Codeforces Round 135 (Div. 2)"
+},
+"220": {
+"start": "2012-08-31",
+"name": "Codeforces Round 136 (Div. 1)"
+},
+"221": {
+"start": "2012-08-31",
+"name": "Codeforces Round 136 (Div. 2)"
+},
+"222": {
+"start": "2012-09-10",
+"name": "Codeforces Round 137 (Div. 2)"
+},
+"223": {
+"start": "2012-09-16",
+"name": "Codeforces Round 138 (Div. 1)"
+},
+"224": {
+"start": "2012-09-16",
+"name": "Codeforces Round 138 (Div. 2)"
+},
+"225": {
+"start": "2012-09-19",
+"name": "Codeforces Round 139 (Div. 2)"
+},
+"226": {
+"start": "2012-09-24",
+"name": "Codeforces Round 140 (Div. 1)"
+},
+"227": {
+"start": "2012-09-24",
+"name": "Codeforces Round 140 (Div. 2)"
+},
+"228": {
+"start": "2012-09-27",
+"name": "Codeforces Round 141 (Div. 2)"
+},
+"229": {
+"start": "2012-10-01",
+"name": "Codeforces Round 142 (Div. 1)"
+},
+"230": {
+"start": "2012-10-01",
+"name": "Codeforces Round 142 (Div. 2)"
+},
+"231": {
+"start": "2012-10-07",
+"name": "Codeforces Round 143 (Div. 2)"
+},
+"232": {
+"start": "2012-10-11",
+"name": "Codeforces Round 144 (Div. 1)"
+},
+"233": {
+"start": "2012-10-11",
+"name": "Codeforces Round 144 (Div. 2)"
+},
+"234": {
+"start": "2012-10-16",
+"name": "Codeforces Round 145 (Div. 2, ACM-ICPC Rules)"
+},
+"235": {
+"start": "2012-10-21",
+"name": "Codeforces Round 146 (Div. 1)"
+},
+"236": {
+"start": "2012-10-21",
+"name": "Codeforces Round 146 (Div. 2)"
+},
+"237": {
+"start": "2012-10-25",
+"name": "Codeforces Round 147 (Div. 2)"
+},
+"238": {
+"start": "2012-11-04",
+"name": "Codeforces Round 148 (Div. 1)"
+},
+"239": {
+"start": "2012-11-04",
+"name": "Codeforces Round 148 (Div. 2)"
+},
+"240": {
+"start": "2012-10-16",
+"name": "Codeforces Round 145 (Div. 1, ACM-ICPC Rules)"
+},
+"241": {
+"start": "2012-11-01",
+"name": "Bayan 2012-2013 Elimination Round (ACM ICPC Rules, English statements)"
+},
+"242": {
+"start": "2012-11-11",
+"name": "Codeforces Round 149 (Div. 2)"
+},
+"243": {
+"start": "2012-11-16",
+"name": "Codeforces Round 150 (Div. 1)"
+},
+"244": {
+"start": "2012-11-16",
+"name": "Codeforces Round 150 (Div. 2)"
+},
+"245": {
+"start": "2012-11-19",
+"name": "CROC-MBTU 2012, Elimination Round (ACM-ICPC)"
+},
+"246": {
+"start": "2012-11-21",
+"name": "Codeforces Round 151 (Div. 2)"
+},
+"247": {
+"start": "2012-11-26",
+"name": "CROC-MBTU 2012, Final Round"
+},
+"248": {
+"start": "2012-11-25",
+"name": "Codeforces Round 152 (Div. 2)"
+},
+"249": {
+"start": "2012-11-25",
+"name": "Codeforces Round 152 (Div. 1)"
+},
+"251": {
+"start": "2012-12-06",
+"name": "Codeforces Round 153 (Div. 1)"
+},
+"252": {
+"start": "2012-12-06",
+"name": "Codeforces Round 153 (Div. 2)"
+},
+"253": {
+"start": "2012-12-08",
+"name": "Codeforces Round 154 (Div. 2)"
+},
+"254": {
+"start": "2012-12-09",
+"name": "Codeforces Round 155 (Div. 2)"
+},
+"255": {
+"start": "2012-12-16",
+"name": "Codeforces Round 156 (Div. 2)"
+},
+"256": {
+"start": "2012-12-16",
+"name": "Codeforces Round 156 (Div. 1)"
+},
+"257": {
+"start": "2013-01-08",
+"name": "Codeforces Round 159 (Div. 2)"
+},
+"258": {
+"start": "2012-12-22",
+"name": "Codeforces Round 157 (Div. 1)"
+},
+"259": {
+"start": "2012-12-22",
+"name": "Codeforces Round 157 (Div. 2)"
+},
+"260": {
+"start": "2012-12-27",
+"name": "Codeforces Round 158 (Div. 2)"
+},
+"261": {
+"start": "2013-01-13",
+"name": "Codeforces Round 160 (Div. 1)"
+},
+"262": {
+"start": "2013-01-13",
+"name": "Codeforces Round 160 (Div. 2)"
+},
+"263": {
+"start": "2013-01-16",
+"name": "Codeforces Round 161 (Div. 2)"
+},
+"264": {
+"start": "2013-01-20",
+"name": "Codeforces Round 162 (Div. 1)"
+},
+"265": {
+"start": "2013-01-20",
+"name": "Codeforces Round 162 (Div. 2)"
+},
+"266": {
+"start": "2013-01-22",
+"name": "Codeforces Round 163 (Div. 2)"
+},
+"267": {
+"start": "2013-01-12",
+"name": "Codeforces Testing Round 5"
+},
+"268": {
+"start": "2013-01-28",
+"name": "Codeforces Round 164 (Div. 2)"
+},
+"269": {
+"start": "2013-02-01",
+"name": "Codeforces Round 165 (Div. 1)"
+},
+"270": {
+"start": "2013-02-01",
+"name": "Codeforces Round 165 (Div. 2)"
+},
+"271": {
+"start": "2013-02-11",
+"name": "Codeforces Round 166 (Div. 2)"
+},
+"272": {
+"start": "2013-02-13",
+"name": "Codeforces Round 167 (Div. 2)"
+},
+"273": {
+"start": "2013-02-13",
+"name": "Codeforces Round 167 (Div. 1)"
+},
+"274": {
+"start": "2013-02-20",
+"name": "Codeforces Round 168 (Div. 1)"
+},
+"275": {
+"start": "2013-02-20",
+"name": "Codeforces Round 168 (Div. 2)"
+},
+"276": {
+"start": "2013-02-24",
+"name": "Codeforces Round 169 (Div. 2)"
+},
+"277": {
+"start": "2013-02-28",
+"name": "Codeforces Round 170 (Div. 1)"
+},
+"278": {
+"start": "2013-02-28",
+"name": "Codeforces Round 170 (Div. 2)"
+},
+"279": {
+"start": "2013-03-04",
+"name": "Codeforces Round 171 (Div. 2)"
+},
+"280": {
+"start": "2013-03-10",
+"name": "Codeforces Round 172 (Div. 1)"
+},
+"281": {
+"start": "2013-03-10",
+"name": "Codeforces Round 172 (Div. 2)"
+},
+"282": {
+"start": "2013-03-13",
+"name": "Codeforces Round 173 (Div. 2)"
+},
+"283": {
+"start": "2013-03-17",
+"name": "Codeforces Round 174 (Div. 1)"
+},
+"284": {
+"start": "2013-03-17",
+"name": "Codeforces Round 174 (Div. 2)"
+},
+"285": {
+"start": "2013-03-21",
+"name": "Codeforces Round 175 (Div. 2)"
+},
+"286": {
+"start": "2013-03-23",
+"name": "Codeforces Round 176 (Div. 1)"
+},
+"287": {
+"start": "2013-03-23",
+"name": "Codeforces Round 176 (Div. 2)"
+},
+"288": {
+"start": "2013-04-02",
+"name": "Codeforces Round 177 (Div. 1)"
+},
+"289": {
+"start": "2013-04-02",
+"name": "Codeforces Round 177 (Div. 2)"
+},
+"290": {
+"start": "2013-04-01",
+"name": "April Fools Day Contest 2013"
+},
+"291": {
+"start": "2013-04-12",
+"name": "Croc Champ 2013 - Qualification Round"
+},
+"292": {
+"start": "2013-04-15",
+"name": "Croc Champ 2013 - Round 1"
+},
+"293": {
+"start": "2013-04-22",
+"name": "Croc Champ 2013 - Round 2"
+},
+"294": {
+"start": "2013-04-07",
+"name": "Codeforces Round 178 (Div. 2)"
+},
+"295": {
+"start": "2013-04-11",
+"name": "Codeforces Round 179 (Div. 1)"
+},
+"296": {
+"start": "2013-04-11",
+"name": "Codeforces Round 179 (Div. 2)"
+},
+"297": {
+"start": "2013-04-19",
+"name": "Codeforces Round 180 (Div. 1)"
+},
+"298": {
+"start": "2013-04-19",
+"name": "Codeforces Round 180 (Div. 2)"
+},
+"299": {
+"start": "2013-04-22",
+"name": "Croc Champ 2013 - Round 2 (Div. 2 Edition)"
+},
+"300": {
+"start": "2013-04-25",
+"name": "Codeforces Round 181 (Div. 2)"
+},
+"301": {
+"start": "2013-05-05",
+"name": "Codeforces Round 182 (Div. 1)"
+},
+"302": {
+"start": "2013-05-05",
+"name": "Codeforces Round 182 (Div. 2)"
+},
+"303": {
+"start": "2013-05-12",
+"name": "Codeforces Round 183 (Div. 1)"
+},
+"304": {
+"start": "2013-05-12",
+"name": "Codeforces Round 183 (Div. 2)"
+},
+"305": {
+"start": "2013-05-19",
+"name": "Codeforces Round 184 (Div. 2)"
+},
+"306": {
+"start": "2013-05-11",
+"name": "Testing Round 6"
+},
+"308": {
+"start": "2013-05-17",
+"name": "Croc Champ 2013 - Finals"
+},
+"311": {
+"start": "2013-05-26",
+"name": "Codeforces Round 185 (Div. 1)"
+},
+"312": {
+"start": "2013-05-26",
+"name": "Codeforces Round 185 (Div. 2)"
+},
+"313": {
+"start": "2013-05-30",
+"name": "Codeforces Round 186 (Div. 2)"
+},
+"314": {
+"start": "2013-06-07",
+"name": "Codeforces Round 187 (Div. 1)"
+},
+"315": {
+"start": "2013-06-07",
+"name": "Codeforces Round 187 (Div. 2)"
+},
+"316": {
+"start": "2013-06-12",
+"name": "ABBYY Cup 3.0"
+},
+"317": {
+"start": "2013-06-14",
+"name": "Codeforces Round 188 (Div. 1)"
+},
+"318": {
+"start": "2013-06-14",
+"name": "Codeforces Round 188 (Div. 2)"
+},
+"319": {
+"start": "2013-06-23",
+"name": "Codeforces Round 189 (Div. 1)"
+},
+"320": {
+"start": "2013-06-23",
+"name": "Codeforces Round 189 (Div. 2)"
+},
+"321": {
+"start": "2013-06-28",
+"name": "Codeforces Round 190 (Div. 1)"
+},
+"322": {
+"start": "2013-06-28",
+"name": "Codeforces Round 190 (Div. 2)"
+},
+"323": {
+"start": "2013-06-27",
+"name": "Testing Round 7"
+},
+"324": {
+"start": "2013-07-17",
+"name": "ABBYY Cup 3.0 - Finals"
+},
+"325": {
+"start": "2013-07-13",
+"name": "MemSQL start[c]up Round 1"
+},
+"326": {
+"start": "2013-08-03",
+"name": "MemSQL start[c]up Round 2"
+},
+"327": {
+"start": "2013-07-04",
+"name": "Codeforces Round 191 (Div. 2)"
+},
+"328": {
+"start": "2013-07-12",
+"name": "Testing Round 8"
+},
+"329": {
+"start": "2013-07-20",
+"name": "Codeforces Round 192 (Div. 1)"
+},
+"330": {
+"start": "2013-07-20",
+"name": "Codeforces Round 192 (Div. 2)"
+},
+"332": {
+"start": "2013-07-24",
+"name": "Codeforces Round 193 (Div. 2)"
+},
+"333": {
+"start": "2013-07-27",
+"name": "Codeforces Round 194 (Div. 1)"
+},
+"334": {
+"start": "2013-07-27",
+"name": "Codeforces Round 194 (Div. 2)"
+},
+"336": {
+"start": "2013-08-09",
+"name": "Codeforces Round 195 (Div. 2)"
+},
+"337": {
+"start": "2013-08-16",
+"name": "Codeforces Round 196 (Div. 2)"
+},
+"338": {
+"start": "2013-08-16",
+"name": "Codeforces Round 196 (Div. 1)"
+},
+"339": {
+"start": "2013-08-26",
+"name": "Codeforces Round 197 (Div. 2)"
+},
+"340": {
+"start": "2013-08-30",
+"name": "Codeforces Round 198 (Div. 2)"
+},
+"341": {
+"start": "2013-08-30",
+"name": "Codeforces Round 198 (Div. 1)"
+},
+"342": {
+"start": "2013-09-07",
+"name": "Codeforces Round 199 (Div. 2)"
+},
+"343": {
+"start": "2013-09-14",
+"name": "Codeforces Round 200 (Div. 1)"
+},
+"344": {
+"start": "2013-09-14",
+"name": "Codeforces Round 200 (Div. 2)"
+},
+"346": {
+"start": "2013-09-20",
+"name": "Codeforces Round 201 (Div. 1)"
+},
+"347": {
+"start": "2013-09-20",
+"name": "Codeforces Round 201 (Div. 2)"
+},
+"348": {
+"start": "2013-09-27",
+"name": "Codeforces Round 202 (Div. 1)"
+},
+"349": {
+"start": "2013-09-27",
+"name": "Codeforces Round 202 (Div. 2)"
+},
+"350": {
+"start": "2013-10-01",
+"name": "Codeforces Round 203 (Div. 2)"
+},
+"351": {
+"start": "2013-10-04",
+"name": "Codeforces Round 204 (Div. 1)"
+},
+"352": {
+"start": "2013-10-04",
+"name": "Codeforces Round 204 (Div. 2)"
+},
+"353": {
+"start": "2013-10-10",
+"name": "Codeforces Round 205 (Div. 2)"
+},
+"354": {
+"start": "2013-10-13",
+"name": "Codeforces Round 206 (Div. 1)"
+},
+"355": {
+"start": "2013-10-13",
+"name": "Codeforces Round 206 (Div. 2)"
+},
+"356": {
+"start": "2013-10-15",
+"name": "Codeforces Round 207 (Div. 1)"
+},
+"357": {
+"start": "2013-10-15",
+"name": "Codeforces Round 207 (Div. 2)"
+},
+"358": {
+"start": "2013-10-25",
+"name": "Codeforces Round 208 (Div. 2)"
+},
+"359": {
+"start": "2013-11-02",
+"name": "Codeforces Round 209 (Div. 2)"
+},
+"360": {
+"start": "2013-11-10",
+"name": "Codeforces Round 210 (Div. 1)"
+},
+"361": {
+"start": "2013-11-10",
+"name": "Codeforces Round 210 (Div. 2)"
+},
+"362": {
+"start": "2013-11-14",
+"name": "Codeforces Round 212 (Div. 2)"
+},
+"363": {
+"start": "2013-11-11",
+"name": "Codeforces Round 211 (Div. 2)"
+},
+"364": {
+"start": "2013-11-19",
+"name": "Codeforces Round 213 (Div. 1)"
+},
+"365": {
+"start": "2013-11-19",
+"name": "Codeforces Round 213 (Div. 2)"
+},
+"366": {
+"start": "2013-11-24",
+"name": "Codeforces Round 214 (Div. 2)"
+},
+"367": {
+"start": "2013-11-26",
+"name": "Codeforces Round 215 (Div. 1)"
+},
+"368": {
+"start": "2013-11-26",
+"name": "Codeforces Round 215 (Div. 2)"
+},
+"369": {
+"start": "2013-11-29",
+"name": "Codeforces Round 216 (Div. 2)"
+},
+"370": {
+"start": "2013-12-07",
+"name": "Codeforces Round 217 (Div. 2)"
+},
+"371": {
+"start": "2013-12-08",
+"name": "Codeforces Round 218 (Div. 2)"
+},
+"372": {
+"start": "2013-12-13",
+"name": "Codeforces Round 219 (Div. 1)"
+},
+"373": {
+"start": "2013-12-13",
+"name": "Codeforces Round 219 (Div. 2)"
+},
+"374": {
+"start": "2013-12-18",
+"name": "Codeforces Round 220 (Div. 2)"
+},
+"375": {
+"start": "2013-12-24",
+"name": "Codeforces Round 221 (Div. 1)"
+},
+"376": {
+"start": "2013-12-24",
+"name": "Codeforces Round 221 (Div. 2)"
+},
+"377": {
+"start": "2013-12-29",
+"name": "Codeforces Round 222 (Div. 1)"
+},
+"378": {
+"start": "2013-12-29",
+"name": "Codeforces Round 222 (Div. 2)"
+},
+"379": {
+"start": "2013-12-30",
+"name": "Good Bye 2013"
+},
+"380": {
+"start": "2014-01-12",
+"name": "Codeforces Round 223 (Div. 1)"
+},
+"381": {
+"start": "2014-01-12",
+"name": "Codeforces Round 223 (Div. 2)"
+},
+"382": {
+"start": "2014-01-17",
+"name": "Codeforces Round 224 (Div. 2)"
+},
+"383": {
+"start": "2014-01-20",
+"name": "Codeforces Round 225 (Div. 1)"
+},
+"384": {
+"start": "2014-01-20",
+"name": "Codeforces Round 225 (Div. 2)"
+},
+"385": {
+"start": "2014-01-24",
+"name": "Codeforces Round 226 (Div. 2)"
+},
+"386": {
+"start": "2014-01-16",
+"name": "Testing Round 9"
+},
+"387": {
+"start": "2014-01-30",
+"name": "Codeforces Round 227 (Div. 2)"
+},
+"388": {
+"start": "2014-02-03",
+"name": "Codeforces Round 228 (Div. 1)"
+},
+"389": {
+"start": "2014-02-03",
+"name": "Codeforces Round 228 (Div. 2)"
+},
+"390": {
+"start": "2014-02-11",
+"name": "Codeforces Round 229 (Div. 2)"
+},
+"391": {
+"start": "2014-02-16",
+"name": "Rockethon 2014"
+},
+"392": {
+"start": "2014-02-18",
+"name": "Codeforces Round 230 (Div. 1)"
+},
+"393": {
+"start": "2014-02-18",
+"name": "Codeforces Round 230 (Div. 2)"
+},
+"394": {
+"start": "2014-02-20",
+"name": "Codeforces Round 231 (Div. 2)"
+},
+"396": {
+"start": "2014-02-26",
+"name": "Codeforces Round 232 (Div. 1)"
+},
+"397": {
+"start": "2014-02-26",
+"name": "Codeforces Round 232 (Div. 2)"
+},
+"398": {
+"start": "2014-03-01",
+"name": "Codeforces Round 233 (Div. 1)"
+},
+"399": {
+"start": "2014-03-01",
+"name": "Codeforces Round 233 (Div. 2)"
+},
+"400": {
+"start": "2014-03-05",
+"name": "Codeforces Round 234 (Div. 2)"
+},
+"401": {
+"start": "2014-03-10",
+"name": "Codeforces Round 235 (Div. 2)"
+},
+"402": {
+"start": "2014-03-16",
+"name": "Codeforces Round 236 (Div. 2)"
+},
+"403": {
+"start": "2014-03-16",
+"name": "Codeforces Round 236 (Div. 1)"
+},
+"404": {
+"start": "2014-03-19",
+"name": "Codeforces Round 237 (Div. 2)"
+},
+"405": {
+"start": "2014-03-22",
+"name": "Codeforces Round 238 (Div. 2)"
+},
+"406": {
+"start": "2014-03-22",
+"name": "Codeforces Round 238 (Div. 1)"
+},
+"407": {
+"start": "2014-03-30",
+"name": "Codeforces Round 239 (Div. 1)"
+},
+"408": {
+"start": "2014-03-30",
+"name": "Codeforces Round 239 (Div. 2)"
+},
+"409": {
+"start": "2014-04-01",
+"name": "April Fools Day Contest 2014"
+},
+"411": {
+"start": "2014-04-14",
+"name": "Coder-Strike 2014 - Qualification Round"
+},
+"412": {
+"start": "2014-04-18",
+"name": "Coder-Strike 2014 - Round 1"
+},
+"413": {
+"start": "2014-04-20",
+"name": "Coder-Strike 2014 - Round 2"
+},
+"414": {
+"start": "2014-04-06",
+"name": "Codeforces Round 240 (Div. 1)"
+},
+"415": {
+"start": "2014-04-06",
+"name": "Codeforces Round 240 (Div. 2)"
+},
+"416": {
+"start": "2014-04-13",
+"name": "Codeforces Round 241 (Div. 2)"
+},
+"417": {
+"start": "2014-04-17",
+"name": "RCC 2014 Warmup (Div. 2)"
+},
+"418": {
+"start": "2014-04-17",
+"name": "RCC 2014 Warmup (Div. 1)"
+},
+"419": {
+"start": "2014-04-22",
+"name": "Coder-Strike 2014 - Finals"
+},
+"420": {
+"start": "2014-04-22",
+"name": "Coder-Strike 2014 - Finals (online edition, Div. 1)"
+},
+"421": {
+"start": "2014-04-22",
+"name": "Coder-Strike 2014 - Finals (online edition, Div. 2)"
+},
+"424": {
+"start": "2014-04-25",
+"name": "Codeforces Round 242 (Div. 2)"
+},
+"425": {
+"start": "2014-04-27",
+"name": "Codeforces Round 243 (Div. 1)"
+},
+"426": {
+"start": "2014-04-27",
+"name": "Codeforces Round 243 (Div. 2)"
+},
+"427": {
+"start": "2014-05-02",
+"name": "Codeforces Round 244 (Div. 2)"
+},
+"429": {
+"start": "2014-05-11",
+"name": "Codeforces Round 245 (Div. 1)"
+},
+"430": {
+"start": "2014-05-11",
+"name": "Codeforces Round 245 (Div. 2)"
+},
+"431": {
+"start": "2014-05-21",
+"name": "Codeforces Round 247 (Div. 2)"
+},
+"432": {
+"start": "2014-05-15",
+"name": "Codeforces Round 246 (Div. 2)"
+},
+"433": {
+"start": "2014-05-24",
+"name": "Codeforces Round 248 (Div. 2)"
+},
+"434": {
+"start": "2014-05-24",
+"name": "Codeforces Round 248 (Div. 1)"
+},
+"435": {
+"start": "2014-05-30",
+"name": "Codeforces Round 249 (Div. 2)"
+},
+"436": {
+"start": "2014-06-13",
+"name": "Zepto Code Rush 2014"
+},
+"437": {
+"start": "2014-06-01",
+"name": "Codeforces Round 250 (Div. 2)"
+},
+"438": {
+"start": "2014-06-01",
+"name": "Codeforces Round 250 (Div. 1)"
+},
+"439": {
+"start": "2014-06-04",
+"name": "Codeforces Round 251 (Div. 2)"
+},
+"440": {
+"start": "2014-06-03",
+"name": "Testing Round 10"
+},
+"441": {
+"start": "2014-06-08",
+"name": "Codeforces Round 252 (Div. 2)"
+},
+"442": {
+"start": "2014-06-19",
+"name": "Codeforces Round 253 (Div. 1)"
+},
+"443": {
+"start": "2014-06-19",
+"name": "Codeforces Round 253 (Div. 2)"
+},
+"444": {
+"start": "2014-07-06",
+"name": "Codeforces Round 254 (Div. 1)"
+},
+"445": {
+"start": "2014-07-06",
+"name": "Codeforces Round 254 (Div. 2)"
+},
+"446": {
+"start": "2014-07-13",
+"name": "Codeforces Round #FF (Div. 1)"
+},
+"447": {
+"start": "2014-07-13",
+"name": "Codeforces Round #FF (Div. 2)"
+},
+"448": {
+"start": "2014-07-17",
+"name": "Codeforces Round 256 (Div. 2)"
+},
+"449": {
+"start": "2014-07-19",
+"name": "Codeforces Round 257 (Div. 1)"
+},
+"450": {
+"start": "2014-07-19",
+"name": "Codeforces Round 257 (Div. 2)"
+},
+"451": {
+"start": "2014-07-24",
+"name": "Codeforces Round 258 (Div. 2)"
+},
+"452": {
+"start": "2014-07-27",
+"name": "MemSQL Start[c]UP 2.0 - Round 1"
+},
+"453": {
+"start": "2014-08-01",
+"name": "Codeforces Round 259 (Div. 1)"
+},
+"454": {
+"start": "2014-08-01",
+"name": "Codeforces Round 259 (Div. 2)"
+},
+"455": {
+"start": "2014-08-08",
+"name": "Codeforces Round 260 (Div. 1)"
+},
+"456": {
+"start": "2014-08-08",
+"name": "Codeforces Round 260 (Div. 2)"
+},
+"457": {
+"start": "2014-08-10",
+"name": "MemSQL Start[c]UP 2.0 - Round 2"
+},
+"459": {
+"start": "2014-08-15",
+"name": "Codeforces Round 261 (Div. 2)"
+},
+"460": {
+"start": "2014-08-20",
+"name": "Codeforces Round 262 (Div. 2)"
+},
+"461": {
+"start": "2014-08-26",
+"name": "Codeforces Round 263 (Div. 1)"
+},
+"462": {
+"start": "2014-08-26",
+"name": "Codeforces Round 263 (Div. 2)"
+},
+"463": {
+"start": "2014-08-30",
+"name": "Codeforces Round 264 (Div. 2)"
+},
+"464": {
+"start": "2014-09-07",
+"name": "Codeforces Round 265 (Div. 1)"
+},
+"465": {
+"start": "2014-09-07",
+"name": "Codeforces Round 265 (Div. 2)"
+},
+"466": {
+"start": "2014-09-12",
+"name": "Codeforces Round 266 (Div. 2)"
+},
+"467": {
+"start": "2014-09-18",
+"name": "Codeforces Round 267 (Div. 2)"
+},
+"468": {
+"start": "2014-09-20",
+"name": "Codeforces Round 268 (Div. 1)"
+},
+"469": {
+"start": "2014-09-20",
+"name": "Codeforces Round 268 (Div. 2)"
+},
+"471": {
+"start": "2014-09-26",
+"name": "Codeforces Round 269 (Div. 2)"
+},
+"472": {
+"start": "2014-09-28",
+"name": "Codeforces Round 270"
+},
+"474": {
+"start": "2014-10-06",
+"name": "Codeforces Round 271 (Div. 2)"
+},
+"475": {
+"start": "2014-10-05",
+"name": "Bayan 2015 Contest Warm Up"
+},
+"476": {
+"start": "2014-10-12",
+"name": "Codeforces Round 272 (Div. 2)"
+},
+"477": {
+"start": "2014-10-12",
+"name": "Codeforces Round 272 (Div. 1)"
+},
+"478": {
+"start": "2014-10-16",
+"name": "Codeforces Round 273 (Div. 2)"
+},
+"479": {
+"start": "2014-10-19",
+"name": "Codeforces Round 274 (Div. 2)"
+},
+"480": {
+"start": "2014-10-19",
+"name": "Codeforces Round 274 (Div. 1)"
+},
+"482": {
+"start": "2014-10-24",
+"name": "Codeforces Round 275 (Div. 1)"
+},
+"483": {
+"start": "2014-10-24",
+"name": "Codeforces Round 275 (Div. 2)"
+},
+"484": {
+"start": "2014-11-05",
+"name": "Codeforces Round 276 (Div. 1)"
+},
+"485": {
+"start": "2014-11-05",
+"name": "Codeforces Round 276 (Div. 2)"
+},
+"486": {
+"start": "2014-11-11",
+"name": "Codeforces Round 277 (Div. 2)"
+},
+"487": {
+"start": "2014-11-21",
+"name": "Codeforces Round 278 (Div. 1)"
+},
+"488": {
+"start": "2014-11-21",
+"name": "Codeforces Round 278 (Div. 2)"
+},
+"489": {
+"start": "2014-11-17",
+"name": "Codeforces Round 277.5 (Div. 2)"
+},
+"490": {
+"start": "2014-11-23",
+"name": "Codeforces Round 279 (Div. 2)"
+},
+"491": {
+"start": "2014-11-20",
+"name": "Testing Round 11"
+},
+"492": {
+"start": "2014-12-01",
+"name": "Codeforces Round 280 (Div. 2)"
+},
+"493": {
+"start": "2014-12-03",
+"name": "Codeforces Round 281 (Div. 2)"
+},
+"494": {
+"start": "2014-12-13",
+"name": "Codeforces Round 282 (Div. 1)"
+},
+"495": {
+"start": "2014-12-13",
+"name": "Codeforces Round 282 (Div. 2)"
+},
+"496": {
+"start": "2014-12-17",
+"name": "Codeforces Round 283 (Div. 2)"
+},
+"497": {
+"start": "2014-12-17",
+"name": "Codeforces Round 283 (Div. 1)"
+},
+"498": {
+"start": "2014-12-24",
+"name": "Codeforces Round 284 (Div. 1)"
+},
+"499": {
+"start": "2014-12-24",
+"name": "Codeforces Round 284 (Div. 2)"
+},
+"500": {
+"start": "2014-12-30",
+"name": "Good Bye 2014"
+},
+"501": {
+"start": "2015-01-12",
+"name": "Codeforces Round 285 (Div. 2)"
+},
+"504": {
+"start": "2015-01-12",
+"name": "Codeforces Round 285 (Div. 1)"
+},
+"505": {
+"start": "2015-01-18",
+"name": "Codeforces Round 286 (Div. 2)"
+},
+"506": {
+"start": "2015-01-18",
+"name": "Codeforces Round 286 (Div. 1)"
+},
+"507": {
+"start": "2015-01-23",
+"name": "Codeforces Round 287 (Div. 2)"
+},
+"508": {
+"start": "2015-01-27",
+"name": "Codeforces Round 288 (Div. 2)"
+},
+"509": {
+"start": "2015-01-31",
+"name": "Codeforces Round 289 (Div. 2, ACM ICPC Rules)"
+},
+"510": {
+"start": "2015-02-02",
+"name": "Codeforces Round 290 (Div. 2)"
+},
+"512": {
+"start": "2015-02-02",
+"name": "Codeforces Round 290 (Div. 1)"
+},
+"513": {
+"start": "2015-02-07",
+"name": "Rockethon 2015"
+},
+"514": {
+"start": "2015-02-14",
+"name": "Codeforces Round 291 (Div. 2)"
+},
+"515": {
+"start": "2015-02-17",
+"name": "Codeforces Round 292 (Div. 2)"
+},
+"516": {
+"start": "2015-02-17",
+"name": "Codeforces Round 292 (Div. 1)"
+},
+"518": {
+"start": "2015-02-24",
+"name": "Codeforces Round 293 (Div. 2)"
+},
+"519": {
+"start": "2015-02-28",
+"name": "Codeforces Round 294 (Div. 2)"
+},
+"520": {
+"start": "2015-03-02",
+"name": "Codeforces Round 295 (Div. 2)"
+},
+"521": {
+"start": "2015-03-02",
+"name": "Codeforces Round 295 (Div. 1)"
+},
+"522": {
+"start": "2015-03-07",
+"name": "VK Cup 2015 - Qualification Round 1"
+},
+"523": {
+"start": "2015-03-14",
+"name": "VK Cup 2015 - Qualification Round 2"
+},
+"524": {
+"start": "2015-03-21",
+"name": "VK Cup 2015 - Round 1"
+},
+"525": {
+"start": "2015-03-26",
+"name": "Codeforces Round 297 (Div. 2)"
+},
+"526": {
+"start": "2015-04-04",
+"name": "ZeptoLab Code Rush 2015"
+},
+"527": {
+"start": "2015-03-17",
+"name": "Codeforces Round 296 (Div. 2)"
+},
+"529": {
+"start": "2015-03-21",
+"name": "VK Cup 2015 - Round 1 (unofficial online mirror, Div. 1 only)"
+},
+"532": {
+"start": "2015-04-17",
+"name": "VK Cup 2015 - Round 2"
+},
+"534": {
+"start": "2015-04-12",
+"name": "Codeforces Round 298 (Div. 2)"
+},
+"535": {
+"start": "2015-04-14",
+"name": "Codeforces Round 299 (Div. 2)"
+},
+"536": {
+"start": "2015-04-14",
+"name": "Codeforces Round 299 (Div. 1)"
+},
+"537": {
+"start": "2015-04-18",
+"name": "VK Cup 2015 - Wild Card Round 2"
+},
+"540": {
+"start": "2015-04-30",
+"name": "Codeforces Round 301 (Div. 2)"
+},
+"541": {
+"start": "2015-05-03",
+"name": "VK Cup 2015 - \u0420\u0430\u0443\u043d\u0434 3"
+},
+"543": {
+"start": "2015-05-07",
+"name": "Codeforces Round 302 (Div. 1)"
+},
+"544": {
+"start": "2015-05-07",
+"name": "Codeforces Round 302 (Div. 2)"
+},
+"545": {
+"start": "2015-05-19",
+"name": "Codeforces Round 303 (Div. 2)"
+},
+"546": {
+"start": "2015-05-22",
+"name": "Codeforces Round 304 (Div. 2)"
+},
+"547": {
+"start": "2015-05-26",
+"name": "Codeforces Round 305 (Div. 1)"
+},
+"548": {
+"start": "2015-05-26",
+"name": "Codeforces Round 305 (Div. 2)"
+},
+"549": {
+"start": "2015-06-06",
+"name": "Looksery Cup 2015"
+},
+"550": {
+"start": "2015-06-04",
+"name": "Codeforces Round 306 (Div. 2)"
+},
+"551": {
+"start": "2015-06-12",
+"name": "Codeforces Round 307 (Div. 2)"
+},
+"552": {
+"start": "2015-06-18",
+"name": "Codeforces Round 308 (Div. 2)"
+},
+"553": {
+"start": "2015-06-24",
+"name": "Codeforces Round 309 (Div. 1)"
+},
+"554": {
+"start": "2015-06-24",
+"name": "Codeforces Round 309 (Div. 2)"
+},
+"555": {
+"start": "2015-06-27",
+"name": "Codeforces Round 310 (Div. 1)"
+},
+"556": {
+"start": "2015-06-27",
+"name": "Codeforces Round 310 (Div. 2)"
+},
+"557": {
+"start": "2015-06-30",
+"name": "Codeforces Round 311 (Div. 2)"
+},
+"558": {
+"start": "2015-07-14",
+"name": "Codeforces Round 312 (Div. 2)"
+},
+"559": {
+"start": "2015-07-22",
+"name": "Codeforces Round 313 (Div. 1)"
+},
+"560": {
+"start": "2015-07-22",
+"name": "Codeforces Round 313 (Div. 2)"
+},
+"562": {
+"start": "2015-07-26",
+"name": "VK Cup 2015 - Finals"
+},
+"567": {
+"start": "2015-08-05",
+"name": "Codeforces Round #Pi (Div. 2)"
+},
+"568": {
+"start": "2015-08-10",
+"name": "Codeforces Round 315 (Div. 1)"
+},
+"569": {
+"start": "2015-08-10",
+"name": "Codeforces Round 315 (Div. 2)"
+},
+"570": {
+"start": "2015-08-13",
+"name": "Codeforces Round 316 (Div. 2)"
+},
+"571": {
+"start": "2015-08-22",
+"name": "Codeforces Round 317 [AimFund Thanks-Round] (Div. 1)"
+},
+"572": {
+"start": "2015-08-22",
+"name": "Codeforces Round 317 [AimFund Thanks-Round] (Div. 2)"
+},
+"573": {
+"start": "2015-08-29",
+"name": "Codeforces Round 318 [RussianCodeCup Thanks-Round] (Div. 1)"
+},
+"574": {
+"start": "2015-08-29",
+"name": "Codeforces Round 318 [RussianCodeCup Thanks-Round] (Div. 2)"
+},
+"575": {
+"start": "2015-09-06",
+"name": "Bubble Cup 8 - Finals [Online Mirror]"
+},
+"576": {
+"start": "2015-09-10",
+"name": "Codeforces Round 319 (Div. 1)"
+},
+"577": {
+"start": "2015-09-10",
+"name": "Codeforces Round 319 (Div. 2)"
+},
+"578": {
+"start": "2015-09-16",
+"name": "Codeforces Round 320 (Div. 1) [Bayan Thanks-Round]"
+},
+"579": {
+"start": "2015-09-16",
+"name": "Codeforces Round 320 (Div. 2) [Bayan Thanks-Round]"
+},
+"580": {
+"start": "2015-09-22",
+"name": "Codeforces Round 321 (Div. 2)"
+},
+"581": {
+"start": "2015-09-28",
+"name": "Codeforces Round 322 (Div. 2)"
+},
+"582": {
+"start": "2015-10-03",
+"name": "Codeforces Round 323 (Div. 1)"
+},
+"583": {
+"start": "2015-10-03",
+"name": "Codeforces Round 323 (Div. 2)"
+},
+"584": {
+"start": "2015-10-06",
+"name": "Codeforces Round 324 (Div. 2)"
+},
+"585": {
+"start": "2015-10-12",
+"name": "Codeforces Round 325 (Div. 1)"
+},
+"586": {
+"start": "2015-10-12",
+"name": "Codeforces Round 325 (Div. 2)"
+},
+"587": {
+"start": "2015-10-15",
+"name": "Codeforces Round 326 (Div. 1)"
+},
+"588": {
+"start": "2015-10-15",
+"name": "Codeforces Round 326 (Div. 2)"
+},
+"590": {
+"start": "2015-10-25",
+"name": "Codeforces Round 327 (Div. 1)"
+},
+"591": {
+"start": "2015-10-25",
+"name": "Codeforces Round 327 (Div. 2)"
+},
+"592": {
+"start": "2015-10-31",
+"name": "Codeforces Round 328 (Div. 2)"
+},
+"593": {
+"start": "2015-11-04",
+"name": "Codeforces Round 329 (Div. 2)"
+},
+"594": {
+"start": "2015-11-08",
+"name": "Codeforces Round 330 (Div. 1)"
+},
+"595": {
+"start": "2015-11-08",
+"name": "Codeforces Round 330 (Div. 2)"
+},
+"596": {
+"start": "2015-11-15",
+"name": "Codeforces Round 331 (Div. 2)"
+},
+"597": {
+"start": "2015-11-11",
+"name": "Testing Round 12"
+},
+"598": {
+"start": "2015-11-13",
+"name": "Educational Codeforces Round 1"
+},
+"599": {
+"start": "2015-11-20",
+"name": "Codeforces Round 332 (Div. 2)"
+},
+"600": {
+"start": "2015-11-27",
+"name": "Educational Codeforces Round 2"
+},
+"601": {
+"start": "2015-11-24",
+"name": "Codeforces Round 333 (Div. 1)"
+},
+"602": {
+"start": "2015-11-24",
+"name": "Codeforces Round 333 (Div. 2)"
+},
+"603": {
+"start": "2015-12-01",
+"name": "Codeforces Round 334 (Div. 1)"
+},
+"604": {
+"start": "2015-12-01",
+"name": "Codeforces Round 334 (Div. 2)"
+},
+"605": {
+"start": "2015-12-09",
+"name": "Codeforces Round 335 (Div. 1)"
+},
+"606": {
+"start": "2015-12-09",
+"name": "Codeforces Round 335 (Div. 2)"
+},
+"607": {
+"start": "2015-12-23",
+"name": "Codeforces Round 336 (Div. 1)"
+},
+"608": {
+"start": "2015-12-23",
+"name": "Codeforces Round 336 (Div. 2)"
+},
+"609": {
+"start": "2015-12-19",
+"name": "Educational Codeforces Round 3"
+},
+"610": {
+"start": "2015-12-27",
+"name": "Codeforces Round 337 (Div. 2)"
+},
+"611": {
+"start": "2015-12-30",
+"name": "Good Bye 2015"
+},
+"612": {
+"start": "2015-12-25",
+"name": "Educational Codeforces Round 4"
+},
+"613": {
+"start": "2016-01-14",
+"name": "Codeforces Round 339 (Div. 1)"
+},
+"614": {
+"start": "2016-01-14",
+"name": "Codeforces Round 339 (Div. 2)"
+},
+"615": {
+"start": "2016-01-08",
+"name": "Codeforces Round 338 (Div. 2)"
+},
+"616": {
+"start": "2016-01-11",
+"name": "Educational Codeforces Round 5"
+},
+"617": {
+"start": "2016-01-23",
+"name": "Codeforces Round 340 (Div. 2)"
+},
+"618": {
+"start": "2016-01-29",
+"name": "Wunder Fund Round 2016 (Div. 1 + Div. 2 combined)"
+},
+"620": {
+"start": "2016-01-21",
+"name": "Educational Codeforces Round 6"
+},
+"621": {
+"start": "2016-01-31",
+"name": "Codeforces Round 341 (Div. 2)"
+},
+"622": {
+"start": "2016-02-10",
+"name": "Educational Codeforces Round 7"
+},
+"623": {
+"start": "2016-02-04",
+"name": "AIM Tech Round (Div. 1)"
+},
+"624": {
+"start": "2016-02-04",
+"name": "AIM Tech Round (Div. 2)"
+},
+"625": {
+"start": "2016-02-07",
+"name": "Codeforces Round 342 (Div. 2)"
+},
+"626": {
+"start": "2016-02-13",
+"name": "8VC Venture Cup 2016 - Elimination Round"
+},
+"627": {
+"start": "2016-02-28",
+"name": "8VC Venture Cup 2016 - Final Round"
+},
+"628": {
+"start": "2016-02-19",
+"name": "Educational Codeforces Round 8"
+},
+"629": {
+"start": "2016-02-20",
+"name": "Codeforces Round 343 (Div. 2)"
+},
+"630": {
+"start": "2016-02-18",
+"name": "Experimental Educational Round: VolBIT Formulas Blitz"
+},
+"631": {
+"start": "2016-03-03",
+"name": "Codeforces Round 344 (Div. 2)"
+},
+"632": {
+"start": "2016-03-01",
+"name": "Educational Codeforces Round 9"
+},
+"633": {
+"start": "2016-02-26",
+"name": "Manthan, Codefest 16"
+},
+"634": {
+"start": "2016-02-28",
+"name": "8VC Venture Cup 2016 - Final Round (Div. 1 Edition)"
+},
+"635": {
+"start": "2016-02-28",
+"name": "8VC Venture Cup 2016 - Final Round (Div. 2 Edition)"
+},
+"637": {
+"start": "2016-03-13",
+"name": "VK Cup 2016 - Qualification Round 1"
+},
+"638": {
+"start": "2016-03-20",
+"name": "VK Cup 2016 - Qualification Round 2"
+},
+"639": {
+"start": "2016-03-28",
+"name": "VK Cup 2016 - Round 1"
+},
+"641": {
+"start": "2016-04-24",
+"name": "VK Cup 2016 - Round 2"
+},
+"643": {
+"start": "2016-05-07",
+"name": "VK Cup 2016 - Round 3"
+},
+"644": {
+"start": "2016-03-16",
+"name": "CROC 2016 - Qualification"
+},
+"645": {
+"start": "2016-03-18",
+"name": "CROC 2016 - Elimination Round"
+},
+"646": {
+"start": "2016-03-21",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2016 - \u041e\u0437\u043d\u0430\u043a\u043e\u043c\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0439 \u0420\u0430\u0443\u043d\u0434 1"
+},
+"647": {
+"start": "2016-03-24",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2016 - \u041e\u0437\u043d\u0430\u043a\u043e\u043c\u0438\u0442\u0435\u043b\u044c\u043d\u044b\u0439 \u0420\u0430\u0443\u043d\u0434 2"
+},
+"648": {
+"start": "2016-03-23",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2016 - \u041e\u0442\u0431\u043e\u0440\u043e\u0447\u043d\u044b\u0439 \u0420\u0430\u0443\u043d\u0434 1"
+},
+"649": {
+"start": "2016-03-26",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2016 - \u041e\u0442\u0431\u043e\u0440\u043e\u0447\u043d\u044b\u0439 \u0420\u0430\u0443\u043d\u0434 2"
+},
+"650": {
+"start": "2016-03-07",
+"name": "Codeforces Round 345 (Div. 1)"
+},
+"651": {
+"start": "2016-03-07",
+"name": "Codeforces Round 345 (Div. 2)"
+},
+"652": {
+"start": "2016-03-25",
+"name": "Educational Codeforces Round 10"
+},
+"653": {
+"start": "2016-03-19",
+"name": "IndiaHacks 2016 - Online Edition (Div. 1 + Div. 2)"
+},
+"656": {
+"start": "2016-04-01",
+"name": "April Fools Day Contest 2016"
+},
+"658": {
+"start": "2016-03-28",
+"name": "VK Cup 2016 - Round 1 (Div. 2 Edition)"
+},
+"659": {
+"start": "2016-03-30",
+"name": "Codeforces Round 346 (Div. 2)"
+},
+"660": {
+"start": "2016-04-08",
+"name": "Educational Codeforces Round 11"
+},
+"662": {
+"start": "2016-04-15",
+"name": "CROC 2016 - Final Round [Private, For Onsite Finalists Only]"
+},
+"663": {
+"start": "2016-04-16",
+"name": "Codeforces Round 347 (Div. 1)"
+},
+"664": {
+"start": "2016-04-16",
+"name": "Codeforces Round 347 (Div. 2)"
+},
+"665": {
+"start": "2016-04-20",
+"name": "Educational Codeforces Round 12"
+},
+"666": {
+"start": "2016-04-29",
+"name": "Codeforces Round 349 (Div. 1)"
+},
+"667": {
+"start": "2016-04-29",
+"name": "Codeforces Round 349 (Div. 2)"
+},
+"669": {
+"start": "2016-04-24",
+"name": "Codeforces Round 348 (VK Cup 2016 Round 2, Div. 2 Edition)"
+},
+"670": {
+"start": "2016-05-05",
+"name": "Codeforces Round 350 (Div. 2)"
+},
+"671": {
+"start": "2016-05-11",
+"name": "Codeforces Round 352 (Div. 1)"
+},
+"672": {
+"start": "2016-05-11",
+"name": "Codeforces Round 352 (Div. 2)"
+},
+"673": {
+"start": "2016-05-07",
+"name": "Codeforces Round 351 (VK Cup 2016 Round 3, Div. 2 Edition)"
+},
+"675": {
+"start": "2016-05-16",
+"name": "Codeforces Round 353 (Div. 2)"
+},
+"676": {
+"start": "2016-05-25",
+"name": "Codeforces Round 354 (Div. 2)"
+},
+"677": {
+"start": "2016-06-01",
+"name": "Codeforces Round 355 (Div. 2)"
+},
+"678": {
+"start": "2016-06-13",
+"name": "Educational Codeforces Round 13"
+},
+"679": {
+"start": "2016-06-08",
+"name": "Codeforces Round 356 (Div. 1)"
+},
+"680": {
+"start": "2016-06-08",
+"name": "Codeforces Round 356 (Div. 2)"
+},
+"681": {
+"start": "2016-06-14",
+"name": "Codeforces Round 357 (Div. 2)"
+},
+"682": {
+"start": "2016-06-17",
+"name": "Codeforces Round 358 (Div. 2)"
+},
+"683": {
+"start": "2016-06-16",
+"name": "Surprise Language Round 8"
+},
+"685": {
+"start": "2016-06-23",
+"name": "Codeforces Round 359 (Div. 1)"
+},
+"686": {
+"start": "2016-06-23",
+"name": "Codeforces Round 359 (Div. 2)"
+},
+"687": {
+"start": "2016-06-29",
+"name": "Codeforces Round 360 (Div. 1)"
+},
+"688": {
+"start": "2016-06-29",
+"name": "Codeforces Round 360 (Div. 2)"
+},
+"689": {
+"start": "2016-07-06",
+"name": "Codeforces Round 361 (Div. 2)"
+},
+"690": {
+"start": "2016-07-10",
+"name": "Helvetic Coding Contest 2016 online mirror (teams, unrated)"
+},
+"691": {
+"start": "2016-07-13",
+"name": "Educational Codeforces Round 14"
+},
+"695": {
+"start": "2016-07-03",
+"name": "VK Cup 2016 - Finals"
+},
+"696": {
+"start": "2016-07-14",
+"name": "Codeforces Round 362 (Div. 1)"
+},
+"697": {
+"start": "2016-07-14",
+"name": "Codeforces Round 362 (Div. 2)"
+},
+"698": {
+"start": "2016-07-19",
+"name": "Codeforces Round 363 (Div. 1)"
+},
+"699": {
+"start": "2016-07-19",
+"name": "Codeforces Round 363 (Div. 2)"
+},
+"700": {
+"start": "2016-07-22",
+"name": "Codeforces Round 364 (Div. 1)"
+},
+"701": {
+"start": "2016-07-22",
+"name": "Codeforces Round 364 (Div. 2)"
+},
+"702": {
+"start": "2016-07-29",
+"name": "Educational Codeforces Round 15"
+},
+"703": {
+"start": "2016-08-04",
+"name": "Codeforces Round 365 (Div. 2)"
+},
+"704": {
+"start": "2016-08-07",
+"name": "Codeforces Round 366 (Div. 1)"
+},
+"705": {
+"start": "2016-08-07",
+"name": "Codeforces Round 366 (Div. 2)"
+},
+"706": {
+"start": "2016-08-11",
+"name": "Codeforces Round 367 (Div. 2)"
+},
+"707": {
+"start": "2016-08-20",
+"name": "Codeforces Round 368 (Div. 2)"
+},
+"708": {
+"start": "2016-08-24",
+"name": "AIM Tech Round 3 (Div. 1)"
+},
+"709": {
+"start": "2016-08-24",
+"name": "AIM Tech Round 3 (Div. 2)"
+},
+"710": {
+"start": "2016-08-22",
+"name": "Educational Codeforces Round 16"
+},
+"711": {
+"start": "2016-08-29",
+"name": "Codeforces Round 369 (Div. 2)"
+},
+"712": {
+"start": "2016-09-10",
+"name": "Codeforces Round 370 (Div. 2)"
+},
+"713": {
+"start": "2016-09-13",
+"name": "Codeforces Round 371 (Div. 1)"
+},
+"714": {
+"start": "2016-09-13",
+"name": "Codeforces Round 371 (Div. 2)"
+},
+"715": {
+"start": "2016-09-17",
+"name": "Codeforces Round 372 (Div. 1)"
+},
+"716": {
+"start": "2016-09-17",
+"name": "Codeforces Round 372 (Div. 2)"
+},
+"717": {
+"start": "2016-09-11",
+"name": "Bubble Cup 9 - Finals [Online Mirror]"
+},
+"718": {
+"start": "2016-09-23",
+"name": "Codeforces Round 373 (Div. 1)"
+},
+"719": {
+"start": "2016-09-23",
+"name": "Codeforces Round 373 (Div. 2)"
+},
+"720": {
+"start": "2016-09-18",
+"name": "Russian Code Cup 2016 - Finals [Unofficial Mirror, Div. 1 Only Recommended]"
+},
+"721": {
+"start": "2016-09-30",
+"name": "Codeforces Round 374 (Div. 2)"
+},
+"722": {
+"start": "2016-10-01",
+"name": "Intel Code Challenge Elimination Round (Div. 1 + Div. 2, combined)"
+},
+"723": {
+"start": "2016-10-03",
+"name": "Codeforces Round 375 (Div. 2)"
+},
+"724": {
+"start": "2016-10-08",
+"name": "Intel Code Challenge Final Round (Div. 1 + Div. 2, Combined)"
+},
+"725": {
+"start": "2016-10-22",
+"name": "Canada Cup 2016"
+},
+"727": {
+"start": "2016-10-15",
+"name": "Technocup 2017 - Elimination Round 1 (Unofficially Open for Everyone, Rated for Div. 2)"
+},
+"729": {
+"start": "2016-11-20",
+"name": "Technocup 2017 - Elimination Round 2"
+},
+"730": {
+"start": "2016-10-23",
+"name": "2016-2017 ACM-ICPC, NEERC, Southern Subregional Contest (Online Mirror, ACM-ICPC Rules, Teams Preferred)"
+},
+"731": {
+"start": "2016-10-16",
+"name": "Codeforces Round 376 (Div. 2)"
+},
+"732": {
+"start": "2016-10-17",
+"name": "Codeforces Round 377 (Div. 2)"
+},
+"733": {
+"start": "2016-10-31",
+"name": "Codeforces Round 378 (Div. 2)"
+},
+"734": {
+"start": "2016-11-15",
+"name": "Codeforces Round 379 (Div. 2)"
+},
+"735": {
+"start": "2016-11-27",
+"name": "Codeforces Round 382 (Div. 2)"
+},
+"736": {
+"start": "2016-11-27",
+"name": "Codeforces Round 382 (Div. 1)"
+},
+"739": {
+"start": "2016-11-23",
+"name": "Codeforces Round 381 (Div. 1)"
+},
+"740": {
+"start": "2016-11-23",
+"name": "Codeforces Round 381 (Div. 2)"
+},
+"741": {
+"start": "2016-12-06",
+"name": "Codeforces Round 383 (Div. 1)"
+},
+"742": {
+"start": "2016-12-06",
+"name": "Codeforces Round 383 (Div. 2)"
+},
+"743": {
+"start": "2016-12-14",
+"name": "Codeforces Round 384 (Div. 2)"
+},
+"744": {
+"start": "2016-12-17",
+"name": "Codeforces Round 385 (Div. 1)"
+},
+"745": {
+"start": "2016-12-17",
+"name": "Codeforces Round 385 (Div. 2)"
+},
+"746": {
+"start": "2016-12-18",
+"name": "Codeforces Round 386 (Div. 2)"
+},
+"747": {
+"start": "2016-12-19",
+"name": "Codeforces Round 387 (Div. 2)"
+},
+"748": {
+"start": "2016-12-25",
+"name": "Technocup 2017 - Elimination Round 3"
+},
+"749": {
+"start": "2016-12-19",
+"name": "Codeforces Round 388 (Div. 2)"
+},
+"750": {
+"start": "2016-12-30",
+"name": "Good Bye 2016"
+},
+"753": {
+"start": "2016-12-29",
+"name": "Testing Round 13"
+},
+"754": {
+"start": "2017-01-06",
+"name": "Codeforces Round 390 (Div. 2)"
+},
+"755": {
+"start": "2017-01-15",
+"name": "8VC Venture Cup 2017 - Elimination Round"
+},
+"756": {
+"start": "2017-01-22",
+"name": "8VC Venture Cup 2017 - Final Round"
+},
+"757": {
+"start": "2017-01-12",
+"name": "Codecraft-17 and Codeforces Round 391 (Div. 1 + Div. 2, combined)"
+},
+"758": {
+"start": "2017-01-19",
+"name": "Codeforces Round 392 (Div. 2)"
+},
+"760": {
+"start": "2017-01-22",
+"name": "Codeforces Round 393 (Div. 2) (8VC Venture Cup 2017 - Final Round Div. 2 Edition)"
+},
+"761": {
+"start": "2017-01-31",
+"name": "Codeforces Round 394 (Div. 2)"
+},
+"762": {
+"start": "2017-01-25",
+"name": "Educational Codeforces Round 17"
+},
+"763": {
+"start": "2017-02-02",
+"name": "Codeforces Round 395 (Div. 1)"
+},
+"764": {
+"start": "2017-02-02",
+"name": "Codeforces Round 395 (Div. 2)"
+},
+"765": {
+"start": "2017-02-14",
+"name": "Codeforces Round 397 by Kaspersky Lab and Barcelona Bootcamp (Div. 1 + Div. 2 combined)"
+},
+"766": {
+"start": "2017-02-07",
+"name": "Codeforces Round 396 (Div. 2)"
+},
+"767": {
+"start": "2017-02-18",
+"name": "Codeforces Round 398 (Div. 2)"
+},
+"768": {
+"start": "2017-02-20",
+"name": "Divide by Zero 2017 and Codeforces Round 399 (Div. 1 + Div. 2, combined)"
+},
+"769": {
+"start": "2017-03-04",
+"name": "VK Cup 2017 - Qualification 1"
+},
+"770": {
+"start": "2017-03-11",
+"name": "VK Cup 2017 - Qualification 2"
+},
+"771": {
+"start": "2017-03-18",
+"name": "VK Cup 2017 - Round 1"
+},
+"772": {
+"start": "2017-04-16",
+"name": "VK Cup 2017 - Round 2"
+},
+"773": {
+"start": "2017-05-07",
+"name": "VK Cup 2017 - Round 3"
+},
+"774": {
+"start": "2017-04-05",
+"name": "VK Cup 2017 - Wild Card Round 1"
+},
+"776": {
+"start": "2017-02-23",
+"name": "ICM Technex 2017 and Codeforces Round 400 (Div. 1 + Div. 2, combined)"
+},
+"777": {
+"start": "2017-02-24",
+"name": "Codeforces Round 401 (Div. 2)"
+},
+"778": {
+"start": "2017-02-26",
+"name": "Codeforces Round 402 (Div. 1)"
+},
+"779": {
+"start": "2017-02-26",
+"name": "Codeforces Round 402 (Div. 2)"
+},
+"780": {
+"start": "2017-03-05",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2017 - \u0424\u0438\u043d\u0430\u043b (\u0442\u043e\u043b\u044c\u043a\u043e \u0434\u043b\u044f \u043e\u043d\u0441\u0430\u0439\u0442-\u0444\u0438\u043d\u0430\u043b\u0438\u0441\u0442\u043e\u0432)"
+},
+"784": {
+"start": "2017-03-31",
+"name": "April Fools Contest 2017"
+},
+"785": {
+"start": "2017-03-15",
+"name": "Codeforces Round 404 (Div. 2)"
+},
+"786": {
+"start": "2017-03-23",
+"name": "Codeforces Round 406 (Div. 1)"
+},
+"787": {
+"start": "2017-03-23",
+"name": "Codeforces Round 406 (Div. 2)"
+},
+"788": {
+"start": "2017-03-29",
+"name": "Codeforces Round 407 (Div. 1)"
+},
+"789": {
+"start": "2017-03-29",
+"name": "Codeforces Round 407 (Div. 2)"
+},
+"791": {
+"start": "2017-03-18",
+"name": "Codeforces Round 405 (rated, Div. 2, based on VK Cup 2017 Round 1)"
+},
+"792": {
+"start": "2017-03-27",
+"name": "Educational Codeforces Round 18"
+},
+"793": {
+"start": "2017-04-23",
+"name": "Tinkoff Challenge - Elimination Round"
+},
+"794": {
+"start": "2017-05-13",
+"name": "Tinkoff Challenge - Final Round (Codeforces Round 414, rated, Div. 1 + Div. 2)"
+},
+"796": {
+"start": "2017-04-10",
+"name": "Codeforces Round 408 (Div. 2)"
+},
+"797": {
+"start": "2017-04-15",
+"name": "Educational Codeforces Round 19"
+},
+"798": {
+"start": "2017-04-21",
+"name": "Codeforces Round 410 (Div. 2)"
+},
+"799": {
+"start": "2017-05-11",
+"name": "Playrix Codescapes Cup (Codeforces Round 413, rated, Div. 1 + Div. 2)"
+},
+"801": {
+"start": "2017-04-16",
+"name": "Codeforces Round 409 (rated, Div. 2, based on VK Cup 2017 Round 2)"
+},
+"802": {
+"start": "2017-05-28",
+"name": "Helvetic Coding Contest 2017 online mirror (teams allowed, unrated)"
+},
+"803": {
+"start": "2017-04-28",
+"name": "Educational Codeforces Round 20"
+},
+"804": {
+"start": "2017-05-04",
+"name": "Codeforces Round 411 (Div. 1)"
+},
+"805": {
+"start": "2017-05-04",
+"name": "Codeforces Round 411 (Div. 2)"
+},
+"807": {
+"start": "2017-05-07",
+"name": "Codeforces Round 412 (rated, Div. 2, base on VK Cup 2017 Round 3)"
+},
+"808": {
+"start": "2017-05-15",
+"name": "Educational Codeforces Round 21"
+},
+"809": {
+"start": "2017-05-20",
+"name": "Codeforces Round 415 (Div. 1)"
+},
+"810": {
+"start": "2017-05-20",
+"name": "Codeforces Round 415 (Div. 2)"
+},
+"811": {
+"start": "2017-05-27",
+"name": "Codeforces Round 416 (Div. 2)"
+},
+"812": {
+"start": "2017-06-01",
+"name": "Codeforces Round 417 (Div. 2)"
+},
+"813": {
+"start": "2017-06-05",
+"name": "Educational Codeforces Round 22"
+},
+"814": {
+"start": "2017-06-07",
+"name": "Codeforces Round 418 (Div. 2)"
+},
+"815": {
+"start": "2017-06-17",
+"name": "Codeforces Round 419 (Div. 1)"
+},
+"816": {
+"start": "2017-06-17",
+"name": "Codeforces Round 419 (Div. 2)"
+},
+"817": {
+"start": "2017-06-15",
+"name": "Educational Codeforces Round 23"
+},
+"818": {
+"start": "2017-06-29",
+"name": "Educational Codeforces Round 24"
+},
+"819": {
+"start": "2017-06-27",
+"name": "Codeforces Round 421 (Div. 1)"
+},
+"820": {
+"start": "2017-06-27",
+"name": "Codeforces Round 421 (Div. 2)"
+},
+"821": {
+"start": "2017-06-25",
+"name": "Codeforces Round 420 (Div. 2)"
+},
+"822": {
+"start": "2017-07-02",
+"name": "Codeforces Round 422 (Div. 2)"
+},
+"823": {
+"start": "2017-07-09",
+"name": "VK Cup 2017 - Finals"
+},
+"825": {
+"start": "2017-07-16",
+"name": "Educational Codeforces Round 25"
+},
+"827": {
+"start": "2017-07-11",
+"name": "Codeforces Round 423 (Div. 1, rated, based on VK Cup Finals)"
+},
+"828": {
+"start": "2017-07-11",
+"name": "Codeforces Round 423 (Div. 2, rated, based on VK Cup Finals)"
+},
+"830": {
+"start": "2017-07-13",
+"name": "Codeforces Round 424 (Div. 1, rated, based on VK Cup Finals)"
+},
+"831": {
+"start": "2017-07-13",
+"name": "Codeforces Round 424 (Div. 2, rated, based on VK Cup Finals)"
+},
+"832": {
+"start": "2017-07-24",
+"name": "Codeforces Round 425 (Div. 2)"
+},
+"833": {
+"start": "2017-07-30",
+"name": "Codeforces Round 426 (Div. 1)"
+},
+"834": {
+"start": "2017-07-30",
+"name": "Codeforces Round 426 (Div. 2)"
+},
+"835": {
+"start": "2017-07-31",
+"name": "Codeforces Round 427 (Div. 2)"
+},
+"837": {
+"start": "2017-08-03",
+"name": "Educational Codeforces Round 26"
+},
+"838": {
+"start": "2017-08-07",
+"name": "IndiaHacks 2nd Elimination 2017 (unofficial, unrated mirror, ICPC rules)"
+},
+"839": {
+"start": "2017-08-12",
+"name": "Codeforces Round 428 (Div. 2)"
+},
+"840": {
+"start": "2017-08-18",
+"name": "Codeforces Round 429 (Div. 1)"
+},
+"841": {
+"start": "2017-08-18",
+"name": "Codeforces Round 429 (Div. 2)"
+},
+"843": {
+"start": "2017-08-24",
+"name": "AIM Tech Round 4 (Div. 1)"
+},
+"844": {
+"start": "2017-08-24",
+"name": "AIM Tech Round 4 (Div. 2)"
+},
+"845": {
+"start": "2017-08-21",
+"name": "Educational Codeforces Round 27"
+},
+"846": {
+"start": "2017-09-05",
+"name": "Educational Codeforces Round 28"
+},
+"847": {
+"start": "2017-09-18",
+"name": "2017-2018 ACM-ICPC, NEERC, Southern Subregional Contest, qualification stage (Online Mirror, ACM-ICPC Rules, Teams Preferred)"
+},
+"848": {
+"start": "2017-09-01",
+"name": "Codeforces Round 431 (Div. 1)"
+},
+"849": {
+"start": "2017-09-01",
+"name": "Codeforces Round 431 (Div. 2)"
+},
+"850": {
+"start": "2017-09-04",
+"name": "Codeforces Round 432 (Div. 1, based on IndiaHacks Final Round 2017)"
+},
+"851": {
+"start": "2017-09-04",
+"name": "Codeforces Round 432 (Div. 2, based on IndiaHacks Final Round 2017)"
+},
+"852": {
+"start": "2017-09-03",
+"name": "Bubble Cup X - Finals [Online Mirror]"
+},
+"853": {
+"start": "2017-09-06",
+"name": "Codeforces Round 433 (Div. 1, based on Olympiad of Metropolises)"
+},
+"854": {
+"start": "2017-09-06",
+"name": "Codeforces Round 433 (Div. 2, based on Olympiad of Metropolises)"
+},
+"855": {
+"start": "2017-09-24",
+"name": "Manthan, Codefest 17"
+},
+"856": {
+"start": "2017-09-10",
+"name": "Russian Code Cup 2017 - Finals [Unofficial Mirror, Div. 1 Only Recommended, Teams Allowed]"
+},
+"858": {
+"start": "2017-09-17",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2018 - \u041e\u0442\u0431\u043e\u0440\u043e\u0447\u043d\u044b\u0439 \u0420\u0430\u0443\u043d\u0434 1"
+},
+"859": {
+"start": "2017-09-16",
+"name": "MemSQL Start[c]UP 3.0 - Round 1"
+},
+"860": {
+"start": "2017-09-17",
+"name": "Codeforces Round 434 (Div. 1, based on Technocup 2018 Elimination Round 1)"
+},
+"862": {
+"start": "2017-09-19",
+"name": "Codeforces Round 435 (Div. 2)"
+},
+"863": {
+"start": "2017-09-21",
+"name": "Educational Codeforces Round 29"
+},
+"864": {
+"start": "2017-09-25",
+"name": "Codeforces Round 436 (Div. 2)"
+},
+"865": {
+"start": "2017-09-30",
+"name": "MemSQL Start[c]UP 3.0 - Round 2 (onsite finalists)"
+},
+"867": {
+"start": "2017-09-30",
+"name": "Codeforces Round 437 (Div. 2, based on MemSQL Start[c]UP 3.0 - Round 2)"
+},
+"868": {
+"start": "2017-10-05",
+"name": "Codeforces Round 438 by Sberbank and Barcelona Bootcamp (Div. 1 + Div. 2 combined)"
+},
+"869": {
+"start": "2017-10-06",
+"name": "Codeforces Round 439 (Div. 2)"
+},
+"870": {
+"start": "2017-10-15",
+"name": "Technocup 2018 - Elimination Round 2"
+},
+"871": {
+"start": "2017-10-15",
+"name": "Codeforces Round 440 (Div. 1, based on Technocup 2018 Elimination Round 2)"
+},
+"873": {
+"start": "2017-10-12",
+"name": "Educational Codeforces Round 30"
+},
+"875": {
+"start": "2017-10-16",
+"name": "Codeforces Round 441 (Div. 1, by Moscow Team Olympiad)"
+},
+"876": {
+"start": "2017-10-16",
+"name": "Codeforces Round 441 (Div. 2, by Moscow Team Olympiad)"
+},
+"877": {
+"start": "2017-10-23",
+"name": "Codeforces Round 442 (Div. 2)"
+},
+"878": {
+"start": "2017-10-26",
+"name": "Codeforces Round 443 (Div. 1)"
+},
+"879": {
+"start": "2017-10-26",
+"name": "Codeforces Round 443 (Div. 2)"
+},
+"883": {
+"start": "2017-10-21",
+"name": "2017-2018 ACM-ICPC, NEERC, Southern Subregional Contest (Online Mirror, ACM-ICPC Rules, Teams Preferred)"
+},
+"884": {
+"start": "2017-10-27",
+"name": "Educational Codeforces Round 31"
+},
+"886": {
+"start": "2017-11-12",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2018 - \u041e\u0442\u0431\u043e\u0440\u043e\u0447\u043d\u044b\u0439 \u0420\u0430\u0443\u043d\u0434 3"
+},
+"887": {
+"start": "2017-11-03",
+"name": "Codeforces Round 444 (Div. 2)"
+},
+"888": {
+"start": "2017-11-09",
+"name": "Educational Codeforces Round 32"
+},
+"889": {
+"start": "2017-11-12",
+"name": "Codeforces Round 445 (Div. 1, based on Technocup 2018 Elimination Round 3)"
+},
+"891": {
+"start": "2017-11-17",
+"name": "Codeforces Round 446 (Div. 1)"
+},
+"892": {
+"start": "2017-11-17",
+"name": "Codeforces Round 446 (Div. 2)"
+},
+"893": {
+"start": "2017-11-23",
+"name": "Educational Codeforces Round 33 (Rated for Div. 2)"
+},
+"894": {
+"start": "2017-11-19",
+"name": "Codeforces Round 447 (Div. 2)"
+},
+"895": {
+"start": "2017-11-26",
+"name": "Codeforces Round 448 (Div. 2)"
+},
+"896": {
+"start": "2017-12-02",
+"name": "Codeforces Round 449 (Div. 1)"
+},
+"897": {
+"start": "2017-12-02",
+"name": "Codeforces Round 449 (Div. 2)"
+},
+"898": {
+"start": "2017-12-16",
+"name": "Codeforces Round 451 (Div. 2)"
+},
+"899": {
+"start": "2017-12-17",
+"name": "Codeforces Round 452 (Div. 2)"
+},
+"900": {
+"start": "2017-12-11",
+"name": "Codeforces Round 450 (Div. 2)"
+},
+"901": {
+"start": "2017-12-19",
+"name": "Codeforces Round 453 (Div. 1)"
+},
+"902": {
+"start": "2017-12-19",
+"name": "Codeforces Round 453 (Div. 2)"
+},
+"903": {
+"start": "2017-12-12",
+"name": "Educational Codeforces Round 34 (Rated for Div. 2)"
+},
+"904": {
+"start": "2017-12-23",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2018 - \u041e\u0442\u0431\u043e\u0440\u043e\u0447\u043d\u044b\u0439 \u0420\u0430\u0443\u043d\u0434 4"
+},
+"906": {
+"start": "2017-12-23",
+"name": "Codeforces Round 454 (Div. 1, based on Technocup 2018 Elimination Round 4)"
+},
+"908": {
+"start": "2017-12-29",
+"name": "Good Bye 2017"
+},
+"909": {
+"start": "2017-12-27",
+"name": "Codeforces Round 455 (Div. 2)"
+},
+"910": {
+"start": "2017-12-22",
+"name": "Testing Round 14 (Unrated)"
+},
+"911": {
+"start": "2017-12-28",
+"name": "Educational Codeforces Round 35 (Rated for Div. 2)"
+},
+"912": {
+"start": "2018-01-05",
+"name": "Codeforces Round 456 (Div. 2)"
+},
+"913": {
+"start": "2018-01-08",
+"name": "Hello 2018"
+},
+"914": {
+"start": "2018-01-20",
+"name": "Codecraft-18 and Codeforces Round 458 (Div. 1 + Div. 2, combined)"
+},
+"915": {
+"start": "2018-01-13",
+"name": "Educational Codeforces Round 36 (Rated for Div. 2)"
+},
+"916": {
+"start": "2018-01-19",
+"name": "Codeforces Round 457 (Div. 2)"
+},
+"917": {
+"start": "2018-01-29",
+"name": "Codeforces Round 459 (Div. 1)"
+},
+"918": {
+"start": "2018-01-29",
+"name": "Codeforces Round 459 (Div. 2)"
+},
+"919": {
+"start": "2018-01-31",
+"name": "Codeforces Round 460 (Div. 2)"
+},
+"920": {
+"start": "2018-02-02",
+"name": "Educational Codeforces Round 37 (Rated for Div. 2)"
+},
+"922": {
+"start": "2018-02-07",
+"name": "Codeforces Round 461 (Div. 2)"
+},
+"923": {
+"start": "2018-03-10",
+"name": "VK Cup 2018 - Round 1"
+},
+"924": {
+"start": "2018-03-24",
+"name": "VK Cup 2018 - Round 2"
+},
+"925": {
+"start": "2018-04-29",
+"name": "VK Cup 2018 - Round 3"
+},
+"926": {
+"start": "2018-03-17",
+"name": "VK Cup 2018 - Wild-card Round 1"
+},
+"928": {
+"start": "2018-02-24",
+"name": "VK Cup 2018 - \u041a\u0432\u0430\u043b\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f 1"
+},
+"929": {
+"start": "2018-03-02",
+"name": "VK Cup 2018 - \u041a\u0432\u0430\u043b\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f 2"
+},
+"930": {
+"start": "2018-03-04",
+"name": "Codeforces Round 468 (Div. 1, based on Technocup 2018 Final Round)"
+},
+"931": {
+"start": "2018-03-04",
+"name": "Codeforces Round 468 (Div. 2, based on Technocup 2018 Final Round)"
+},
+"932": {
+"start": "2018-02-15",
+"name": "ICM Technex 2018 and Codeforces Round 463 (Div. 1 + Div. 2, combined)"
+},
+"933": {
+"start": "2018-02-14",
+"name": "Codeforces Round 462 (Div. 1)"
+},
+"934": {
+"start": "2018-02-14",
+"name": "Codeforces Round 462 (Div. 2)"
+},
+"935": {
+"start": "2018-02-19",
+"name": "Codeforces Round 465 (Div. 2)"
+},
+"937": {
+"start": "2018-02-25",
+"name": "Codeforces Round 467 (Div. 2)"
+},
+"938": {
+"start": "2018-02-16",
+"name": "Educational Codeforces Round 38 (Rated for Div. 2)"
+},
+"939": {
+"start": "2018-02-17",
+"name": "Codeforces Round 464 (Div. 2)"
+},
+"940": {
+"start": "2018-02-24",
+"name": "Codeforces Round 466 (Div. 2)"
+},
+"946": {
+"start": "2018-03-06",
+"name": "Educational Codeforces Round 39 (Rated for Div. 2)"
+},
+"948": {
+"start": "2018-03-10",
+"name": "Codeforces Round 470 (rated, Div. 2, based on VK Cup 2018 Round 1)"
+},
+"949": {
+"start": "2018-03-09",
+"name": "Codeforces Round 469 (Div. 1)"
+},
+"950": {
+"start": "2018-03-09",
+"name": "Codeforces Round 469 (Div. 2)"
+},
+"952": {
+"start": "2018-04-01",
+"name": "April Fools Contest 2018"
+},
+"954": {
+"start": "2018-03-22",
+"name": "Educational Codeforces Round 40 (Rated for Div. 2)"
+},
+"955": {
+"start": "2018-03-23",
+"name": "Codeforces Round 471 (Div. 2)"
+},
+"957": {
+"start": "2018-03-24",
+"name": "Codeforces Round 472 (rated, Div. 2, based on VK Cup 2018 Round 2)"
+},
+"958": {
+"start": "2018-04-14",
+"name": "Helvetic Coding Contest 2018 online mirror (teams allowed, unrated)"
+},
+"959": {
+"start": "2018-04-03",
+"name": "Codeforces Round 473 (Div. 2)"
+},
+"960": {
+"start": "2018-04-07",
+"name": "Divide by Zero 2018 and Codeforces Round 474 (Div. 1 + Div. 2, combined)"
+},
+"961": {
+"start": "2018-04-04",
+"name": "Educational Codeforces Round 41 (Rated for Div. 2)"
+},
+"962": {
+"start": "2018-04-10",
+"name": "Educational Codeforces Round 42 (Rated for Div. 2)"
+},
+"963": {
+"start": "2018-04-17",
+"name": "Tinkoff Internship Warmup Round 2018 and Codeforces Round 475 (Div. 1)"
+},
+"964": {
+"start": "2018-04-17",
+"name": "Tinkoff Internship Warmup Round 2018 and Codeforces Round 475 (Div. 2)"
+},
+"965": {
+"start": "2018-04-25",
+"name": "Codeforces Round 476 (Div. 2) [Thanks, Telegram!]"
+},
+"967": {
+"start": "2018-04-29",
+"name": "Codeforces Round 477 (rated, Div. 2, based on VK Cup 2018 Round 3)"
+},
+"975": {
+"start": "2018-05-01",
+"name": "Codeforces Round 478 (Div. 2)"
+},
+"976": {
+"start": "2018-04-30",
+"name": "Educational Codeforces Round 43 (Rated for Div. 2)"
+},
+"977": {
+"start": "2018-05-06",
+"name": "Codeforces Round 479 (Div. 3)"
+},
+"978": {
+"start": "2018-05-13",
+"name": "Codeforces Round 481 (Div. 3)"
+},
+"979": {
+"start": "2018-05-14",
+"name": "Codeforces Round 482 (Div. 2)"
+},
+"980": {
+"start": "2018-05-08",
+"name": "Codeforces Round 480 (Div. 2)"
+},
+"981": {
+"start": "2018-05-27",
+"name": "Avito Code Challenge 2018"
+},
+"982": {
+"start": "2018-05-17",
+"name": "Codeforces Round 484 (Div. 2)"
+},
+"983": {
+"start": "2018-05-15",
+"name": "Codeforces Round 483 (Div. 1) [Thanks, Botan Investments and Victor Shaburov!]"
+},
+"984": {
+"start": "2018-05-15",
+"name": "Codeforces Round 483 (Div. 2) [Thanks, Botan Investments and Victor Shaburov!]"
+},
+"985": {
+"start": "2018-05-21",
+"name": "Educational Codeforces Round 44 (Rated for Div. 2)"
+},
+"986": {
+"start": "2018-05-29",
+"name": "Codeforces Round 485 (Div. 1)"
+},
+"987": {
+"start": "2018-05-29",
+"name": "Codeforces Round 485 (Div. 2)"
+},
+"988": {
+"start": "2018-06-01",
+"name": "Codeforces Round 486 (Div. 3)"
+},
+"989": {
+"start": "2018-06-11",
+"name": "Codeforces Round 487 (Div. 2)"
+},
+"990": {
+"start": "2018-06-10",
+"name": "Educational Codeforces Round 45 (Rated for Div. 2)"
+},
+"991": {
+"start": "2018-06-23",
+"name": "Codeforces Round 491 (Div. 2)"
+},
+"992": {
+"start": "2018-06-18",
+"name": "Codeforces Round 489 (Div. 2)"
+},
+"993": {
+"start": "2018-06-16",
+"name": "Codeforces Round 488 by NEAR (Div. 1)"
+},
+"994": {
+"start": "2018-06-16",
+"name": "Codeforces Round 488 by NEAR (Div. 2)"
+},
+"995": {
+"start": "2018-06-24",
+"name": "Codeforces Round 492 (Div. 1) [Thanks, uDebug!]"
+},
+"996": {
+"start": "2018-06-24",
+"name": "Codeforces Round 492 (Div. 2) [Thanks, uDebug!]"
+},
+"997": {
+"start": "2018-07-01",
+"name": "Codeforces Round 493 (Div. 1)"
+},
+"998": {
+"start": "2018-07-01",
+"name": "Codeforces Round 493 (Div. 2)"
+},
+"999": {
+"start": "2018-06-21",
+"name": "Codeforces Round 490 (Div. 3)"
+},
+"1000": {
+"start": "2018-06-27",
+"name": "Educational Codeforces Round 46 (Rated for Div. 2)"
+},
+"1003": {
+"start": "2018-07-03",
+"name": "Codeforces Round 494 (Div. 3)"
+},
+"1004": {
+"start": "2018-07-05",
+"name": "Codeforces Round 495 (Div. 2)"
+},
+"1005": {
+"start": "2018-07-09",
+"name": "Codeforces Round 496 (Div. 3)"
+},
+"1006": {
+"start": "2018-07-16",
+"name": "Codeforces Round 498 (Div. 3)"
+},
+"1007": {
+"start": "2018-07-13",
+"name": "Codeforces Round 497 (Div. 1)"
+},
+"1008": {
+"start": "2018-07-13",
+"name": "Codeforces Round 497 (Div. 2)"
+},
+"1009": {
+"start": "2018-07-14",
+"name": "Educational Codeforces Round 47 (Rated for Div. 2)"
+},
+"1010": {
+"start": "2018-07-26",
+"name": "Codeforces Round 499 (Div. 1)"
+},
+"1011": {
+"start": "2018-07-26",
+"name": "Codeforces Round 499 (Div. 2)"
+},
+"1012": {
+"start": "2018-07-30",
+"name": "Codeforces Round 500 (Div. 1) [based on EJOI]"
+},
+"1013": {
+"start": "2018-07-30",
+"name": "Codeforces Round 500 (Div. 2) [based on EJOI]"
+},
+"1015": {
+"start": "2018-07-31",
+"name": "Codeforces Round 501 (Div. 3)"
+},
+"1016": {
+"start": "2018-08-03",
+"name": "Educational Codeforces Round 48 (Rated for Div. 2)"
+},
+"1017": {
+"start": "2018-08-08",
+"name": "Codeforces Round 502 (in memory of Leopoldo Taravilse, Div. 1 + Div. 2)"
+},
+"1019": {
+"start": "2018-08-11",
+"name": "Codeforces Round 503 (by SIS, Div. 1)"
+},
+"1020": {
+"start": "2018-08-11",
+"name": "Codeforces Round 503 (by SIS, Div. 2)"
+},
+"1023": {
+"start": "2018-08-17",
+"name": "Codeforces Round 504 (rated, Div. 1 + Div. 2, based on VK Cup 2018 Final)"
+},
+"1025": {
+"start": "2018-08-19",
+"name": "Codeforces Round 505 (rated, Div. 1 + Div. 2, based on VK Cup 2018 Final)"
+},
+"1027": {
+"start": "2018-08-18",
+"name": "Educational Codeforces Round 49 (Rated for Div. 2)"
+},
+"1028": {
+"start": "2018-08-27",
+"name": "AIM Tech Round 5 (rated, Div. 1 + Div. 2)"
+},
+"1029": {
+"start": "2018-08-24",
+"name": "Codeforces Round 506 (Div. 3)"
+},
+"1030": {
+"start": "2018-09-23",
+"name": "Technocup 2019 - Elimination Round 1"
+},
+"1031": {
+"start": "2018-10-21",
+"name": "Technocup 2019 - Elimination Round 2"
+},
+"1032": {
+"start": "2018-11-18",
+"name": "Technocup 2019 - Elimination Round 3"
+},
+"1033": {
+"start": "2018-10-07",
+"name": "Lyft Level 5 Challenge 2018 - Elimination Round"
+},
+"1034": {
+"start": "2018-09-21",
+"name": "Codeforces Round 511 (Div. 1)"
+},
+"1036": {
+"start": "2018-09-07",
+"name": "Educational Codeforces Round 50 (Rated for Div. 2)"
+},
+"1037": {
+"start": "2018-09-02",
+"name": "Manthan, Codefest 18 (rated, Div. 1 + Div. 2)"
+},
+"1038": {
+"start": "2018-09-06",
+"name": "Codeforces Round 508 (Div. 2)"
+},
+"1039": {
+"start": "2018-09-05",
+"name": "Codeforces Round 507 (Div. 1, based on Olympiad of Metropolises)"
+},
+"1040": {
+"start": "2018-09-05",
+"name": "Codeforces Round 507 (Div. 2, based on Olympiad of Metropolises)"
+},
+"1041": {
+"start": "2018-09-16",
+"name": "Codeforces Round 509 (Div. 2)"
+},
+"1042": {
+"start": "2018-09-17",
+"name": "Codeforces Round 510 (Div. 2)"
+},
+"1043": {
+"start": "2018-10-28",
+"name": "Codeforces Round 519 by Botan Investments"
+},
+"1044": {
+"start": "2018-11-04",
+"name": "Lyft Level 5 Challenge 2018 - Final Round"
+},
+"1045": {
+"start": "2018-09-22",
+"name": "Bubble Cup 11 - Finals [Online Mirror, Div. 1]"
+},
+"1046": {
+"start": "2018-09-22",
+"name": "Bubble Cup 11 - Finals [Online Mirror, Div. 2]"
+},
+"1047": {
+"start": "2018-09-21",
+"name": "Codeforces Round 511 (Div. 2)"
+},
+"1051": {
+"start": "2018-09-20",
+"name": "Educational Codeforces Round 51 (Rated for Div. 2)"
+},
+"1054": {
+"start": "2018-10-18",
+"name": "Mail.Ru Cup 2018 Round 1"
+},
+"1055": {
+"start": "2018-11-10",
+"name": "Mail.Ru Cup 2018 Round 2"
+},
+"1056": {
+"start": "2018-11-25",
+"name": "Mail.Ru Cup 2018 Round 3"
+},
+"1057": {
+"start": "2018-10-12",
+"name": "Mail.Ru Cup 2018 - Practice Round"
+},
+"1059": {
+"start": "2018-10-05",
+"name": "Codeforces Round 514 (Div. 2)"
+},
+"1060": {
+"start": "2018-10-04",
+"name": "Codeforces Round 513 by Barcelona Bootcamp (rated, Div. 1 + Div. 2)"
+},
+"1061": {
+"start": "2018-11-22",
+"name": "Codeforces Round 523 (Div. 2)"
+},
+"1062": {
+"start": "2018-11-14",
+"name": "Codeforces Round 520 (Div. 2)"
+},
+"1063": {
+"start": "2018-10-14",
+"name": "Codeforces Round 516 (Div. 1, by Moscow Team Olympiad)"
+},
+"1064": {
+"start": "2018-10-14",
+"name": "Codeforces Round 516 (Div. 2, by Moscow Team Olympiad)"
+},
+"1065": {
+"start": "2018-10-11",
+"name": "Educational Codeforces Round 52 (Rated for Div. 2)"
+},
+"1066": {
+"start": "2018-10-12",
+"name": "Codeforces Round 515 (Div. 3)"
+},
+"1067": {
+"start": "2018-10-24",
+"name": "Codeforces Round 518 (Div. 1) [Thanks, Mail.Ru!]"
+},
+"1068": {
+"start": "2018-10-24",
+"name": "Codeforces Round 518 (Div. 2) [Thanks, Mail.Ru!]"
+},
+"1070": {
+"start": "2018-10-20",
+"name": "2018-2019 ICPC, NEERC, Southern Subregional Contest (Online Mirror, ACM-ICPC Rules, Teams Preferred)"
+},
+"1073": {
+"start": "2018-10-25",
+"name": "Educational Codeforces Round 53 (Rated for Div. 2)"
+},
+"1075": {
+"start": "2018-11-04",
+"name": "Lyft Level 5 Challenge 2018 - Final Round (Open Div. 2)"
+},
+"1076": {
+"start": "2018-11-12",
+"name": "Educational Codeforces Round 54 (Rated for Div. 2)"
+},
+"1077": {
+"start": "2018-11-16",
+"name": "Codeforces Round 521 (Div. 3)"
+},
+"1080": {
+"start": "2018-11-24",
+"name": "Codeforces Round 524 (Div. 2)"
+},
+"1081": {
+"start": "2018-12-16",
+"name": "Avito Cool Challenge 2018"
+},
+"1082": {
+"start": "2018-11-28",
+"name": "Educational Codeforces Round 55 (Rated for Div. 2)"
+},
+"1083": {
+"start": "2018-12-10",
+"name": "Codeforces Round 526 (Div. 1)"
+},
+"1084": {
+"start": "2018-12-10",
+"name": "Codeforces Round 526 (Div. 2)"
+},
+"1085": {
+"start": "2018-12-23",
+"name": "Technocup 2019 - Elimination Round 4"
+},
+"1088": {
+"start": "2018-12-04",
+"name": "Codeforces Round 525 (Div. 2)"
+},
+"1091": {
+"start": "2018-12-30",
+"name": "Good Bye 2018"
+},
+"1092": {
+"start": "2018-12-18",
+"name": "Codeforces Round 527 (Div. 3)"
+},
+"1093": {
+"start": "2018-12-15",
+"name": "Educational Codeforces Round 56 (Rated for Div. 2)"
+},
+"1095": {
+"start": "2018-12-27",
+"name": "Codeforces Round 529 (Div. 3)"
+},
+"1096": {
+"start": "2018-12-28",
+"name": "Educational Codeforces Round 57 (Rated for Div. 2)"
+},
+"1097": {
+"start": "2019-01-04",
+"name": "Hello 2019"
+},
+"1098": {
+"start": "2019-01-05",
+"name": "Codeforces Round 530 (Div. 1)"
+},
+"1099": {
+"start": "2019-01-05",
+"name": "Codeforces Round 530 (Div. 2)"
+},
+"1100": {
+"start": "2019-01-13",
+"name": "Codeforces Round 532 (Div. 2)"
+},
+"1101": {
+"start": "2019-01-11",
+"name": "Educational Codeforces Round 58 (Rated for Div. 2)"
+},
+"1102": {
+"start": "2019-01-09",
+"name": "Codeforces Round 531 (Div. 3)"
+},
+"1103": {
+"start": "2019-01-22",
+"name": "Codeforces Round 534 (Div. 1)"
+},
+"1104": {
+"start": "2019-01-22",
+"name": "Codeforces Round 534 (Div. 2)"
+},
+"1105": {
+"start": "2019-01-20",
+"name": "Codeforces Round 533 (Div. 2)"
+},
+"1106": {
+"start": "2019-01-31",
+"name": "Codeforces Round 536 (Div. 2)"
+},
+"1107": {
+"start": "2019-01-26",
+"name": "Educational Codeforces Round 59 (Rated for Div. 2)"
+},
+"1108": {
+"start": "2019-01-23",
+"name": "Codeforces Round 535 (Div. 3)"
+},
+"1109": {
+"start": "2019-02-16",
+"name": "Codeforces Round 539 (Div. 1)"
+},
+"1110": {
+"start": "2019-02-07",
+"name": "Codeforces Global Round 1"
+},
+"1111": {
+"start": "2019-02-03",
+"name": "CodeCraft-19 and Codeforces Round 537 (Div. 2)"
+},
+"1112": {
+"start": "2019-03-03",
+"name": "Technocup 2019 - Final"
+},
+"1113": {
+"start": "2019-02-16",
+"name": "Codeforces Round 539 (Div. 2)"
+},
+"1114": {
+"start": "2019-02-10",
+"name": "Codeforces Round 538 (Div. 2)"
+},
+"1117": {
+"start": "2019-02-18",
+"name": "Educational Codeforces Round 60 (Rated for Div. 2)"
+},
+"1118": {
+"start": "2019-02-19",
+"name": "Codeforces Round 540 (Div. 3)"
+},
+"1119": {
+"start": "2019-04-06",
+"name": "Codeforces Global Round 2"
+},
+"1121": {
+"start": "2019-03-03",
+"name": "Codeforces Round 543 (Div. 2, based on Technocup 2019 Final Round)"
+},
+"1129": {
+"start": "2019-02-24",
+"name": "Codeforces Round 542 [Alex Lopashev Thanks-Round] (Div. 1)"
+},
+"1130": {
+"start": "2019-02-24",
+"name": "Codeforces Round 542 [Alex Lopashev Thanks-Round] (Div. 2)"
+},
+"1131": {
+"start": "2019-02-23",
+"name": "Codeforces Round 541 (Div. 2)"
+},
+"1132": {
+"start": "2019-03-05",
+"name": "Educational Codeforces Round 61 (Rated for Div. 2)"
+},
+"1133": {
+"start": "2019-03-07",
+"name": "Codeforces Round 544 (Div. 3)"
+},
+"1136": {
+"start": "2019-03-11",
+"name": "Codeforces Round 546 (Div. 2)"
+},
+"1137": {
+"start": "2019-03-08",
+"name": "Codeforces Round 545 (Div. 1)"
+},
+"1138": {
+"start": "2019-03-08",
+"name": "Codeforces Round 545 (Div. 2)"
+},
+"1139": {
+"start": "2019-03-21",
+"name": "Codeforces Round 548 (Div. 2)"
+},
+"1140": {
+"start": "2019-03-22",
+"name": "Educational Codeforces Round 62 (Rated for Div. 2)"
+},
+"1141": {
+"start": "2019-03-19",
+"name": "Codeforces Round 547 (Div. 3)"
+},
+"1142": {
+"start": "2019-03-30",
+"name": "Codeforces Round 549 (Div. 1)"
+},
+"1143": {
+"start": "2019-03-30",
+"name": "Codeforces Round 549 (Div. 2)"
+},
+"1144": {
+"start": "2019-03-31",
+"name": "Codeforces Round 550 (Div. 3)"
+},
+"1145": {
+"start": "2019-04-01",
+"name": "April Fools Day Contest 2019"
+},
+"1146": {
+"start": "2019-04-20",
+"name": "Forethought Future Cup - Elimination Round"
+},
+"1147": {
+"start": "2019-05-04",
+"name": "Forethought Future Cup - Final Round (Onsite Finalists Only)"
+},
+"1148": {
+"start": "2019-06-01",
+"name": "Codeforces Global Round 3"
+},
+"1149": {
+"start": "2019-04-29",
+"name": "Codeforces Round 556 (Div. 1)"
+},
+"1150": {
+"start": "2019-04-29",
+"name": "Codeforces Round 556 (Div. 2)"
+},
+"1151": {
+"start": "2019-04-18",
+"name": "Codeforces Round 553 (Div. 2)"
+},
+"1152": {
+"start": "2019-04-24",
+"name": "Codeforces Round 554 (Div. 2)"
+},
+"1153": {
+"start": "2019-04-13",
+"name": "Codeforces Round 551 (Div. 2)"
+},
+"1154": {
+"start": "2019-04-16",
+"name": "Codeforces Round 552 (Div. 3)"
+},
+"1155": {
+"start": "2019-04-22",
+"name": "Educational Codeforces Round 63 (Rated for Div. 2)"
+},
+"1156": {
+"start": "2019-05-01",
+"name": "Educational Codeforces Round 64 (Rated for Div. 2)"
+},
+"1157": {
+"start": "2019-04-26",
+"name": "Codeforces Round 555 (Div. 3)"
+},
+"1158": {
+"start": "2019-05-12",
+"name": "Codeforces Round 559 (Div. 1)"
+},
+"1159": {
+"start": "2019-05-12",
+"name": "Codeforces Round 559 (Div. 2)"
+},
+"1162": {
+"start": "2019-05-04",
+"name": "Codeforces Round 557 (Div. 2) [based on Forethought Future Cup - Final Round]"
+},
+"1163": {
+"start": "2019-05-09",
+"name": "Codeforces Round 558 (Div. 2)"
+},
+"1165": {
+"start": "2019-05-14",
+"name": "Codeforces Round 560 (Div. 3)"
+},
+"1166": {
+"start": "2019-05-17",
+"name": "Codeforces Round 561 (Div. 2)"
+},
+"1167": {
+"start": "2019-05-15",
+"name": "Educational Codeforces Round 65 (Rated for Div. 2)"
+},
+"1168": {
+"start": "2019-05-26",
+"name": "Codeforces Round 562 (Div. 1)"
+},
+"1169": {
+"start": "2019-05-26",
+"name": "Codeforces Round 562 (Div. 2)"
+},
+"1170": {
+"start": "2019-05-28",
+"name": "Kotlin Heroes: Episode 1"
+},
+"1172": {
+"start": "2019-06-07",
+"name": "Codeforces Round 564 (Div. 1)"
+},
+"1173": {
+"start": "2019-06-07",
+"name": "Codeforces Round 564 (Div. 2)"
+},
+"1174": {
+"start": "2019-06-03",
+"name": "Codeforces Round 563 (Div. 2)"
+},
+"1175": {
+"start": "2019-06-05",
+"name": "Educational Codeforces Round 66 (Rated for Div. 2)"
+},
+"1176": {
+"start": "2019-06-09",
+"name": "Codeforces Round 565 (Div. 3)"
+},
+"1177": {
+"start": "2019-06-01",
+"name": "Testing Round 15 (Unrated)"
+},
+"1178": {
+"start": "2019-07-20",
+"name": "Codeforces Global Round 4"
+},
+"1179": {
+"start": "2019-06-21",
+"name": "Codeforces Round 569 (Div. 1)"
+},
+"1180": {
+"start": "2019-06-21",
+"name": "Codeforces Round 569 (Div. 2)"
+},
+"1181": {
+"start": "2019-06-16",
+"name": "Codeforces Round 567 (Div. 2)"
+},
+"1182": {
+"start": "2019-06-11",
+"name": "Codeforces Round 566 (Div. 2)"
+},
+"1183": {
+"start": "2019-06-26",
+"name": "Codeforces Round 570 (Div. 3)"
+},
+"1184": {
+"start": "2019-07-07",
+"name": "Helvetic Coding Contest 2019 online mirror (teams allowed, unrated)"
+},
+"1185": {
+"start": "2019-06-19",
+"name": "Codeforces Round 568 (Div. 2)"
+},
+"1186": {
+"start": "2019-06-28",
+"name": "Codeforces Round 571 (Div. 2)"
+},
+"1187": {
+"start": "2019-06-30",
+"name": "Educational Codeforces Round 67 (Rated for Div. 2)"
+},
+"1188": {
+"start": "2019-07-05",
+"name": "Codeforces Round 572 (Div. 1)"
+},
+"1189": {
+"start": "2019-07-05",
+"name": "Codeforces Round 572 (Div. 2)"
+},
+"1190": {
+"start": "2019-07-12",
+"name": "Codeforces Round 573 (Div. 1)"
+},
+"1191": {
+"start": "2019-07-12",
+"name": "Codeforces Round 573 (Div. 2)"
+},
+"1192": {
+"start": "2019-07-25",
+"name": "CEOI 2019 day 1 online mirror (unrated, IOI format)"
+},
+"1193": {
+"start": "2019-07-28",
+"name": "CEOI 2019 day 2 online mirror (unrated, IOI format)"
+},
+"1194": {
+"start": "2019-07-14",
+"name": "Educational Codeforces Round 68 (Rated for Div. 2)"
+},
+"1195": {
+"start": "2019-07-17",
+"name": "Codeforces Round 574 (Div. 2)"
+},
+"1196": {
+"start": "2019-07-24",
+"name": "Codeforces Round 575 (Div. 3)"
+},
+"1197": {
+"start": "2019-07-22",
+"name": "Educational Codeforces Round 69 (Rated for Div. 2)"
+},
+"1198": {
+"start": "2019-07-30",
+"name": "Codeforces Round 576 (Div. 1)"
+},
+"1199": {
+"start": "2019-07-30",
+"name": "Codeforces Round 576 (Div. 2)"
+},
+"1200": {
+"start": "2019-08-11",
+"name": "Codeforces Round 578 (Div. 2)"
+},
+"1201": {
+"start": "2019-08-04",
+"name": "Codeforces Round 577 (Div. 2)"
+},
+"1202": {
+"start": "2019-08-07",
+"name": "Educational Codeforces Round 70 (Rated for Div. 2)"
+},
+"1203": {
+"start": "2019-08-13",
+"name": "Codeforces Round 579 (Div. 3)"
+},
+"1204": {
+"start": "2019-08-20",
+"name": "Codeforces Round 581 (Div. 2)"
+},
+"1205": {
+"start": "2019-08-18",
+"name": "Codeforces Round 580 (Div. 1)"
+},
+"1206": {
+"start": "2019-08-18",
+"name": "Codeforces Round 580 (Div. 2)"
+},
+"1207": {
+"start": "2019-08-22",
+"name": "Educational Codeforces Round 71 (Rated for Div. 2)"
+},
+"1208": {
+"start": "2019-08-25",
+"name": "Manthan, Codefest 19 (open for everyone, rated, Div. 1 + Div. 2)"
+},
+"1209": {
+"start": "2019-09-14",
+"name": "Codeforces Round 584 - Dasha Code Championship - Elimination Round (rated, open for everyone, Div. 1 + Div. 2)"
+},
+"1210": {
+"start": "2019-09-22",
+"name": "Dasha Code Championship - SPb Finals Round (only for onsite-finalists)"
+},
+"1211": {
+"start": "2019-09-07",
+"name": "Kotlin Heroes: Episode 2"
+},
+"1212": {
+"start": "2019-08-31",
+"name": "Kotlin Heroes: Practice 2"
+},
+"1213": {
+"start": "2019-08-30",
+"name": "Codeforces Round 582 (Div. 3)"
+},
+"1214": {
+"start": "2019-09-04",
+"name": "Codeforces Round 583 (Div. 1 + Div. 2, based on Olympiad of Metropolises)"
+},
+"1215": {
+"start": "2019-09-15",
+"name": "Codeforces Round 585 (Div. 2)"
+},
+"1216": {
+"start": "2019-09-21",
+"name": "Codeforces Round 587 (Div. 3)"
+},
+"1217": {
+"start": "2019-09-05",
+"name": "Educational Codeforces Round 72 (Rated for Div. 2)"
+},
+"1218": {
+"start": "2019-09-15",
+"name": "Bubble Cup 12 - Finals [Online Mirror, unrated, Div. 1]"
+},
+"1219": {
+"start": "2019-09-15",
+"name": "Bubble Cup 12 - Finals [Online Mirror, unrated, Div. 2]"
+},
+"1220": {
+"start": "2019-09-18",
+"name": "Codeforces Round 586 (Div. 1 + Div. 2)"
+},
+"1221": {
+"start": "2019-09-19",
+"name": "Educational Codeforces Round 73 (Rated for Div. 2)"
+},
+"1223": {
+"start": "2019-10-06",
+"name": "Technocup 2020 - Elimination Round 1"
+},
+"1225": {
+"start": "2019-10-26",
+"name": "Technocup 2020 - Elimination Round 2"
+},
+"1227": {
+"start": "2019-11-24",
+"name": "Technocup 2020 - Elimination Round 3"
+},
+"1228": {
+"start": "2019-09-29",
+"name": "Codeforces Round 589 (Div. 2)"
+},
+"1230": {
+"start": "2019-09-23",
+"name": "Codeforces Round 588 (Div. 2)"
+},
+"1231": {
+"start": "2019-09-22",
+"name": "Dasha Code Championship - Novosibirsk Finals Round (only for onsite-finalists)"
+},
+"1234": {
+"start": "2019-10-01",
+"name": "Codeforces Round 590 (Div. 3)"
+},
+"1236": {
+"start": "2019-10-17",
+"name": "Codeforces Round 593 (Div. 2)"
+},
+"1237": {
+"start": "2019-10-16",
+"name": "Codeforces Global Round 5"
+},
+"1238": {
+"start": "2019-10-08",
+"name": "Educational Codeforces Round 74 (Rated for Div. 2)"
+},
+"1239": {
+"start": "2019-10-20",
+"name": "Codeforces Round 594 (Div. 1)"
+},
+"1240": {
+"start": "2019-10-06",
+"name": "Codeforces Round 591 (Div. 1, based on Technocup 2020 Elimination Round 1)"
+},
+"1242": {
+"start": "2019-11-06",
+"name": "Codeforces Round 599 (Div. 1)"
+},
+"1243": {
+"start": "2019-11-06",
+"name": "Codeforces Round 599 (Div. 2)"
+},
+"1244": {
+"start": "2019-10-13",
+"name": "Codeforces Round 592 (Div. 2)"
+},
+"1245": {
+"start": "2019-11-01",
+"name": "Codeforces Round 597 (Div. 2)"
+},
+"1246": {
+"start": "2019-10-26",
+"name": "Codeforces Round 596 (Div. 1, based on Technocup 2020 Elimination Round 2)"
+},
+"1248": {
+"start": "2019-10-20",
+"name": "Codeforces Round 594 (Div. 2)"
+},
+"1249": {
+"start": "2019-10-22",
+"name": "Codeforces Round 595 (Div. 3)"
+},
+"1251": {
+"start": "2019-10-24",
+"name": "Educational Codeforces Round 75 (Rated for Div. 2)"
+},
+"1253": {
+"start": "2019-11-16",
+"name": "Codeforces Round 600 (Div. 2)"
+},
+"1254": {
+"start": "2019-11-19",
+"name": "Codeforces Round 601 (Div. 1)"
+},
+"1255": {
+"start": "2019-11-19",
+"name": "Codeforces Round 601 (Div. 2)"
+},
+"1256": {
+"start": "2019-11-04",
+"name": "Codeforces Round 598 (Div. 3)"
+},
+"1257": {
+"start": "2019-11-13",
+"name": "Educational Codeforces Round 76 (Rated for Div. 2)"
+},
+"1259": {
+"start": "2019-12-14",
+"name": "Technocup 2020 - Elimination Round 4"
+},
+"1260": {
+"start": "2019-11-27",
+"name": "Educational Codeforces Round 77 (Rated for Div. 2)"
+},
+"1261": {
+"start": "2019-11-24",
+"name": "Codeforces Round 602 (Div. 1, based on Technocup 2020 Elimination Round 3)"
+},
+"1263": {
+"start": "2019-11-29",
+"name": "Codeforces Round 603 (Div. 2)"
+},
+"1264": {
+"start": "2019-12-05",
+"name": "Codeforces Round 604 (Div. 1)"
+},
+"1265": {
+"start": "2019-12-05",
+"name": "Codeforces Round 604 (Div. 2)"
+},
+"1266": {
+"start": "2019-12-17",
+"name": "Codeforces Global Round 6"
+},
+"1267": {
+"start": "2019-12-01",
+"name": "2019-2020 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)"
+},
+"1268": {
+"start": "2019-12-21",
+"name": "Codeforces Round 609 (Div. 1)"
+},
+"1269": {
+"start": "2019-12-21",
+"name": "Codeforces Round 609 (Div. 2)"
+},
+"1270": {
+"start": "2019-12-29",
+"name": "Good Bye 2019"
+},
+"1271": {
+"start": "2019-12-15",
+"name": "Codeforces Round 608 (Div. 2)"
+},
+"1272": {
+"start": "2019-12-12",
+"name": "Codeforces Round 605 (Div. 3)"
+},
+"1278": {
+"start": "2019-12-19",
+"name": "Educational Codeforces Round 78 (Rated for Div. 2)"
+},
+"1279": {
+"start": "2019-12-27",
+"name": "Educational Codeforces Round 79 (Rated for Div. 2)"
+},
+"1280": {
+"start": "2019-12-15",
+"name": "Codeforces Round 607 (Div. 1)"
+},
+"1281": {
+"start": "2019-12-15",
+"name": "Codeforces Round 607 (Div. 2)"
+},
+"1282": {
+"start": "2019-12-24",
+"name": "Codeforces Round 610 (Div. 2)"
+},
+"1283": {
+"start": "2019-12-28",
+"name": "Codeforces Round 611 (Div. 3)"
+},
+"1284": {
+"start": "2020-01-04",
+"name": "Hello 2020"
+},
+"1285": {
+"start": "2020-01-10",
+"name": "Codeforces Round 613 (Div. 2)"
+},
+"1286": {
+"start": "2020-01-05",
+"name": "Codeforces Round 612 (Div. 1)"
+},
+"1287": {
+"start": "2020-01-05",
+"name": "Codeforces Round 612 (Div. 2)"
+},
+"1288": {
+"start": "2020-01-14",
+"name": "Educational Codeforces Round 80 (Rated for Div. 2)"
+},
+"1290": {
+"start": "2020-02-02",
+"name": "Codeforces Round 616 (Div. 1)"
+},
+"1291": {
+"start": "2020-02-02",
+"name": "Codeforces Round 616 (Div. 2)"
+},
+"1292": {
+"start": "2020-01-19",
+"name": "Codeforces Round 614 (Div. 1)"
+},
+"1293": {
+"start": "2020-01-19",
+"name": "Codeforces Round 614 (Div. 2)"
+},
+"1294": {
+"start": "2020-01-22",
+"name": "Codeforces Round 615 (Div. 3)"
+},
+"1295": {
+"start": "2020-01-29",
+"name": "Educational Codeforces Round 81 (Rated for Div. 2)"
+},
+"1296": {
+"start": "2020-02-04",
+"name": "Codeforces Round 617 (Div. 3)"
+},
+"1297": {
+"start": "2020-02-27",
+"name": "Kotlin Heroes: Episode 3"
+},
+"1298": {
+"start": "2020-02-20",
+"name": "Kotlin Heroes: Practice 3"
+},
+"1299": {
+"start": "2020-02-09",
+"name": "Codeforces Round 618 (Div. 1)"
+},
+"1300": {
+"start": "2020-02-09",
+"name": "Codeforces Round 618 (Div. 2)"
+},
+"1301": {
+"start": "2020-02-13",
+"name": "Codeforces Round 619 (Div. 2)"
+},
+"1303": {
+"start": "2020-02-12",
+"name": "Educational Codeforces Round 82 (Rated for Div. 2)"
+},
+"1304": {
+"start": "2020-02-15",
+"name": "Codeforces Round 620 (Div. 2)"
+},
+"1305": {
+"start": "2020-03-03",
+"name": "Ozon Tech Challenge 2020 (Div.1 + Div.2, Rated, T-shirts + prizes!)"
+},
+"1307": {
+"start": "2020-02-17",
+"name": "Codeforces Round 621 (Div. 1 + Div. 2)"
+},
+"1310": {
+"start": "2020-02-23",
+"name": "VK Cup 2019-2020 - Elimination Round (Engine)"
+},
+"1311": {
+"start": "2020-02-24",
+"name": "Codeforces Round 624 (Div. 3)"
+},
+"1312": {
+"start": "2020-03-09",
+"name": "Educational Codeforces Round 83 (Rated for Div. 2)"
+},
+"1313": {
+"start": "2020-02-23",
+"name": "Codeforces Round 622 (Div. 2)"
+},
+"1315": {
+"start": "2020-02-23",
+"name": "Codeforces Round 623 (Div. 2, based on VK Cup 2019-2020 - Elimination Round, Engine)"
+},
+"1316": {
+"start": "2020-03-04",
+"name": "CodeCraft-20 (Div. 2)"
+},
+"1319": {
+"start": "2020-03-01",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2020 - \u0424\u0438\u043d\u0430\u043b"
+},
+"1321": {
+"start": "2020-03-01",
+"name": "Codeforces Round 625 (Div. 2, based on Technocup 2020 Final Round)"
+},
+"1322": {
+"start": "2020-03-07",
+"name": "Codeforces Round 626 (Div. 1, based on Moscow Open Olympiad in Informatics)"
+},
+"1323": {
+"start": "2020-03-07",
+"name": "Codeforces Round 626 (Div. 2, based on Moscow Open Olympiad in Informatics)"
+},
+"1324": {
+"start": "2020-03-12",
+"name": "Codeforces Round 627 (Div. 3)"
+},
+"1325": {
+"start": "2020-03-14",
+"name": "Codeforces Round 628 (Div. 2)"
+},
+"1326": {
+"start": "2020-03-19",
+"name": "Codeforces Global Round 7"
+},
+"1327": {
+"start": "2020-03-23",
+"name": "Educational Codeforces Round 84 (Rated for Div. 2)"
+},
+"1328": {
+"start": "2020-03-26",
+"name": "Codeforces Round 629 (Div. 3)"
+},
+"1329": {
+"start": "2020-04-03",
+"name": "Codeforces Round 631 (Div. 1) - Thanks, Denis aramis Shitov!"
+},
+"1330": {
+"start": "2020-04-03",
+"name": "Codeforces Round 631 (Div. 2) - Thanks, Denis aramis Shitov!"
+},
+"1331": {
+"start": "2020-04-01",
+"name": "April Fools Day Contest 2020"
+},
+"1332": {
+"start": "2020-03-31",
+"name": "Codeforces Round 630 (Div. 2)"
+},
+"1333": {
+"start": "2020-04-08",
+"name": "Codeforces Round 632 (Div. 2)"
+},
+"1334": {
+"start": "2020-04-10",
+"name": "Educational Codeforces Round 85 (Rated for Div. 2)"
+},
+"1335": {
+"start": "2020-04-13",
+"name": "Codeforces Round 634 (Div. 3)"
+},
+"1336": {
+"start": "2020-04-15",
+"name": "Codeforces Round 635 (Div. 1)"
+},
+"1337": {
+"start": "2020-04-15",
+"name": "Codeforces Round 635 (Div. 2)"
+},
+"1338": {
+"start": "2020-04-12",
+"name": "Codeforces Round 633 (Div. 1)"
+},
+"1339": {
+"start": "2020-04-12",
+"name": "Codeforces Round 633 (Div. 2)"
+},
+"1340": {
+"start": "2020-04-23",
+"name": "Codeforces Round 637 (Div. 1) - Thanks, Ivan Belonogov!"
+},
+"1341": {
+"start": "2020-04-23",
+"name": "Codeforces Round 637 (Div. 2) - Thanks, Ivan Belonogov!"
+},
+"1342": {
+"start": "2020-04-26",
+"name": "Educational Codeforces Round 86 (Rated for Div. 2)"
+},
+"1343": {
+"start": "2020-04-21",
+"name": "Codeforces Round 636 (Div. 3)"
+},
+"1344": {
+"start": "2020-05-06",
+"name": "Codeforces Round 639 (Div. 1)"
+},
+"1345": {
+"start": "2020-05-06",
+"name": "Codeforces Round 639 (Div. 2)"
+},
+"1346": {
+"start": "2020-05-29",
+"name": "Kotlin Heroes: Episode 4"
+},
+"1347": {
+"start": "2020-05-22",
+"name": "Kotlin Heroes: Practice 4"
+},
+"1348": {
+"start": "2020-05-01",
+"name": "Codeforces Round 638 (Div. 2)"
+},
+"1349": {
+"start": "2020-05-12",
+"name": "Codeforces Round 641 (Div. 1)"
+},
+"1350": {
+"start": "2020-05-12",
+"name": "Codeforces Round 641 (Div. 2)"
+},
+"1351": {
+"start": "2020-05-07",
+"name": "Testing Round 16 (Unrated)"
+},
+"1352": {
+"start": "2020-05-09",
+"name": "Codeforces Round 640 (Div. 4)"
+},
+"1353": {
+"start": "2020-05-14",
+"name": "Codeforces Round 642 (Div. 3)"
+},
+"1354": {
+"start": "2020-05-17",
+"name": "Educational Codeforces Round 87 (Rated for Div. 2)"
+},
+"1355": {
+"start": "2020-05-16",
+"name": "Codeforces Round 643 (Div. 2)"
+},
+"1358": {
+"start": "2020-05-26",
+"name": "Codeforces Round 645 (Div. 2)"
+},
+"1359": {
+"start": "2020-05-28",
+"name": "Educational Codeforces Round 88 (Rated for Div. 2)"
+},
+"1360": {
+"start": "2020-05-24",
+"name": "Codeforces Round 644 (Div. 3)"
+},
+"1361": {
+"start": "2020-06-04",
+"name": "Codeforces Round 647 (Div. 1) - Thanks, Algo Muse!"
+},
+"1362": {
+"start": "2020-06-04",
+"name": "Codeforces Round 647 (Div. 2) - Thanks, Algo Muse!"
+},
+"1363": {
+"start": "2020-05-31",
+"name": "Codeforces Round 646 (Div. 2)"
+},
+"1364": {
+"start": "2020-06-13",
+"name": "Codeforces Round 649 (Div. 2)"
+},
+"1365": {
+"start": "2020-06-07",
+"name": "Codeforces Round 648 (Div. 2)"
+},
+"1366": {
+"start": "2020-06-11",
+"name": "Educational Codeforces Round 89 (Rated for Div. 2)"
+},
+"1367": {
+"start": "2020-06-16",
+"name": "Codeforces Round 650 (Div. 3)"
+},
+"1368": {
+"start": "2020-06-18",
+"name": "Codeforces Global Round 8"
+},
+"1369": {
+"start": "2020-06-23",
+"name": "Codeforces Round 652 (Div. 2)"
+},
+"1370": {
+"start": "2020-06-20",
+"name": "Codeforces Round 651 (Div. 2)"
+},
+"1371": {
+"start": "2020-07-01",
+"name": "Codeforces Round 654 (Div. 2)"
+},
+"1372": {
+"start": "2020-07-11",
+"name": "Codeforces Round 655 (Div. 2)"
+},
+"1373": {
+"start": "2020-06-25",
+"name": "Educational Codeforces Round 90 (Rated for Div. 2)"
+},
+"1374": {
+"start": "2020-06-28",
+"name": "Codeforces Round 653 (Div. 3)"
+},
+"1375": {
+"start": "2020-07-04",
+"name": "Codeforces Global Round 9"
+},
+"1379": {
+"start": "2020-07-19",
+"name": "Codeforces Round 657 (Div. 2)"
+},
+"1380": {
+"start": "2020-07-12",
+"name": "Educational Codeforces Round 91 (Rated for Div. 2)"
+},
+"1381": {
+"start": "2020-07-21",
+"name": "Codeforces Round 658 (Div. 1)"
+},
+"1382": {
+"start": "2020-07-21",
+"name": "Codeforces Round 658 (Div. 2)"
+},
+"1383": {
+"start": "2020-07-24",
+"name": "Codeforces Round 659 (Div. 1)"
+},
+"1384": {
+"start": "2020-07-24",
+"name": "Codeforces Round 659 (Div. 2)"
+},
+"1385": {
+"start": "2020-07-17",
+"name": "Codeforces Round 656 (Div. 3)"
+},
+"1386": {
+"start": "2020-07-22",
+"name": "Baltic Olympiad in Informatics 2020, Day 1 (IOI, Unofficial Mirror Contest, Unrated)"
+},
+"1387": {
+"start": "2020-07-23",
+"name": "Baltic Olympiad in Informatics 2020, Day 2 (IOI, Unofficial Mirror Contest, Unrated)"
+},
+"1388": {
+"start": "2020-07-30",
+"name": "Codeforces Round 660 (Div. 2)"
+},
+"1389": {
+"start": "2020-07-29",
+"name": "Educational Codeforces Round 92 (Rated for Div. 2)"
+},
+"1391": {
+"start": "2020-08-09",
+"name": "Codeforces Round 663 (Div. 2)"
+},
+"1392": {
+"start": "2020-08-16",
+"name": "Codeforces Global Round 10"
+},
+"1393": {
+"start": "2020-08-07",
+"name": "Codeforces Round 662 (Div. 2)"
+},
+"1394": {
+"start": "2020-08-12",
+"name": "Codeforces Round 664 (Div. 1)"
+},
+"1395": {
+"start": "2020-08-12",
+"name": "Codeforces Round 664 (Div. 2)"
+},
+"1396": {
+"start": "2020-08-30",
+"name": "Codeforces Round 666 (Div. 1)"
+},
+"1397": {
+"start": "2020-08-30",
+"name": "Codeforces Round 666 (Div. 2)"
+},
+"1398": {
+"start": "2020-08-14",
+"name": "Educational Codeforces Round 93 (Rated for Div. 2)"
+},
+"1399": {
+"start": "2020-08-05",
+"name": "Codeforces Round 661 (Div. 3)"
+},
+"1400": {
+"start": "2020-08-25",
+"name": "Educational Codeforces Round 94 (Rated for Div. 2)"
+},
+"1401": {
+"start": "2020-08-21",
+"name": "Codeforces Round 665 (Div. 2)"
+},
+"1404": {
+"start": "2020-09-06",
+"name": "Codeforces Round 668 (Div. 1)"
+},
+"1405": {
+"start": "2020-09-06",
+"name": "Codeforces Round 668 (Div. 2)"
+},
+"1406": {
+"start": "2020-09-12",
+"name": "Codeforces Round 670 (Div. 2)"
+},
+"1407": {
+"start": "2020-09-08",
+"name": "Codeforces Round 669 (Div. 2)"
+},
+"1408": {
+"start": "2020-09-30",
+"name": "Grakn Forces 2020"
+},
+"1409": {
+"start": "2020-09-04",
+"name": "Codeforces Round 667 (Div. 3)"
+},
+"1411": {
+"start": "2020-12-20",
+"name": "Technocup 2021 - Elimination Round 3"
+},
+"1413": {
+"start": "2020-10-25",
+"name": "Technocup 2021 - Elimination Round 1"
+},
+"1415": {
+"start": "2020-11-29",
+"name": "Technocup 2021 - Elimination Round 2"
+},
+"1416": {
+"start": "2020-09-27",
+"name": "Codeforces Round 673 (Div. 1)"
+},
+"1417": {
+"start": "2020-09-27",
+"name": "Codeforces Round 673 (Div. 2)"
+},
+"1418": {
+"start": "2020-09-14",
+"name": "Educational Codeforces Round 95 (Rated for Div. 2)"
+},
+"1419": {
+"start": "2020-09-19",
+"name": "Codeforces Round 671 (Div. 2)"
+},
+"1420": {
+"start": "2020-09-24",
+"name": "Codeforces Round 672 (Div. 2)"
+},
+"1421": {
+"start": "2020-10-18",
+"name": "Codeforces Round 676 (Div. 2)"
+},
+"1422": {
+"start": "2020-10-04",
+"name": "Codeforces Round 675 (Div. 2)"
+},
+"1423": {
+"start": "2020-10-05",
+"name": "Bubble Cup 13 - Finals [Online Mirror, unrated, Div. 1]"
+},
+"1424": {
+"start": "2020-10-05",
+"name": "Bubble Cup 13 - Finals [Online Mirror, unrated, Div. 2]"
+},
+"1425": {
+"start": "2020-09-27",
+"name": "2020 ICPC, COMPFEST 12, Indonesia Multi-Provincial Contest (Unrated, Online Mirror, ICPC Rules, Teams Preferred)"
+},
+"1426": {
+"start": "2020-09-28",
+"name": "Codeforces Round 674 (Div. 3)"
+},
+"1427": {
+"start": "2020-10-10",
+"name": "Codeforces Global Round 11"
+},
+"1428": {
+"start": "2020-10-17",
+"name": "Codeforces Raif Round 1 (Div. 1 + Div. 2)"
+},
+"1430": {
+"start": "2020-10-11",
+"name": "Educational Codeforces Round 96 (Rated for Div. 2)"
+},
+"1431": {
+"start": "2020-11-12",
+"name": "Kotlin Heroes 5: ICPC Round"
+},
+"1433": {
+"start": "2020-10-20",
+"name": "Codeforces Round 677 (Div. 3)"
+},
+"1434": {
+"start": "2020-10-25",
+"name": "Codeforces Round 679 (Div. 1, based on Technocup 2021 Elimination Round 1)"
+},
+"1436": {
+"start": "2020-10-24",
+"name": "Codeforces Round 678 (Div. 2)"
+},
+"1437": {
+"start": "2020-10-27",
+"name": "Educational Codeforces Round 97 (Rated for Div. 2)"
+},
+"1438": {
+"start": "2020-11-13",
+"name": "Codeforces Round 682 (Div. 2)"
+},
+"1439": {
+"start": "2020-11-17",
+"name": "Codeforces Round 684 (Div. 1)"
+},
+"1440": {
+"start": "2020-11-17",
+"name": "Codeforces Round 684 (Div. 2)"
+},
+"1441": {
+"start": "2020-11-01",
+"name": "VK Cup 2019-2020 - Final Round (Engine)"
+},
+"1442": {
+"start": "2020-11-02",
+"name": "Codeforces Round 681 (Div. 1, based on VK Cup 2019-2020 - Final)"
+},
+"1443": {
+"start": "2020-11-02",
+"name": "Codeforces Round 681 (Div. 2, based on VK Cup 2019-2020 - Final)"
+},
+"1444": {
+"start": "2020-11-01",
+"name": "Codeforces Round 680 (Div. 1, based on Moscow Team Olympiad)"
+},
+"1445": {
+"start": "2020-11-01",
+"name": "Codeforces Round 680 (Div. 2, based on Moscow Team Olympiad)"
+},
+"1446": {
+"start": "2020-11-15",
+"name": "Codeforces Round 683 (Div. 1, by Meet IT)"
+},
+"1447": {
+"start": "2020-11-15",
+"name": "Codeforces Round 683 (Div. 2, by Meet IT)"
+},
+"1450": {
+"start": "2020-12-06",
+"name": "Codeforces Global Round 12"
+},
+"1451": {
+"start": "2020-11-21",
+"name": "Codeforces Round 685 (Div. 2)"
+},
+"1452": {
+"start": "2020-11-19",
+"name": "Educational Codeforces Round 98 (Rated for Div. 2)"
+},
+"1453": {
+"start": "2020-12-04",
+"name": "Codeforces Round 688 (Div. 2)"
+},
+"1454": {
+"start": "2020-11-24",
+"name": "Codeforces Round 686 (Div. 3)"
+},
+"1455": {
+"start": "2020-11-30",
+"name": "Educational Codeforces Round 99 (Rated for Div. 2)"
+},
+"1456": {
+"start": "2020-11-29",
+"name": "Codeforces Round 687 (Div. 1, based on Technocup 2021 Elimination Round 2)"
+},
+"1458": {
+"start": "2020-12-19",
+"name": "Codeforces Round 691 (Div. 1)"
+},
+"1459": {
+"start": "2020-12-19",
+"name": "Codeforces Round 691 (Div. 2)"
+},
+"1461": {
+"start": "2020-12-11",
+"name": "Codeforces Round 689 (Div. 2, based on Zed Code Competition)"
+},
+"1462": {
+"start": "2020-12-15",
+"name": "Codeforces Round 690 (Div. 3)"
+},
+"1463": {
+"start": "2020-12-17",
+"name": "Educational Codeforces Round 100 (Rated for Div. 2)"
+},
+"1464": {
+"start": "2020-12-20",
+"name": "Codeforces Round 692 (Div. 1, based on Technocup 2021 Elimination Round 3)"
+},
+"1466": {
+"start": "2020-12-30",
+"name": "Good Bye 2020"
+},
+"1467": {
+"start": "2021-01-08",
+"name": "Codeforces Round 695 (Div. 2)"
+},
+"1468": {
+"start": "2020-12-25",
+"name": "2020-2021 ICPC, NERC, Southern and Volga Russian Regional Contest (Online Mirror, ICPC Rules)"
+},
+"1469": {
+"start": "2020-12-28",
+"name": "Educational Codeforces Round 101 (Rated for Div. 2)"
+},
+"1470": {
+"start": "2021-01-05",
+"name": "Codeforces Round 694 (Div. 1)"
+},
+"1471": {
+"start": "2021-01-05",
+"name": "Codeforces Round 694 (Div. 2)"
+},
+"1472": {
+"start": "2021-01-04",
+"name": "Codeforces Round 693 (Div. 3)"
+},
+"1473": {
+"start": "2021-01-14",
+"name": "Educational Codeforces Round 102 (Rated for Div. 2)"
+},
+"1474": {
+"start": "2021-01-19",
+"name": "Codeforces Round 696 (Div. 2)"
+},
+"1475": {
+"start": "2021-01-25",
+"name": "Codeforces Round 697 (Div. 3)"
+},
+"1476": {
+"start": "2021-01-29",
+"name": "Educational Codeforces Round 103 (Rated for Div. 2)"
+},
+"1477": {
+"start": "2021-01-28",
+"name": "Codeforces Round 698 (Div. 1)"
+},
+"1478": {
+"start": "2021-01-28",
+"name": "Codeforces Round 698 (Div. 2)"
+},
+"1479": {
+"start": "2021-02-07",
+"name": "Codeforces Round 700 (Div. 1)"
+},
+"1480": {
+"start": "2021-02-07",
+"name": "Codeforces Round 700 (Div. 2)"
+},
+"1481": {
+"start": "2021-02-05",
+"name": "Codeforces Round 699 (Div. 2)"
+},
+"1485": {
+"start": "2021-02-12",
+"name": "Codeforces Round 701 (Div. 2)"
+},
+"1486": {
+"start": "2021-02-18",
+"name": "Codeforces Round 703 (Div. 2)"
+},
+"1487": {
+"start": "2021-02-15",
+"name": "Educational Codeforces Round 104 (Rated for Div. 2)"
+},
+"1488": {
+"start": "2021-03-09",
+"name": "Kotlin Heroes: Episode 6"
+},
+"1489": {
+"start": "2021-03-02",
+"name": "Kotlin Heroes: Practice 6"
+},
+"1490": {
+"start": "2021-02-16",
+"name": "Codeforces Round 702 (Div. 3)"
+},
+"1491": {
+"start": "2021-02-28",
+"name": "Codeforces Global Round 13"
+},
+"1492": {
+"start": "2021-02-23",
+"name": "Codeforces Round 704 (Div. 2)"
+},
+"1493": {
+"start": "2021-03-06",
+"name": "Codeforces Round 705 (Div. 2)"
+},
+"1494": {
+"start": "2021-03-02",
+"name": "Educational Codeforces Round 105 (Rated for Div. 2)"
+},
+"1495": {
+"start": "2021-03-10",
+"name": "Codeforces Round 706 (Div. 1)"
+},
+"1496": {
+"start": "2021-03-10",
+"name": "Codeforces Round 706 (Div. 2)"
+},
+"1497": {
+"start": "2021-03-17",
+"name": "Codeforces Round 708 (Div. 2)"
+},
+"1498": {
+"start": "2021-03-29",
+"name": "CodeCraft-21 and Codeforces Round 711 (Div. 2)"
+},
+"1499": {
+"start": "2021-03-18",
+"name": "Educational Codeforces Round 106 (Rated for Div. 2)"
+},
+"1500": {
+"start": "2021-03-13",
+"name": "Codeforces Round 707 (Div. 1, based on Moscow Open Olympiad in Informatics)"
+},
+"1501": {
+"start": "2021-03-13",
+"name": "Codeforces Round 707 (Div. 2, based on Moscow Open Olympiad in Informatics)"
+},
+"1503": {
+"start": "2021-04-03",
+"name": "Codeforces Round 712 (Div. 1)"
+},
+"1504": {
+"start": "2021-04-03",
+"name": "Codeforces Round 712 (Div. 2)"
+},
+"1505": {
+"start": "2021-04-01",
+"name": "April Fools Day Contest 2021"
+},
+"1506": {
+"start": "2021-03-25",
+"name": "Codeforces Round 710 (Div. 3)"
+},
+"1508": {
+"start": "2021-04-16",
+"name": "Codeforces Round 715 (Div. 1)"
+},
+"1509": {
+"start": "2021-04-16",
+"name": "Codeforces Round 715 (Div. 2)"
+},
+"1511": {
+"start": "2021-04-12",
+"name": "Educational Codeforces Round 107 (Rated for Div. 2)"
+},
+"1512": {
+"start": "2021-04-10",
+"name": "Codeforces Round 713 (Div. 3)"
+},
+"1513": {
+"start": "2021-04-11",
+"name": "Divide by Zero 2021 and Codeforces Round 714 (Div. 2)"
+},
+"1514": {
+"start": "2021-04-19",
+"name": "Codeforces Round 716 (Div. 2)"
+},
+"1515": {
+"start": "2021-05-02",
+"name": "Codeforces Global Round 14"
+},
+"1516": {
+"start": "2021-04-21",
+"name": "Codeforces Round 717 (Div. 2)"
+},
+"1517": {
+"start": "2021-04-23",
+"name": "Contest 2050 and Codeforces Round 718 (Div. 1 + Div. 2)"
+},
+"1519": {
+"start": "2021-04-29",
+"name": "Educational Codeforces Round 108 (Rated for Div. 2)"
+},
+"1520": {
+"start": "2021-05-05",
+"name": "Codeforces Round 719 (Div. 3)"
+},
+"1521": {
+"start": "2021-05-07",
+"name": "Codeforces Round 720 (Div. 2)"
+},
+"1523": {
+"start": "2021-05-30",
+"name": "Deltix Round, Spring 2021 (open for everyone, rated, Div. 1 + Div. 2)"
+},
+"1525": {
+"start": "2021-05-16",
+"name": "Educational Codeforces Round 109 (Rated for Div. 2)"
+},
+"1526": {
+"start": "2021-05-28",
+"name": "Codeforces Round 723 (Div. 2)"
+},
+"1527": {
+"start": "2021-05-20",
+"name": "Codeforces Round 721 (Div. 2)"
+},
+"1528": {
+"start": "2021-05-24",
+"name": "Codeforces Round 722 (Div. 1)"
+},
+"1529": {
+"start": "2021-05-24",
+"name": "Codeforces Round 722 (Div. 2)"
+},
+"1530": {
+"start": "2021-07-17",
+"name": "Codeforces Round 733 (Div. 1 + Div. 2, based on VK Cup 2021 - Elimination (Engine))"
+},
+"1531": {
+"start": "2021-05-24",
+"name": "VK Cup 2021 - \u041a\u0432\u0430\u043b\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f (Engine)"
+},
+"1533": {
+"start": "2021-06-29",
+"name": "Kotlin Heroes: Episode 7"
+},
+"1534": {
+"start": "2021-06-13",
+"name": "Codeforces LATOKEN Round 1 (Div. 1 + Div. 2)"
+},
+"1535": {
+"start": "2021-06-04",
+"name": "Educational Codeforces Round 110 (Rated for Div. 2)"
+},
+"1536": {
+"start": "2021-06-06",
+"name": "Codeforces Round 724 (Div. 2)"
+},
+"1537": {
+"start": "2021-06-18",
+"name": "Codeforces Round 726 (Div. 2)"
+},
+"1538": {
+"start": "2021-06-10",
+"name": "Codeforces Round 725 (Div. 3)"
+},
+"1539": {
+"start": "2021-06-20",
+"name": "Codeforces Round 727 (Div. 2)"
+},
+"1540": {
+"start": "2021-06-25",
+"name": "Codeforces Round 728 (Div. 1)"
+},
+"1541": {
+"start": "2021-06-25",
+"name": "Codeforces Round 728 (Div. 2)"
+},
+"1542": {
+"start": "2021-07-03",
+"name": "Codeforces Round 729 (Div. 2)"
+},
+"1543": {
+"start": "2021-07-07",
+"name": "Codeforces Round 730 (Div. 2)"
+},
+"1545": {
+"start": "2021-07-11",
+"name": "Codeforces Round 732 (Div. 1)"
+},
+"1547": {
+"start": "2021-07-10",
+"name": "Codeforces Round 731 (Div. 3)"
+},
+"1548": {
+"start": "2021-08-01",
+"name": "Codeforces Round 736 (Div. 1)"
+},
+"1549": {
+"start": "2021-08-01",
+"name": "Codeforces Round 736 (Div. 2)"
+},
+"1550": {
+"start": "2021-07-14",
+"name": "Educational Codeforces Round 111 (Rated for Div. 2)"
+},
+"1551": {
+"start": "2021-07-23",
+"name": "Codeforces Round 734 (Div. 3)"
+},
+"1552": {
+"start": "2021-07-25",
+"name": "Codeforces Global Round 15"
+},
+"1553": {
+"start": "2021-07-22",
+"name": "Harbour.Space Scholarship Contest 2021-2022 (open for everyone, rated, Div. 1 + Div. 2)"
+},
+"1554": {
+"start": "2021-07-29",
+"name": "Codeforces Round 735 (Div. 2)"
+},
+"1555": {
+"start": "2021-07-30",
+"name": "Educational Codeforces Round 112 (Rated for Div. 2)"
+},
+"1556": {
+"start": "2021-08-29",
+"name": "Deltix Round, Summer 2021 (open for everyone, rated, Div. 1 + Div. 2)"
+},
+"1557": {
+"start": "2021-08-09",
+"name": "Codeforces Round 737 (Div. 2)"
+},
+"1558": {
+"start": "2021-08-24",
+"name": "Codeforces Round 740 (Div. 1, based on VK Cup 2021 - Final (Engine))"
+},
+"1559": {
+"start": "2021-08-15",
+"name": "Codeforces Round 738 (Div. 2)"
+},
+"1560": {
+"start": "2021-08-18",
+"name": "Codeforces Round 739 (Div. 3)"
+},
+"1561": {
+"start": "2021-08-24",
+"name": "Codeforces Round 740 (Div. 2, based on VK Cup 2021 - Final (Engine))"
+},
+"1562": {
+"start": "2021-08-26",
+"name": "Codeforces Round 741 (Div. 2)"
+},
+"1566": {
+"start": "2021-09-12",
+"name": "Codeforces Global Round 16"
+},
+"1567": {
+"start": "2021-09-05",
+"name": "Codeforces Round 742 (Div. 2)"
+},
+"1569": {
+"start": "2021-09-08",
+"name": "Educational Codeforces Round 113 (Rated for Div. 2)"
+},
+"1571": {
+"start": "2021-10-07",
+"name": "Kotlin Heroes: Episode 8"
+},
+"1572": {
+"start": "2021-09-18",
+"name": "Codeforces Round 743 (Div. 1)"
+},
+"1573": {
+"start": "2021-09-18",
+"name": "Codeforces Round 743 (Div. 2)"
+},
+"1574": {
+"start": "2021-09-20",
+"name": "Educational Codeforces Round 114 (Rated for Div. 2)"
+},
+"1575": {
+"start": "2021-10-02",
+"name": "COMPFEST 13 - Finals Online Mirror (Unrated, ICPC Rules, Teams Preferred)"
+},
+"1579": {
+"start": "2021-09-28",
+"name": "Codeforces Round 744 (Div. 3)"
+},
+"1580": {
+"start": "2021-09-30",
+"name": "Codeforces Round 745 (Div. 1)"
+},
+"1581": {
+"start": "2021-09-30",
+"name": "Codeforces Round 745 (Div. 2)"
+},
+"1582": {
+"start": "2021-10-24",
+"name": "Codeforces Round 750 (Div. 2)"
+},
+"1583": {
+"start": "2021-10-17",
+"name": "Technocup 2022 - Elimination Round 1"
+},
+"1584": {
+"start": "2021-11-14",
+"name": "Technocup 2022 - Elimination Round 2"
+},
+"1585": {
+"start": "2021-12-12",
+"name": "Technocup 2022 - Elimination Round 3"
+},
+"1586": {
+"start": "2021-10-17",
+"name": "Codeforces Round 749 (Div. 1 + Div. 2, based on Technocup 2022 Elimination Round 1)"
+},
+"1588": {
+"start": "2021-11-14",
+"name": "Codeforces Round 755 (Div. 1, based on Technocup 2022 Elimination Round 2)"
+},
+"1592": {
+"start": "2021-10-03",
+"name": "Codeforces Round 746 (Div. 2)"
+},
+"1593": {
+"start": "2021-10-13",
+"name": "Codeforces Round 748 (Div. 3)"
+},
+"1594": {
+"start": "2021-10-08",
+"name": "Codeforces Round 747 (Div. 2)"
+},
+"1598": {
+"start": "2021-10-10",
+"name": "Educational Codeforces Round 115 (Rated for Div. 2)"
+},
+"1599": {
+"start": "2021-10-09",
+"name": "Bubble Cup 14 - Finals Online Mirror (Unrated, ICPC Rules, Teams Preferred, Div. 1)"
+},
+"1600": {
+"start": "2021-10-09",
+"name": "Bubble Cup 14 - Finals Online Mirror (Unrated, ICPC Rules, Teams Preferred, Div. 2)"
+},
+"1601": {
+"start": "2021-10-25",
+"name": "Codeforces Round 751 (Div. 1)"
+},
+"1602": {
+"start": "2021-10-25",
+"name": "Codeforces Round 751 (Div. 2)"
+},
+"1603": {
+"start": "2021-10-30",
+"name": "Codeforces Round 752 (Div. 1)"
+},
+"1604": {
+"start": "2021-10-30",
+"name": "Codeforces Round 752 (Div. 2)"
+},
+"1605": {
+"start": "2021-11-12",
+"name": "Codeforces Round 754 (Div. 2)"
+},
+"1606": {
+"start": "2021-10-29",
+"name": "Educational Codeforces Round 116 (Rated for Div. 2)"
+},
+"1607": {
+"start": "2021-11-02",
+"name": "Codeforces Round 753 (Div. 3)"
+},
+"1608": {
+"start": "2021-12-11",
+"name": "Codeforces Round 758 (Div.1 + Div. 2)"
+},
+"1609": {
+"start": "2021-11-28",
+"name": "Deltix Round, Autumn 2021 (open for everyone, rated, Div. 1 + Div. 2)"
+},
+"1610": {
+"start": "2021-11-23",
+"name": "Codeforces Global Round 17"
+},
+"1611": {
+"start": "2021-11-25",
+"name": "Codeforces Round 756 (Div. 3)"
+},
+"1612": {
+"start": "2021-11-22",
+"name": "Educational Codeforces Round 117 (Rated for Div. 2)"
+},
+"1613": {
+"start": "2021-12-01",
+"name": "Educational Codeforces Round 118 (Rated for Div. 2)"
+},
+"1614": {
+"start": "2021-11-26",
+"name": "Codeforces Round 757 (Div. 2)"
+},
+"1615": {
+"start": "2021-12-24",
+"name": "Codeforces Global Round 18"
+},
+"1616": {
+"start": "2021-12-29",
+"name": "Good Bye 2021: 2022 is NEAR"
+},
+"1617": {
+"start": "2021-12-16",
+"name": "Codeforces Round 761 (Div. 2)"
+},
+"1618": {
+"start": "2021-12-14",
+"name": "Codeforces Round 760 (Div. 3)"
+},
+"1619": {
+"start": "2021-12-20",
+"name": "Codeforces Round 762 (Div. 3)"
+},
+"1620": {
+"start": "2021-12-18",
+"name": "Educational Codeforces Round 119 (Rated for Div. 2)"
+},
+"1621": {
+"start": "2022-01-03",
+"name": "Hello 2022"
+},
+"1622": {
+"start": "2021-12-27",
+"name": "Educational Codeforces Round 120 (Rated for Div. 2)"
+},
+"1623": {
+"start": "2021-12-28",
+"name": "Codeforces Round 763 (Div. 2)"
+},
+"1624": {
+"start": "2022-01-10",
+"name": "Codeforces Round 764 (Div. 3)"
+},
+"1625": {
+"start": "2022-01-12",
+"name": "Codeforces Round 765 (Div. 2)"
+},
+"1626": {
+"start": "2022-01-16",
+"name": "Educational Codeforces Round 121 (Rated for Div. 2)"
+},
+"1627": {
+"start": "2022-01-15",
+"name": "Codeforces Round 766 (Div. 2)"
+},
+"1628": {
+"start": "2022-01-22",
+"name": "Codeforces Round 767 (Div. 1)"
+},
+"1629": {
+"start": "2022-01-22",
+"name": "Codeforces Round 767 (Div. 2)"
+},
+"1630": {
+"start": "2022-01-27",
+"name": "Codeforces Round 768 (Div. 1)"
+},
+"1631": {
+"start": "2022-01-27",
+"name": "Codeforces Round 768 (Div. 2)"
+},
+"1632": {
+"start": "2022-01-30",
+"name": "Codeforces Round 769 (Div. 2)"
+},
+"1633": {
+"start": "2022-01-31",
+"name": "Educational Codeforces Round 122 (Rated for Div. 2)"
+},
+"1634": {
+"start": "2022-02-06",
+"name": "Codeforces Round 770 (Div. 2)"
+},
+"1635": {
+"start": "2022-02-20",
+"name": "Codeforces Round 772 (Div. 2)"
+},
+"1637": {
+"start": "2022-02-12",
+"name": "Codeforces Global Round 19"
+},
+"1638": {
+"start": "2022-02-14",
+"name": "Codeforces Round 771 (Div. 2)"
+},
+"1641": {
+"start": "2022-02-23",
+"name": "Codeforces Round 773 (Div. 1)"
+},
+"1642": {
+"start": "2022-02-23",
+"name": "Codeforces Round 773 (Div. 2)"
+},
+"1644": {
+"start": "2022-02-22",
+"name": "Educational Codeforces Round 123 (Rated for Div. 2)"
+},
+"1646": {
+"start": "2022-03-04",
+"name": "Codeforces Round 774 (Div. 2)"
+},
+"1647": {
+"start": "2022-03-11",
+"name": "Codeforces Round 777 (Div. 2)"
+},
+"1648": {
+"start": "2022-03-06",
+"name": "Codeforces Round 775 (Div. 1, based on Moscow Open Olympiad in Informatics)"
+},
+"1649": {
+"start": "2022-03-06",
+"name": "Codeforces Round 775 (Div. 2, based on Moscow Open Olympiad in Informatics)"
+},
+"1650": {
+"start": "2022-03-08",
+"name": "Codeforces Round 776 (Div. 3)"
+},
+"1651": {
+"start": "2022-03-10",
+"name": "Educational Codeforces Round 124 (Rated for Div. 2)"
+},
+"1652": {
+"start": "2022-03-20",
+"name": "\u0422\u0435\u0445\u043d\u043e\u043a\u0443\u0431\u043e\u043a 2022 - \u0424\u0438\u043d\u0430\u043b"
+},
+"1654": {
+"start": "2022-03-20",
+"name": "Codeforces Round 778 (Div. 1 + Div. 2, based on Technocup 2022 Final Round)"
+},
+"1656": {
+"start": "2022-03-24",
+"name": "CodeTON Round 1 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1657": {
+"start": "2022-03-22",
+"name": "Educational Codeforces Round 125 (Rated for Div. 2)"
+},
+"1658": {
+"start": "2022-03-27",
+"name": "Codeforces Round 779 (Div. 2)"
+},
+"1659": {
+"start": "2022-04-17",
+"name": "Codeforces Round 782 (Div. 2)"
+},
+"1660": {
+"start": "2022-03-31",
+"name": "Codeforces Round 780 (Div. 3)"
+},
+"1661": {
+"start": "2022-04-09",
+"name": "Educational Codeforces Round 126 (Rated for Div. 2)"
+},
+"1662": {
+"start": "2022-04-24",
+"name": "SWERC 2021-2022 - Online Mirror (Unrated, ICPC Rules, Teams Preferred)"
+},
+"1663": {
+"start": "2022-04-01",
+"name": "April Fools Day Contest 2022"
+},
+"1665": {
+"start": "2022-04-08",
+"name": "Codeforces Round 781 (Div. 2)"
+},
+"1667": {
+"start": "2022-04-19",
+"name": "Codeforces Round 783 (Div. 1)"
+},
+"1668": {
+"start": "2022-04-19",
+"name": "Codeforces Round 783 (Div. 2)"
+},
+"1669": {
+"start": "2022-04-21",
+"name": "Codeforces Round 784 (Div. 4)"
+},
+"1670": {
+"start": "2022-05-06",
+"name": "Codeforces Round 788 (Div. 2)"
+},
+"1671": {
+"start": "2022-04-22",
+"name": "Educational Codeforces Round 127 (Rated for Div. 2)"
+},
+"1672": {
+"start": "2022-04-23",
+"name": "Codeforces Global Round 20"
+},
+"1673": {
+"start": "2022-04-30",
+"name": "Codeforces Round 785 (Div. 2)"
+},
+"1674": {
+"start": "2022-05-02",
+"name": "Codeforces Round 786 (Div. 3)"
+},
+"1675": {
+"start": "2022-05-05",
+"name": "Codeforces Round 787 (Div. 3)"
+},
+"1676": {
+"start": "2022-05-10",
+"name": "Codeforces Round 790 (Div. 4)"
+},
+"1677": {
+"start": "2022-05-08",
+"name": "Codeforces Round 789 (Div. 1)"
+},
+"1678": {
+"start": "2022-05-08",
+"name": "Codeforces Round 789 (Div. 2)"
+},
+"1679": {
+"start": "2022-05-14",
+"name": "Codeforces Round 791 (Div. 2)"
+},
+"1680": {
+"start": "2022-05-13",
+"name": "Educational Codeforces Round 128 (Rated for Div. 2)"
+},
+"1681": {
+"start": "2022-05-23",
+"name": "Educational Codeforces Round 129 (Rated for Div. 2)"
+},
+"1682": {
+"start": "2022-05-22",
+"name": "Codeforces Round 793 (Div. 2)"
+},
+"1684": {
+"start": "2022-05-19",
+"name": "Codeforces Round 792 (Div. 1 + Div. 2)"
+},
+"1685": {
+"start": "2022-05-25",
+"name": "Codeforces Round 794 (Div. 1)"
+},
+"1686": {
+"start": "2022-05-25",
+"name": "Codeforces Round 794 (Div. 2)"
+},
+"1687": {
+"start": "2022-06-03",
+"name": "Codeforces Round 796 (Div. 1)"
+},
+"1688": {
+"start": "2022-06-03",
+"name": "Codeforces Round 796 (Div. 2)"
+},
+"1689": {
+"start": "2022-06-10",
+"name": "Codeforces Round 798 (Div. 2)"
+},
+"1690": {
+"start": "2022-06-07",
+"name": "Codeforces Round 797 (Div. 3)"
+},
+"1691": {
+"start": "2022-05-31",
+"name": "CodeCraft-22 and Codeforces Round 795 (Div. 2)"
+},
+"1692": {
+"start": "2022-06-14",
+"name": "Codeforces Round 799 (Div. 4)"
+},
+"1693": {
+"start": "2022-06-16",
+"name": "Codeforces Round 800 (Div. 1)"
+},
+"1694": {
+"start": "2022-06-16",
+"name": "Codeforces Round 800 (Div. 2)"
+},
+"1695": {
+"start": "2022-06-18",
+"name": "Codeforces Round 801 (Div. 2) and EPIC Institute of Technology Round"
+},
+"1696": {
+"start": "2022-06-25",
+"name": "Codeforces Global Round 21"
+},
+"1697": {
+"start": "2022-06-12",
+"name": "Educational Codeforces Round 130 (Rated for Div. 2)"
+},
+"1698": {
+"start": "2022-06-28",
+"name": "Codeforces Round 803 (Div. 2)"
+},
+"1699": {
+"start": "2022-07-04",
+"name": "Codeforces Round 804 (Div. 2)"
+},
+"1700": {
+"start": "2022-06-19",
+"name": "Codeforces Round 802 (Div. 2)"
+},
+"1701": {
+"start": "2022-07-08",
+"name": "Educational Codeforces Round 131 (Rated for Div. 2)"
+},
+"1702": {
+"start": "2022-07-10",
+"name": "Codeforces Round 805 (Div. 3)"
+},
+"1703": {
+"start": "2022-07-12",
+"name": "Codeforces Round 806 (Div. 4)"
+},
+"1704": {
+"start": "2022-07-31",
+"name": "CodeTON Round 2 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1705": {
+"start": "2022-07-15",
+"name": "Codeforces Round 807 (Div. 2)"
+},
+"1706": {
+"start": "2022-07-18",
+"name": "Codeforces Round 809 (Div. 2)"
+},
+"1707": {
+"start": "2022-07-16",
+"name": "Codeforces Round 808 (Div. 1)"
+},
+"1708": {
+"start": "2022-07-16",
+"name": "Codeforces Round 808 (Div. 2)"
+},
+"1709": {
+"start": "2022-07-21",
+"name": "Educational Codeforces Round 132 (Rated for Div. 2)"
+},
+"1710": {
+"start": "2022-07-24",
+"name": "Codeforces Round 810 (Div. 1)"
+},
+"1711": {
+"start": "2022-07-24",
+"name": "Codeforces Round 810 (Div. 2)"
+},
+"1712": {
+"start": "2022-08-13",
+"name": "Codeforces Round 813 (Div. 2)"
+},
+"1713": {
+"start": "2022-08-06",
+"name": "Codeforces Round 812 (Div. 2)"
+},
+"1714": {
+"start": "2022-08-01",
+"name": "Codeforces Round 811 (Div. 3)"
+},
+"1715": {
+"start": "2022-08-20",
+"name": "Codeforces Round 816 (Div. 2)"
+},
+"1716": {
+"start": "2022-08-04",
+"name": "Educational Codeforces Round 133 (Rated for Div. 2)"
+},
+"1717": {
+"start": "2022-09-02",
+"name": "Codeforces Round 818 (Div. 2)"
+},
+"1718": {
+"start": "2022-08-16",
+"name": "Codeforces Round 814 (Div. 1)"
+},
+"1719": {
+"start": "2022-08-16",
+"name": "Codeforces Round 814 (Div. 2)"
+},
+"1720": {
+"start": "2022-08-18",
+"name": "Codeforces Round 815 (Div. 2)"
+},
+"1721": {
+"start": "2022-08-27",
+"name": "Educational Codeforces Round 134 (Rated for Div. 2)"
+},
+"1722": {
+"start": "2022-08-30",
+"name": "Codeforces Round 817 (Div. 4)"
+},
+"1725": {
+"start": "2022-09-04",
+"name": "COMPFEST 14 - Preliminary Online Mirror (Unrated, ICPC Rules, Teams Preferred)"
+},
+"1726": {
+"start": "2022-09-06",
+"name": "Codeforces Round 819 (Div. 1 + Div. 2) and Grimoire of Code Annual Contest 2022"
+},
+"1728": {
+"start": "2022-09-08",
+"name": "Educational Codeforces Round 135 (Rated for Div. 2)"
+},
+"1729": {
+"start": "2022-09-12",
+"name": "Codeforces Round 820 (Div. 3)"
+},
+"1730": {
+"start": "2022-09-25",
+"name": "Codeforces Round 823 (Div. 2)"
+},
+"1731": {
+"start": "2022-12-27",
+"name": "Codeforces Round 841 (Div. 2) and Divide by Zero 2022"
+},
+"1732": {
+"start": "2022-10-23",
+"name": "Codeforces Round 830 (Div. 2)"
+},
+"1733": {
+"start": "2022-09-19",
+"name": "Codeforces Round 821 (Div. 2)"
+},
+"1734": {
+"start": "2022-09-23",
+"name": "Codeforces Round 822 (Div. 2)"
+},
+"1735": {
+"start": "2022-10-02",
+"name": "Codeforces Round 824 (Div. 2)"
+},
+"1736": {
+"start": "2022-10-10",
+"name": "Codeforces Round 825 (Div. 2)"
+},
+"1737": {
+"start": "2022-10-07",
+"name": "Dytechlab Cup 2022"
+},
+"1738": {
+"start": "2022-09-30",
+"name": "Codeforces Global Round 22"
+},
+"1739": {
+"start": "2022-09-29",
+"name": "Educational Codeforces Round 136 (Rated for Div. 2)"
+},
+"1740": {
+"start": "2022-10-29",
+"name": "Codeforces Round 831 (Div. 1 + Div. 2)"
+},
+"1741": {
+"start": "2022-10-11",
+"name": "Codeforces Round 826 (Div. 3)"
+},
+"1742": {
+"start": "2022-10-13",
+"name": "Codeforces Round 827 (Div. 4)"
+},
+"1743": {
+"start": "2022-10-17",
+"name": "Educational Codeforces Round 137 (Rated for Div. 2)"
+},
+"1744": {
+"start": "2022-10-16",
+"name": "Codeforces Round  828 (Div. 3)"
+},
+"1746": {
+"start": "2022-10-15",
+"name": "Codeforces Global Round 23"
+},
+"1747": {
+"start": "2022-11-04",
+"name": "Codeforces Round 832 (Div. 2)"
+},
+"1748": {
+"start": "2022-11-12",
+"name": "Codeforces Round 833 (Div. 2)"
+},
+"1749": {
+"start": "2022-10-20",
+"name": "Educational Codeforces Round 138 (Rated for Div. 2)"
+},
+"1750": {
+"start": "2022-11-06",
+"name": "CodeTON Round 3 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1753": {
+"start": "2022-10-23",
+"name": "Codeforces Round 829 (Div. 1)"
+},
+"1754": {
+"start": "2022-10-23",
+"name": "Codeforces Round 829 (Div. 2)"
+},
+"1758": {
+"start": "2022-11-25",
+"name": "Codeforces Round 836 (Div. 2)"
+},
+"1759": {
+"start": "2022-11-18",
+"name": "Codeforces Round  834 (Div. 3)"
+},
+"1760": {
+"start": "2022-11-21",
+"name": "Codeforces Round 835 (Div. 4)"
+},
+"1761": {
+"start": "2022-11-20",
+"name": "Pinely Round 1 (Div. 1 + Div. 2)"
+},
+"1762": {
+"start": "2022-12-15",
+"name": "Codeforces Round 838 (Div. 2)"
+},
+"1763": {
+"start": "2022-12-19",
+"name": "Codeforces Round 840 (Div. 2) and Enigma 2022 - Cybros LNMIIT"
+},
+"1764": {
+"start": "2022-11-26",
+"name": "Codeforces Global Round 24"
+},
+"1765": {
+"start": "2022-11-27",
+"name": "2022-2023 ICPC, NERC, Southern and Volga Russian Regional Contest (Online Mirror, ICPC Rules, Preferably Teams)"
+},
+"1766": {
+"start": "2022-12-12",
+"name": "Educational Codeforces Round 139 (Rated for Div. 2)"
+},
+"1767": {
+"start": "2022-12-16",
+"name": "Educational Codeforces Round 140 (Rated for Div. 2)"
+},
+"1768": {
+"start": "2023-01-05",
+"name": "Codeforces Round 842 (Div. 2)"
+},
+"1769": {
+"start": "2022-12-03",
+"name": "VK Cup 2022 - \u041a\u0432\u0430\u043b\u0438\u0444\u0438\u043a\u0430\u0446\u0438\u044f (Engine)"
+},
+"1770": {
+"start": "2022-12-30",
+"name": "Good Bye 2022: 2023 is NEAR"
+},
+"1771": {
+"start": "2022-12-11",
+"name": "Codeforces Round 837 (Div. 2)"
+},
+"1772": {
+"start": "2022-12-18",
+"name": "Codeforces Round 839 (Div. 3)"
+},
+"1774": {
+"start": "2022-12-17",
+"name": "Polynomial Round 2022 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1775": {
+"start": "2023-01-10",
+"name": "Codeforces Round 843 (Div. 2)"
+},
+"1776": {
+"start": "2023-02-19",
+"name": "SWERC 2022-2023 - Online Mirror (Unrated, ICPC Rules, Teams Preferred)"
+},
+"1777": {
+"start": "2023-01-21",
+"name": "Codeforces Round 845 (Div. 2) and ByteRace 2023"
+},
+"1778": {
+"start": "2023-02-01",
+"name": "Codeforces Round 848 (Div. 2)"
+},
+"1779": {
+"start": "2023-01-03",
+"name": "Hello 2023"
+},
+"1780": {
+"start": "2023-01-25",
+"name": "Codeforces Round 846 (Div. 2)"
+},
+"1781": {
+"start": "2023-01-15",
+"name": "VK Cup 2022 - \u041e\u0442\u0431\u043e\u0440\u043e\u0447\u043d\u044b\u0439 \u0440\u0430\u0443\u043d\u0434 (Engine)"
+},
+"1783": {
+"start": "2023-01-08",
+"name": "Educational Codeforces Round 141 (Rated for Div. 2)"
+},
+"1784": {
+"start": "2023-02-05",
+"name": "VK Cup 2022 - \u0424\u0438\u043d\u0430\u043b\u044c\u043d\u044b\u0439 \u0440\u0430\u0443\u043d\u0434 (Engine)"
+},
+"1786": {
+"start": "2023-02-05",
+"name": "Codeforces Round 850 (Div. 2, based on VK Cup 2022 - Final Round)"
+},
+"1787": {
+"start": "2023-01-29",
+"name": "TypeDB Forces 2023 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1788": {
+"start": "2023-02-09",
+"name": "Codeforces Round 851 (Div. 2)"
+},
+"1789": {
+"start": "2023-02-25",
+"name": "Codeforces Round 853 (Div. 2)"
+},
+"1790": {
+"start": "2023-01-27",
+"name": "Codeforces Round 847 (Div. 3)"
+},
+"1791": {
+"start": "2023-02-03",
+"name": "Codeforces Round 849 (Div. 4)"
+},
+"1792": {
+"start": "2023-01-24",
+"name": "Educational Codeforces Round 142 (Rated for Div. 2)"
+},
+"1793": {
+"start": "2023-02-12",
+"name": "Codeforces Round 852 (Div. 2)"
+},
+"1794": {
+"start": "2023-03-04",
+"name": "Codeforces Round 856 (Div. 2)"
+},
+"1795": {
+"start": "2023-02-16",
+"name": "Educational Codeforces Round 143 (Rated for Div. 2)"
+},
+"1796": {
+"start": "2023-02-28",
+"name": "Educational Codeforces Round 144 (Rated for Div. 2)"
+},
+"1797": {
+"start": "2023-04-08",
+"name": "Codeforces Round 864 (Div. 2)"
+},
+"1798": {
+"start": "2023-03-26",
+"name": "Codeforces Round 860 (Div. 2)"
+},
+"1799": {
+"start": "2023-02-27",
+"name": "Codeforces Round 854 by cybercats (Div. 1 + Div. 2)"
+},
+"1800": {
+"start": "2023-03-02",
+"name": "Codeforces Round 855 (Div. 3)"
+},
+"1801": {
+"start": "2023-03-09",
+"name": "Codeforces Round 857 (Div. 1)"
+},
+"1802": {
+"start": "2023-03-09",
+"name": "Codeforces Round 857 (Div. 2)"
+},
+"1804": {
+"start": "2023-03-12",
+"name": "Nebius Welcome Round (Div. 1 + Div. 2)"
+},
+"1805": {
+"start": "2023-04-02",
+"name": "Codeforces Round 862 (Div. 2)"
+},
+"1806": {
+"start": "2023-03-18",
+"name": "Codeforces Round 858 (Div. 2)"
+},
+"1807": {
+"start": "2023-03-19",
+"name": "Codeforces Round 859 (Div. 4)"
+},
+"1808": {
+"start": "2023-03-29",
+"name": "Codeforces Round 861 (Div. 2)"
+},
+"1809": {
+"start": "2023-03-23",
+"name": "Educational Codeforces Round 145 (Rated for Div. 2)"
+},
+"1810": {
+"start": "2023-03-31",
+"name": "CodeTON Round 4 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1811": {
+"start": "2023-04-04",
+"name": "Codeforces Round 863 (Div. 3)"
+},
+"1812": {
+"start": "2023-04-01",
+"name": "April Fools Day Contest 2023"
+},
+"1814": {
+"start": "2023-04-06",
+"name": "Educational Codeforces Round 146 (Rated for Div. 2)"
+},
+"1815": {
+"start": "2023-04-09",
+"name": "Codeforces Round 865 (Div. 1)"
+},
+"1816": {
+"start": "2023-04-09",
+"name": "Codeforces Round 865 (Div. 2)"
+},
+"1817": {
+"start": "2023-04-29",
+"name": "Codeforces Round 869 (Div. 1)"
+},
+"1818": {
+"start": "2023-04-29",
+"name": "Codeforces Round 869 (Div. 2)"
+},
+"1819": {
+"start": "2023-04-15",
+"name": "Codeforces Round 866 (Div. 1)"
+},
+"1820": {
+"start": "2023-04-15",
+"name": "Codeforces Round 866 (Div. 2)"
+},
+"1821": {
+"start": "2023-04-20",
+"name": "Educational Codeforces Round 147 (Rated for Div. 2)"
+},
+"1822": {
+"start": "2023-04-24",
+"name": "Codeforces Round 867 (Div. 3)"
+},
+"1823": {
+"start": "2023-04-27",
+"name": "Codeforces Round 868 (Div. 2)"
+},
+"1824": {
+"start": "2023-05-08",
+"name": "Codeforces Round 872 (Div. 1)"
+},
+"1825": {
+"start": "2023-05-08",
+"name": "Codeforces Round 872 (Div. 2)"
+},
+"1826": {
+"start": "2023-05-05",
+"name": "Codeforces Round 870 (Div. 2)"
+},
+"1827": {
+"start": "2023-05-14",
+"name": "Codeforces Round 873 (Div. 1)"
+},
+"1828": {
+"start": "2023-05-14",
+"name": "Codeforces Round 873 (Div. 2)"
+},
+"1829": {
+"start": "2023-05-06",
+"name": "Codeforces Round 871 (Div. 4)"
+},
+"1830": {
+"start": "2023-05-28",
+"name": "Codeforces Round 875 (Div. 1)"
+},
+"1831": {
+"start": "2023-05-28",
+"name": "Codeforces Round 875 (Div. 2)"
+},
+"1832": {
+"start": "2023-05-12",
+"name": "Educational Codeforces Round 148 (Rated for Div. 2)"
+},
+"1833": {
+"start": "2023-05-19",
+"name": "Codeforces Round 874 (Div. 3)"
+},
+"1834": {
+"start": "2023-06-18",
+"name": "Codeforces Round 879 (Div. 2)"
+},
+"1835": {
+"start": "2023-06-18",
+"name": "Codeforces Round 880 (Div. 1)"
+},
+"1836": {
+"start": "2023-06-18",
+"name": "Codeforces Round 880 (Div. 2)"
+},
+"1837": {
+"start": "2023-05-25",
+"name": "Educational Codeforces Round 149 (Rated for Div. 2)"
+},
+"1838": {
+"start": "2023-06-04",
+"name": "Codeforces Round 877 (Div. 2)"
+},
+"1839": {
+"start": "2023-06-03",
+"name": "Codeforces Round 876 (Div. 2)"
+},
+"1840": {
+"start": "2023-06-06",
+"name": "Codeforces Round 878 (Div. 3)"
+},
+"1841": {
+"start": "2023-06-12",
+"name": "Educational Codeforces Round 150 (Rated for Div. 2)"
+},
+"1842": {
+"start": "2023-06-24",
+"name": "CodeTON Round 5 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1843": {
+"start": "2023-06-20",
+"name": "Codeforces Round 881 (Div. 3)"
+},
+"1844": {
+"start": "2023-07-11",
+"name": "Codeforces Round 884 (Div. 1 + Div. 2)"
+},
+"1845": {
+"start": "2023-06-29",
+"name": "Educational Codeforces Round 151 (Rated for Div. 2)"
+},
+"1846": {
+"start": "2023-07-07",
+"name": "Codeforces Round 883 (Div. 3)"
+},
+"1847": {
+"start": "2023-07-06",
+"name": "Codeforces Round 882 (Div. 2)"
+},
+"1848": {
+"start": "2023-07-16",
+"name": "Codeforces Round 885 (Div. 2)"
+},
+"1849": {
+"start": "2023-07-27",
+"name": "Educational Codeforces Round 152 (Rated for Div. 2)"
+},
+"1850": {
+"start": "2023-07-21",
+"name": "Codeforces Round 886 (Div. 4)"
+},
+"1851": {
+"start": "2023-07-25",
+"name": "Codeforces Round 888 (Div. 3)"
+},
+"1852": {
+"start": "2023-07-23",
+"name": "Codeforces Round 887 (Div. 1)"
+},
+"1853": {
+"start": "2023-07-23",
+"name": "Codeforces Round 887 (Div. 2)"
+},
+"1854": {
+"start": "2023-07-29",
+"name": "Codeforces Round 889 (Div. 1)"
+},
+"1855": {
+"start": "2023-07-29",
+"name": "Codeforces Round 889 (Div. 2)"
+},
+"1856": {
+"start": "2023-08-05",
+"name": "Codeforces Round 890 (Div. 2) supported by Constructor Institute"
+},
+"1857": {
+"start": "2023-08-07",
+"name": "Codeforces Round 891 (Div. 3)"
+},
+"1858": {
+"start": "2023-08-15",
+"name": "Codeforces Round 893 (Div. 2)"
+},
+"1859": {
+"start": "2023-08-12",
+"name": "Codeforces Round 892 (Div. 2)"
+},
+"1860": {
+"start": "2023-08-17",
+"name": "Educational Codeforces Round 153 (Rated for Div. 2)"
+},
+"1861": {
+"start": "2023-08-31",
+"name": "Educational Codeforces Round 154 (Rated for Div. 2)"
+},
+"1862": {
+"start": "2023-08-24",
+"name": "Codeforces Round 894 (Div. 3)"
+},
+"1863": {
+"start": "2023-08-30",
+"name": "Pinely Round 2 (Div. 1 + Div. 2)"
+},
+"1864": {
+"start": "2023-08-26",
+"name": "Harbour.Space Scholarship Contest 2023-2024 (Div. 1 + Div. 2)"
+},
+"1866": {
+"start": "2023-09-03",
+"name": "COMPFEST 15 - Preliminary Online Mirror (Unrated, ICPC Rules, Teams Preferred)"
+},
+"1867": {
+"start": "2023-09-11",
+"name": "Codeforces Round 897 (Div. 2)"
+},
+"1868": {
+"start": "2023-09-10",
+"name": "Codeforces Round 896 (Div. 1)"
+},
+"1869": {
+"start": "2023-09-10",
+"name": "Codeforces Round 896 (Div. 2)"
+},
+"1870": {
+"start": "2023-09-18",
+"name": "CodeTON Round 6 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1872": {
+"start": "2023-09-07",
+"name": "Codeforces Round 895 (Div. 3)"
+},
+"1873": {
+"start": "2023-09-21",
+"name": "Codeforces Round 898 (Div. 4)"
+},
+"1874": {
+"start": "2023-09-30",
+"name": "Codeforces Round 901 (Div. 1)"
+},
+"1875": {
+"start": "2023-09-30",
+"name": "Codeforces Round 901 (Div. 2)"
+},
+"1876": {
+"start": "2023-10-08",
+"name": "Codeforces Round 902 (Div. 1, based on COMPFEST 15 - Final Round)"
+},
+"1877": {
+"start": "2023-10-08",
+"name": "Codeforces Round 902 (Div. 2, based on COMPFEST 15 - Final Round)"
+},
+"1878": {
+"start": "2023-09-26",
+"name": "Codeforces Round 900 (Div. 3)"
+},
+"1879": {
+"start": "2023-09-24",
+"name": "Educational Codeforces Round 155 (Rated for Div. 2)"
+},
+"1881": {
+"start": "2023-10-12",
+"name": "Codeforces Round 903 (Div. 3)"
+},
+"1882": {
+"start": "2023-09-25",
+"name": "Codeforces Round 899 (Div. 2)"
+},
+"1883": {
+"start": "2023-10-22",
+"name": "Codeforces Round 905 (Div. 3)"
+},
+"1884": {
+"start": "2023-10-22",
+"name": "Codeforces Round 904 (Div. 2)"
+},
+"1886": {
+"start": "2023-10-09",
+"name": "Educational Codeforces Round 156 (Rated for Div. 2)"
+},
+"1887": {
+"start": "2023-10-22",
+"name": "Codeforces Round 905 (Div. 1)"
+},
+"1889": {
+"start": "2023-10-28",
+"name": "Codeforces Round 906 (Div. 1)"
+},
+"1890": {
+"start": "2023-10-28",
+"name": "Codeforces Round 906 (Div. 2)"
+},
+"1891": {
+"start": "2023-10-30",
+"name": "Codeforces Round 907 (Div. 2)"
+},
+"1893": {
+"start": "2023-11-07",
+"name": "Codeforces Round 908 (Div. 1)"
+},
+"1894": {
+"start": "2023-11-07",
+"name": "Codeforces Round 908 (Div. 2)"
+},
+"1895": {
+"start": "2023-11-03",
+"name": "Educational Codeforces Round 157 (Rated for Div. 2)"
+},
+"1896": {
+"start": "2023-11-25",
+"name": "CodeTON Round 7 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1898": {
+"start": "2023-11-19",
+"name": "Codeforces Round 910 (Div. 2)"
+},
+"1899": {
+"start": "2023-11-17",
+"name": "Codeforces Round 909 (Div. 3)"
+},
+"1900": {
+"start": "2023-11-26",
+"name": "Codeforces Round 911 (Div. 2)"
+},
+"1901": {
+"start": "2023-11-24",
+"name": "Educational Codeforces Round 158 (Rated for Div. 2)"
+},
+"1902": {
+"start": "2023-12-03",
+"name": "Educational Codeforces Round 159 (Rated for Div. 2)"
+},
+"1903": {
+"start": "2023-11-30",
+"name": "Codeforces Round 912 (Div. 2)"
+},
+"1904": {
+"start": "2023-12-09",
+"name": "Codeforces Round 914 (Div. 2)"
+},
+"1905": {
+"start": "2023-12-16",
+"name": "Codeforces Round 915 (Div. 2)"
+},
+"1906": {
+"start": "2023-12-03",
+"name": "2023-2024 ICPC, Asia Jakarta Regional Contest (Online Mirror, Unrated, ICPC Rules, Teams Preferred)"
+},
+"1907": {
+"start": "2023-12-05",
+"name": "Codeforces Round 913 (Div. 3)"
+},
+"1909": {
+"start": "2023-12-23",
+"name": "Pinely Round 3 (Div. 1 + Div. 2)"
+},
+"1910": {
+"start": "2023-12-11",
+"name": "Kotlin Heroes: Episode 9 (Unrated, T-Shirts + Prizes!)"
+},
+"1913": {
+"start": "2023-12-18",
+"name": "Educational Codeforces Round 160 (Rated for Div. 2)"
+},
+"1914": {
+"start": "2023-12-19",
+"name": "Codeforces Round 916 (Div. 3)"
+},
+"1915": {
+"start": "2023-12-28",
+"name": "Codeforces Round 918 (Div. 4)"
+},
+"1916": {
+"start": "2023-12-30",
+"name": "Good Bye 2023"
+},
+"1917": {
+"start": "2023-12-24",
+"name": "Codeforces Round 917 (Div. 2)"
+},
+"1918": {
+"start": "2024-01-30",
+"name": "Codeforces Round 922 (Div. 2)"
+},
+"1919": {
+"start": "2024-01-06",
+"name": "Hello 2024"
+},
+"1920": {
+"start": "2024-01-13",
+"name": "Codeforces Round 919 (Div. 2)"
+},
+"1921": {
+"start": "2024-01-15",
+"name": "Codeforces Round 920 (Div. 3)"
+},
+"1922": {
+"start": "2024-01-18",
+"name": "Educational Codeforces Round 161 (Rated for Div. 2)"
+},
+"1923": {
+"start": "2024-02-23",
+"name": "Educational Codeforces Round 162 (Rated for Div. 2)"
+},
+"1924": {
+"start": "2024-01-27",
+"name": "Codeforces Round 921 (Div. 1)"
+},
+"1925": {
+"start": "2024-01-27",
+"name": "Codeforces Round 921 (Div. 2)"
+},
+"1926": {
+"start": "2024-02-19",
+"name": "Codeforces Round 928 (Div. 4)"
+},
+"1927": {
+"start": "2024-02-06",
+"name": "Codeforces Round 923 (Div. 3)"
+},
+"1928": {
+"start": "2024-02-11",
+"name": "Codeforces Round 924 (Div. 2)"
+},
+"1929": {
+"start": "2024-02-15",
+"name": "Codeforces Round 926 (Div. 2)"
+},
+"1930": {
+"start": "2024-02-17",
+"name": "think-cell Round 1"
+},
+"1931": {
+"start": "2024-02-13",
+"name": "Codeforces Round 925 (Div. 3)"
+},
+"1932": {
+"start": "2024-02-18",
+"name": "Codeforces Round 927 (Div. 3)"
+},
+"1933": {
+"start": "2024-02-27",
+"name": "Codeforces Round 929 (Div. 3)"
+},
+"1934": {
+"start": "2024-03-01",
+"name": "Codeforces Round 931 (Div. 2)"
+},
+"1935": {
+"start": "2024-03-05",
+"name": "Codeforces Round 932 (Div. 2)"
+},
+"1936": {
+"start": "2024-02-29",
+"name": "Codeforces Round 930 (Div. 1)"
+},
+"1937": {
+"start": "2024-02-29",
+"name": "Codeforces Round 930 (Div. 2)"
+},
+"1941": {
+"start": "2024-03-11",
+"name": "Codeforces Round 933 (Div. 3)"
+},
+"1942": {
+"start": "2024-03-30",
+"name": "CodeTON Round 8 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"1943": {
+"start": "2024-03-16",
+"name": "Codeforces Round 934 (Div. 1)"
+},
+"1944": {
+"start": "2024-03-16",
+"name": "Codeforces Round 934 (Div. 2)"
+},
+"1945": {
+"start": "2024-03-19",
+"name": "Codeforces Round 935 (Div. 3)"
+},
+"1946": {
+"start": "2024-03-22",
+"name": "Codeforces Round 936 (Div. 2)"
+},
+"1948": {
+"start": "2024-03-15",
+"name": "Educational Codeforces Round 163 (Rated for Div. 2)"
+},
+"1949": {
+"start": "2024-03-24",
+"name": "European Championship 2024 - Online Mirror (Unrated, ICPC Rules, Teams Preferred)"
+},
+"1950": {
+"start": "2024-03-28",
+"name": "Codeforces Round 937 (Div. 4)"
+},
+"1951": {
+"start": "2024-04-06",
+"name": "Codeforces Global Round 25"
+},
+"1952": {
+"start": "2024-04-01",
+"name": "April Fools Day Contest 2024"
+},
+"1954": {
+"start": "2024-04-12",
+"name": "Educational Codeforces Round 164 (Rated for Div. 2)"
+},
+"1955": {
+"start": "2024-04-08",
+"name": "Codeforces Round 938 (Div. 3)"
+},
+"1956": {
+"start": "2024-04-13",
+"name": "Codeforces Round 939 (Div. 2)"
+},
+"1957": {
+"start": "2024-04-21",
+"name": "Codeforces Round 940 (Div. 2) and CodeCraft-23"
+},
+"1958": {
+"start": "2024-05-13",
+"name": "Kotlin Heroes: Episode 10"
+},
+"1965": {
+"start": "2024-04-27",
+"name": "Codeforces Round 941 (Div. 1)"
+},
+"1966": {
+"start": "2024-04-27",
+"name": "Codeforces Round 941 (Div. 2)"
+},
+"1967": {
+"start": "2024-04-30",
+"name": "Codeforces Round 942 (Div. 1)"
+},
+"1968": {
+"start": "2024-05-02",
+"name": "Codeforces Round 943 (Div. 3)"
+},
+"1969": {
+"start": "2024-04-29",
+"name": "Educational Codeforces Round 165 (Rated for Div. 2)"
+},
+"1970": {
+"start": "2024-05-04",
+"name": "Helvetic Coding Contest 2024 online mirror (teams allowed, unrated)"
+},
+"1971": {
+"start": "2024-05-10",
+"name": "Codeforces Round 944 (Div. 4)"
+},
+"1972": {
+"start": "2024-04-30",
+"name": "Codeforces Round 942 (Div. 2)"
+},
+"1973": {
+"start": "2024-05-17",
+"name": "Codeforces Round 945 (Div. 2)"
+},
+"1974": {
+"start": "2024-05-20",
+"name": "Codeforces Round 946 (Div. 3)"
+},
+"1975": {
+"start": "2024-05-25",
+"name": "Codeforces Round 947 (Div. 1 + Div. 2)"
+},
+"1976": {
+"start": "2024-05-30",
+"name": "Educational Codeforces Round 166 (Rated for Div. 2)"
+},
+"1977": {
+"start": "2024-05-26",
+"name": "Codeforces Round 948 (Div. 2)"
+},
+"1978": {
+"start": "2024-06-16",
+"name": "Codeforces Round 953 (Div. 2)"
+},
+"1979": {
+"start": "2024-06-06",
+"name": "Codeforces Round 951 (Div. 2)"
+},
+"1980": {
+"start": "2024-06-03",
+"name": "Codeforces Round 950 (Div. 3)"
+},
+"1981": {
+"start": "2024-05-31",
+"name": "Codeforces Round 949 (Div. 2)"
+},
+"1982": {
+"start": "2024-06-25",
+"name": "Codeforces Round 955 (Div. 2, with prizes from NEAR!)"
+},
+"1983": {
+"start": "2024-07-07",
+"name": "Codeforces Round 956 (Div. 2) and ByteRace 2024"
+},
+"1984": {
+"start": "2024-06-09",
+"name": "Codeforces Global Round 26"
+},
+"1985": {
+"start": "2024-06-11",
+"name": "Codeforces Round 952 (Div. 4)"
+},
+"1986": {
+"start": "2024-06-23",
+"name": "Codeforces Round 954 (Div. 3)"
+},
+"1987": {
+"start": "2024-06-30",
+"name": "EPIC Institute of Technology Round Summer 2024 (Div. 1 + Div. 2)"
+},
+"1988": {
+"start": "2024-07-15",
+"name": "Codeforces Round 958 (Div. 2)"
+},
+"1989": {
+"start": "2024-06-27",
+"name": "Educational Codeforces Round 167 (Rated for Div. 2)"
+},
+"1990": {
+"start": "2024-07-20",
+"name": "Codeforces Round 960 (Div. 2)"
+},
+"1991": {
+"start": "2024-07-28",
+"name": "Pinely Round 4 (Div. 1 + Div. 2)"
+},
+"1992": {
+"start": "2024-07-11",
+"name": "Codeforces Round 957 (Div. 3)"
+},
+"1993": {
+"start": "2024-08-04",
+"name": "Codeforces Round 963 (Div. 2)"
+},
+"1994": {
+"start": "2024-07-18",
+"name": "Codeforces Round 959 sponsored by NEAR (Div. 1 + Div. 2)"
+},
+"1995": {
+"start": "2024-07-23",
+"name": "Codeforces Round 961 (Div. 2)"
+},
+"1996": {
+"start": "2024-07-26",
+"name": "Codeforces Round 962 (Div. 3)"
+},
+"1997": {
+"start": "2024-07-30",
+"name": "Educational Codeforces Round 168 (Rated for Div. 2)"
+},
+"1998": {
+"start": "2024-08-10",
+"name": "Codeforces Round 965 (Div. 2)"
+},
+"1999": {
+"start": "2024-08-06",
+"name": "Codeforces Round 964 (Div. 4)"
+},
+"2000": {
+"start": "2024-08-13",
+"name": "Codeforces Round 966 (Div. 3)"
+},
+"2001": {
+"start": "2024-08-20",
+"name": "Codeforces Round 967 (Div. 2)"
+},
+"2002": {
+"start": "2024-08-11",
+"name": "EPIC Institute of Technology Round August 2024 (Div. 1 + Div. 2)"
+},
+"2003": {
+"start": "2024-08-25",
+"name": "Codeforces Round 968 (Div. 2)"
+},
+"2004": {
+"start": "2024-08-15",
+"name": "Educational Codeforces Round 169 (Rated for Div. 2)"
+},
+"2005": {
+"start": "2024-09-14",
+"name": "Codeforces Round 972 (Div. 2)"
+},
+"2006": {
+"start": "2024-08-30",
+"name": "Codeforces Round 969 (Div. 1)"
+},
+"2007": {
+"start": "2024-08-30",
+"name": "Codeforces Round 969 (Div. 2)"
+},
+"2008": {
+"start": "2024-09-01",
+"name": "Codeforces Round 970 (Div. 3)"
+},
+"2009": {
+"start": "2024-09-03",
+"name": "Codeforces Round 971 (Div. 4)"
+},
+"2010": {
+"start": "2024-08-28",
+"name": "Testing Round 19 (Div. 3)"
+},
+"2011": {
+"start": "2024-09-30",
+"name": "Kotlin Heroes: Episode 11"
+},
+"2013": {
+"start": "2024-09-20",
+"name": "Codeforces Round 973 (Div. 2)"
+},
+"2014": {
+"start": "2024-09-21",
+"name": "Codeforces Round 974 (Div. 3)"
+},
+"2018": {
+"start": "2024-09-27",
+"name": "Codeforces Round 975 (Div. 1)"
+},
+"2019": {
+"start": "2024-09-27",
+"name": "Codeforces Round 975 (Div. 2)"
+},
+"2020": {
+"start": "2024-09-29",
+"name": "Codeforces Round 976 (Div. 2) and Divide By Zero 9.0"
+},
+"2021": {
+"start": "2024-10-06",
+"name": "Codeforces Round 977 (Div. 2, based on COMPFEST 16 - Final Round)"
+},
+"2022": {
+"start": "2024-10-13",
+"name": "Codeforces Round 978 (Div. 2)"
+},
+"2023": {
+"start": "2024-10-20",
+"name": "Codeforces Round 980 (Div. 1)"
+},
+"2024": {
+"start": "2024-10-20",
+"name": "Codeforces Round 980 (Div. 2)"
+},
+"2025": {
+"start": "2024-10-14",
+"name": "Educational Codeforces Round 170 (Rated for Div. 2)"
+},
+"2026": {
+"start": "2024-10-28",
+"name": "Educational Codeforces Round 171 (Rated for Div. 2)"
+},
+"2027": {
+"start": "2024-10-26",
+"name": "Codeforces Round 982 (Div. 2)"
+},
+"2028": {
+"start": "2024-11-10",
+"name": "Codeforces Round 986 (Div. 2)"
+},
+"2029": {
+"start": "2024-11-09",
+"name": "Refact.ai Match 1 (Codeforces Round 985)"
+},
+"2030": {
+"start": "2024-10-19",
+"name": "Codeforces Round 979 (Div. 2)"
+},
+"2031": {
+"start": "2024-11-15",
+"name": "Codeforces Round 987 (Div. 2)"
+},
+"2032": {
+"start": "2024-11-01",
+"name": "Codeforces Round 983 (Div. 2)"
+},
+"2033": {
+"start": "2024-10-24",
+"name": "Codeforces Round 981 (Div. 3)"
+},
+"2034": {
+"start": "2024-11-30",
+"name": "Rayan Programming Contest 2024 - Selection (Codeforces Round 989, Div. 1 + Div. 2)"
+},
+"2035": {
+"start": "2024-10-27",
+"name": "Codeforces Global Round 27"
+},
+"2036": {
+"start": "2024-11-02",
+"name": "Codeforces Round 984 (Div. 3)"
+},
+"2037": {
+"start": "2024-11-17",
+"name": "Codeforces Round 988 (Div. 3)"
+},
+"2038": {
+"start": "2024-11-18",
+"name": "2024-2025 ICPC, NERC, Southern and Volga Russian Regional Contest (Unrated, Online Mirror, ICPC Rules, Preferably Teams)"
+},
+"2039": {
+"start": "2024-11-23",
+"name": "CodeTON Round 9 (Div. 1 + Div. 2, Rated, Prizes!)"
+},
+"2040": {
+"start": "2024-12-08",
+"name": "Codeforces Round 992 (Div. 2)"
+},
+"2041": {
+"start": "2024-11-24",
+"name": "2024 ICPC Asia Taichung Regional Contest (Unrated, Online Mirror, ICPC Rules, Preferably Teams)"
+},
+"2042": {
+"start": "2024-12-02",
+"name": "Educational Codeforces Round 172 (Rated for Div. 2)"
+},
+"2043": {
+"start": "2024-12-24",
+"name": "Educational Codeforces Round 173 (Rated for Div. 2)"
+},
+"2044": {
+"start": "2024-12-15",
+"name": "Codeforces Round 993 (Div. 4)"
+},
+"2045": {
+"start": "2024-12-01",
+"name": "2024-2025 ICPC Asia Jakarta Regional Contest (Unrated, Online Mirror, ICPC Rules, Teams Preferred)"
+},
+"2046": {
+"start": "2024-12-03",
+"name": "Codeforces Round 990 (Div. 1)"
+},
+"2047": {
+"start": "2024-12-03",
+"name": "Codeforces Round 990 (Div. 2)"
+},
+"2048": {
+"start": "2024-12-19",
+"name": "Codeforces Global Round 28"
+},
+"2049": {
+"start": "2024-12-20",
+"name": "Codeforces Round 994 (Div. 2)"
+},
+"2050": {
+"start": "2024-12-05",
+"name": "Codeforces Round 991 (Div. 3)"
+},
+"2051": {
+"start": "2024-12-22",
+"name": "Codeforces Round 995 (Div. 3)"
+},
+"2053": {
+"start": "2024-12-28",
+"name": "Good Bye 2024: 2025 is NEAR"
+},
+"2055": {
+"start": "2025-01-12",
+"name": "Codeforces Round 996 (Div. 2)"
+},
+"2056": {
+"start": "2025-01-17",
+"name": "Codeforces Round 997 (Div. 2)"
+},
+"2057": {
+"start": "2025-01-04",
+"name": "Hello 2025"
+},
+"2059": {
+"start": "2025-02-02",
+"name": "Codeforces Round 1002 (Div. 2)"
+},
+"2060": {
+"start": "2025-01-19",
+"name": "Codeforces Round 998 (Div. 3)"
+},
+"2061": {
+"start": "2025-01-20",
+"name": "IAEPC Preliminary Contest (Codeforces Round 999, Div. 1 + Div. 2)"
+},
+"2062": {
+"start": "2025-01-26",
+"name": "Ethflow Round 1 (Codeforces Round 1001, Div. 1 + Div. 2)"
+},
+"2063": {
+"start": "2025-01-22",
+"name": "Codeforces Round 1000 (Div. 2)"
+},
+"2065": {
+"start": "2025-02-09",
+"name": "Codeforces Round 1003 (Div. 4)"
+},
+"2066": {
+"start": "2025-02-11",
+"name": "Codeforces Round 1004 (Div. 1)"
+},
+"2067": {
+"start": "2025-02-11",
+"name": "Codeforces Round 1004 (Div. 2)"
+}
+}
+}

@@ -1,0 +1,38 @@
+M  gpt-oss-20b  low     128 questions   accuracy 50.8   Pi 0.107   Var_q 0.143   rho 0.57
+M  gpt-oss-20b  medium  128 questions   accuracy 72.9   Pi 0.076   Var_q 0.122   rho 0.62
+M  gpt-oss-20b  high    128 questions   accuracy 82.0   Pi 0.057   Var_q 0.090   rho 0.61
+     low to high, ln Pi        -0.63 [-1.07, -0.26]
+     low to high, polarization -0.10 [-0.51, +0.25]
+     low to high, ceiling      -0.53 [-0.81, -0.32]
+M  gpt-5-nano   low     128 questions   accuracy 61.4   Pi 0.082   Var_q 0.155   rho 0.66
+M  gpt-5-nano   medium  128 questions   accuracy 71.1   Pi 0.058   Var_q 0.147   rho 0.72
+M  gpt-5-nano   high    128 questions   accuracy 78.5   Pi 0.038   Var_q 0.131   rho 0.78
+     low to high, ln Pi        -0.77 [-1.32, -0.34]
+     low to high, polarization -0.43 [-0.93, -0.01]
+     low to high, ceiling      -0.34 [-0.56, -0.19]
+
+C  gpt-oss-20b  low     128 questions   accuracy 47.3   Pi 0.124   Var_q 0.125   rho 0.50
+C  gpt-oss-20b  medium  128 questions   accuracy 72.7   Pi 0.122   Var_q 0.076   rho 0.38
+C  gpt-oss-20b  high    128 questions   accuracy 85.2   Pi 0.081   Var_q 0.046   rho 0.36
+     low to high, ln Pi        -0.43 [-0.77, -0.12]
+     low to high, polarization +0.25 [-0.06, +0.52]
+     low to high, ceiling      -0.68 [-0.96, -0.44]
+C  gpt-5-nano   low     128 questions   accuracy 60.5   Pi 0.109   Var_q 0.130   rho 0.55
+C  gpt-5-nano   medium  128 questions   accuracy 77.3   Pi 0.082   Var_q 0.093   rho 0.53
+C  gpt-5-nano   high    128 questions   accuracy 83.2   Pi 0.065   Var_q 0.075   rho 0.53
+     low to high, ln Pi        -0.51 [-0.91, -0.17]
+     low to high, polarization +0.02 [-0.29, +0.33]
+     low to high, ceiling      -0.54 [-0.78, -0.34]
+
+Q  gpt-oss-20b  low     128 questions   accuracy 59.4   Pi 0.057   Var_q 0.184   rho 0.76
+Q  gpt-oss-20b  medium  128 questions   accuracy 63.4   Pi 0.053   Var_q 0.180   rho 0.77
+Q  gpt-oss-20b  high    128 questions   accuracy 65.2   Pi 0.044   Var_q 0.183   rho 0.80
+     low to high, ln Pi        -0.26 [-0.67, +0.10]
+     low to high, polarization -0.19 [-0.62, +0.16]
+     low to high, ceiling      -0.06 [-0.14, -0.01]
+Q  gpt-5-nano   low     128 questions   accuracy 64.6   Pi 0.044   Var_q 0.185   rho 0.81
+Q  gpt-5-nano   medium  128 questions   accuracy 66.7   Pi 0.043   Var_q 0.179   rho 0.81
+Q  gpt-5-nano   high    128 questions   accuracy 69.3   Pi 0.042   Var_q 0.170   rho 0.80
+     low to high, ln Pi        -0.03 [-0.50, +0.37]
+     low to high, polarization +0.04 [-0.41, +0.44]
+     low to high, ceiling      -0.07 [-0.15, -0.02]

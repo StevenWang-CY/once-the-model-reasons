@@ -1,0 +1,10 @@
+M, 128 questions, single calls: 66/512 (12.9%)
+  Estimated change in accuracy (points): -0.4 [-1.7, +0.9]
+  Output tokens per call: 20,347 to 23,764 (+17%)
+  topology: 188/5088 (3.7%)
+  role: 278/6540 (4.3%)
+C, 128 questions, single calls: 73/512 (14.3%)
+  Estimated change in accuracy (points): -0.8 [-2.5, +0.6]
+  Output tokens per call: 22,110 to 26,047 (+18%)
+  topology: 216/5040 (4.3%)
+  role: 243/6832 (3.6%)

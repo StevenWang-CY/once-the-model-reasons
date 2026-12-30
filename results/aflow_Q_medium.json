@@ -1,0 +1,940 @@
+{
+ "effort": "medium",
+ "questions": 253,
+ "left_out": {
+  "musique/train/2hop__543787_114112": [
+   "workflow",
+   "seed",
+   "MV_AF",
+   "MV_last",
+   "MV_SA"
+  ],
+  "hotpot/train/5ab2e4a45542992953946897": [
+   "workflow",
+   "seed",
+   "MV_SA"
+  ],
+  "hotpot/train/5abfdf5e5542997d642958f9": [
+   "seed",
+   "MV_SA"
+  ]
+ },
+ "passes": 8,
+ "selected_round": 15,
+ "workflow": "8474fea8764638b3",
+ "structure": {
+  "questions": 256,
+  "kinds": [
+   {
+    "kind": "A",
+    "op": "Custom",
+    "reads": [],
+    "questions": 244,
+    "calls": 244,
+    "calls_without_earlier_replies": 244,
+    "template": "Extract evidence from the supplied passages that directly supports the specific attribute or entity requested by the question.\n\nIdentify the precise answer category, paying particular attention to the grammatical object of the interrogative phrase, including questions ending in \"called what?\" or similar constructions.\n\nDistinguish the requested answer from entities that merely establish the subjec"
+   },
+   {
+    "kind": "B",
+    "op": "Custom",
+    "reads": [
+     "A"
+    ],
+    "questions": 244,
+    "calls": 244,
+    "calls_without_earlier_replies": 0,
+    "template": "Answer the question accurately using the provided context, connecting relevant facts across passages when necessary.\nReturn ONLY the shortest complete answer that directly satisfies the question. Prefer the exact wording from the supporting context.\nUse a bare year when a year is requested, a singular noun for a shared occupation, the precise entity or title for identification questions, and yes o"
+   },
+   {
+    "kind": "C",
+    "op": "Custom",
+    "reads": [],
+    "questions": 12,
+    "calls": 12,
+    "calls_without_earlier_replies": 12,
+    "template": "Answer the question accurately using the provided context, connecting relevant facts across passages when necessary.\nReturn ONLY the shortest complete answer that directly satisfies the question. Prefer the exact wording from the supporting context.\nUse a bare year when a year is requested, a singular noun for a shared occupation, the precise entity or title for identification questions, and yes o"
+   },
+   {
+    "kind": "D",
+    "op": "AnswerGenerate",
+    "reads": [],
+    "questions": 15,
+    "calls": 15,
+    "calls_without_earlier_replies": 15,
+    "template": "Solve the problem.\nIn the \"answer\" field, provide the final answer concisely and clearly. The answer should be a direct response to the question, without including explanations or reasoning.\nYour task: § # Response format (must be strictly followed) (do not include any other formats except for the given XML format):\n<answer>The final answer to the question</answer>"
+   },
+   {
+    "kind": "E",
+    "op": "Custom",
+    "reads": [
+     "B",
+     "D"
+    ],
+    "questions": 15,
+    "calls": 15,
+    "calls_without_earlier_replies": 0,
+    "template": "Resolve the disagreement between two candidate answers using the original question and supporting passages. Neither candidate is authoritative.\n\nIdentify the entity referenced by the question and verify the requested relationship in the correct direction. Connect facts across passages without confusing the intermediate entity with the requested person.\n\nPrefer a candidate whose relationship to the"
+   }
+  ],
+  "ways": {
+   "AB": 229,
+   "ABDE": 15,
+   "C": 12
+  },
+  "ways_when_replies_agree": {
+   "AB": 229,
+   "ABDE": 15,
+   "C": 12
+  },
+  "last_answering": {
+   "B": 229,
+   "E": 15,
+   "C": 12
+  },
+  "classes": {
+   "other steps": 244,
+   "one call": 12
+  }
+ },
+ "one_call": false,
+ "answers": [
+  "C",
+  "D"
+ ],
+ "last": null,
+ "parse": null,
+ "votes": {
+  "its last answering call without the earlier replies, for both votes": 229,
+  "its own answering calls": 27,
+  "its last answering call without the earlier replies": 15
+ },
+ "graph": "from typing import Literal\nimport workspace.QA.workflows.template.operator as operator\nimport workspace.QA.workflows.round_15.prompt as prompt_custom\nfrom scripts.async_llm import create_llm_instance\n\n\nfrom scripts.evaluator import DatasetType\n\nclass Workflow:\n    def __init__(\n        self,\n        name: str,\n        llm_config,\n        dataset: DatasetType,\n    ) -> None:\n        self.name = name\n        self.dataset = dataset\n        self.llm = create_llm_instance(llm_config)\n        self.custom = operator.Custom(self.llm)\n        self.answer_generate = operator.AnswerGenerate(self.llm)\n\n    async def __call__(self, problem: str):\n        \"\"\"\n        Implementation of the workflow\n        \"\"\"\n        evidence = \"\"  # Retrieve target-specific evidence before answer generation.\n        if {\"what\", \"which\"}.intersection(problem.casefold().replace(\"?\", \" \").split()):\n            evidence = (await self.custom(input=problem, instruction=prompt_custom.TARGET_EVIDENCE_PROMPT)).get(\"response\") or \"\"\n        solution = await self.custom(input=problem + (\"\\n\\nSupplementary evidence for the requested attribute (verify against the original context):\\n\" + evidence if evidence.strip() else \"\"), instruction=prompt_custom.QA_PROMPT)\n        if \"who is the\" in problem.lower() and \" of \" in problem.lower():  # Resolve conflicting relational identities independently.\n            other = (await self.answer_generate(input=problem)).get(\"answer\") or \"\"\n            if other.strip() and other.strip().casefold() != solution[\"response\"].strip().casefold():\n                solution[\"response\"] = (await self.custom(input=problem + \"\\n\\nCandidate A: \" + solution[\"response\"] + \"\\nCandidate B: \" + other, instruction=prompt_custom.IDENTITY_PROMPT)).get(\"response\") or solution[\"response\"]\n        # Recheck year-only answers to temporal questions using the original context.\n        year = solution['response'].strip()\n        if \"when\" in problem.lower().split() and len(year) == 4 and year.isdigit():\n            solution = await self.custom(input=problem + \"\\n\\nProvisional answer: \" + year, instruction=prompt_custom.DATE_CHECK_PROMPT)\n        # Verify abbreviated personal names against the original context.\n        elif any(len(token) == 2 and token[0].isupper() and token.endswith(\".\") for token in year.split()):\n            checked = await self.custom(input=problem + \"\\n\\nProvisional answer: \" + year, instruction=prompt_custom.NAME_CHECK_PROMPT)\n            solution = checked if (checked.get('response') or '').strip() else solution\n        return solution.get(\"response\") or year, self.llm.get_usage_summary().get(\"total_cost\") or 0.0\n",
+ "prompt": "QA_PROMPT = \"\"\"Answer the question accurately using the provided context, connecting relevant facts across passages when necessary.\nReturn ONLY the shortest complete answer that directly satisfies the question. Prefer the exact wording from the supporting context.\nUse a bare year when a year is requested, a singular noun for a shared occupation, the precise entity or title for identification questions, and yes or no for binary questions. Preserve essential qualifiers and proper names.\nNever include explanations, introductory phrases, complete sentences, citations, evidence, quotation marks, formatting, or unnecessary punctuation. Always provide a nonempty best answer.\n\n\"\"\"\n\nTARGET_EVIDENCE_PROMPT = \"\"\"Extract evidence from the supplied passages that directly supports the specific attribute or entity requested by the question.\n\nIdentify the precise answer category, paying particular attention to the grammatical object of the interrogative phrase, including questions ending in \"called what?\" or similar constructions.\n\nDistinguish the requested answer from entities that merely establish the subject of the question. When a question describes a work, person, organization, or event to identify a related entity, retrieve evidence naming that related entity rather than repeating the description's subject.\n\nFor classification questions, prioritize passages explicitly establishing the requested classification or membership. Distinguish artistic movements from historical periods, nationalities, occupations, and broader cultural classifications.\n\nFor multi-hop questions, retrieve the passage establishing the necessary intermediate identity and the passage explicitly connecting that identity to the requested attribute. Prefer direct statements over incidental associations or general background knowledge.\n\nReturn only a concise answer-category label followed by up to three short, verbatim supporting excerpts from the supplied context. Preserve names, relationship wording, and distinguishing qualifiers. Do not invent quotations, supply outside facts, provide reasoning, or write an explanation. If no directly relevant evidence is available, return only the requested answer-category label.\n\n\"\"\"\n\nIDENTITY_PROMPT = \"\"\"Resolve the disagreement between two candidate answers using the original question and supporting passages. Neither candidate is authoritative.\n\nIdentify the entity referenced by the question and verify the requested relationship in the correct direction. Connect facts across passages without confusing the intermediate entity with the requested person.\n\nPrefer a candidate whose relationship to the intermediate entity is explicitly established by the supplied context. When multiple people satisfy the relationship, favor the person independently described in a relevant passage that directly establishes the requested connection, rather than someone merely mentioned in a list or incidental description.\n\nRespect all distinguishing details in the question. Do not favor a candidate because of its position, popularity, or familiarity. If neither candidate is supported, return the correct person established by the context. If the evidence does not distinguish the candidates, retain Candidate A.\n\nReturn ONLY the nonempty answer using the person's name as supported by the context. Do not include explanations, evidence, candidate labels, quotation marks, titles unrelated to the name, or additional formatting.\n\n\"\"\"\n\nDATE_CHECK_PROMPT = \"\"\"Verify the provisional temporal answer against the original question and context. Independently identify the correct entity and event across relevant passages, respecting temporal qualifiers such as last, first, and most recent. The provisional year may be incorrect or incomplete. For a general when question, return the most precise date explicitly supported for the requested event, including month and day whenever available. Preserve the date format used in the supporting context, including numeric separators or month names. Return only a year if explicitly requested or if no more precise date is supported. Do not invent missing date components. If the provisional answer is already the best supported answer, retain it. Return ONLY the nonempty final answer without explanation, citations, labels, quotation marks, or additional text.\\n\\n\"\"\"\n\nNAME_CHECK_PROMPT = \"\"\"Verify whether the provisional answer is an abbreviated personal name. Examine the original supporting passages, especially biographical introductions, for the same person's explicitly stated full name. When the question asks for a person's identity, prefer the complete name from the supporting context, expanding initials to their documented given or middle names even when the question's answer choices use abbreviations. Confirm that the expanded name belongs to the same individual and satisfies the requested relationship. Do not invent expansions, add unrelated titles or credentials, or expand initials in organizations, works, or other nonpersonal entities. If the full name is not explicitly supported, the question specifically requests an abbreviation, or the provisional answer is not a personal name, retain the provisional answer unchanged. Return ONLY the nonempty final answer without explanations, labels, citations, quotation marks, or additional formatting.\\n\\n\"\"\"",
+ "operators": {
+  "Custom": 4212,
+  "AnswerGenerate": 120
+ },
+ "calls_per_question": 2.1240118577075098,
+ "usd_per_question": 0.0013940016205533595,
+ "tokens_per_question": 7949.829545454545,
+ "usd_per_answer": {
+  "SA": 0.0005425307246376811,
+  "AF": 0.0003370039525691699,
+  "last": 0.00035955928853754945
+ },
+ "k_c": 2,
+ "samples": {
+  "SA": 12,
+  "AF": 8
+ },
+ "dollar_ratio": {
+  "SA": 2.5694427195516294,
+  "AF": 4.136454809880134,
+  "last": 3.8769729082044875
+ },
+ "accuracy": {
+  "workflow": 67.19367588932806,
+  "seed": 29.891304347826086,
+  "single": 67.25955204216073,
+  "own_answer": 68.18181818181817,
+  "last_answer": 67.58893280632411
+ },
+ "by_calls": {
+  "k": {
+   "SA": 2,
+   "AF": 2,
+   "last": 2
+  },
+  "accuracy": {
+   "SA": 67.51706791232482,
+   "AF": 68.25239977413891,
+   "last": 67.51835121400339
+  },
+  "all": {
+   "n": 253,
+   "D_SA": {
+    "est": -0.3233920229967664,
+    "lo": -2.699612229009462,
+    "hi": 2.0351613965744373,
+    "upper": 1.7353126122888967,
+    "se": 1.242112977259069,
+    "p": 0.004497751124437781
+   },
+   "D_AF": {
+    "est": -1.0587238848108411,
+    "lo": -3.35262563523433,
+    "hi": 1.051665725578769,
+    "upper": 0.7340485601355163,
+    "se": 1.1345731179148255,
+    "p": 0.0004997501249375312
+   },
+   "D_last": {
+    "est": -0.32467532467532456,
+    "lo": -2.6476919819311124,
+    "hi": 1.962521174477694,
+    "upper": 1.5602060982495765,
+    "se": 1.1968531864338774,
+    "p": 0.0024987506246876563
+   }
+  },
+  "HotpotQA": {
+   "n": 126,
+   "D_SA": {
+    "est": 0.7034632034632032,
+    "lo": -2.206589706589707,
+    "hi": 3.8454485329485304,
+    "upper": 3.2563732563732555,
+    "se": 1.5366177178938907,
+    "p": 0.07296351824087956
+   },
+   "D_AF": {
+    "est": -1.6156462585034013,
+    "lo": -3.954435941043084,
+    "hi": 0.35430839002267583,
+    "upper": 0.12755102040816324,
+    "se": 1.124151618667973,
+    "p": 0.0004997501249375312
+   },
+   "D_last": {
+    "est": -1.3038548752834467,
+    "lo": -3.855229591836735,
+    "hi": 0.977891156462585,
+    "upper": 0.6377551020408162,
+    "se": 1.2503647039920742,
+    "p": 0.0004997501249375312
+   }
+  },
+  "MuSiQue": {
+   "n": 127,
+   "D_SA": {
+    "est": -1.3421617752326411,
+    "lo": -5.273577308518253,
+    "hi": 2.4966445955619174,
+    "upper": 1.8284717251252682,
+    "se": 1.9577233069238522,
+    "p": 0.01249375312343828
+   },
+   "D_AF": {
+    "est": -0.5061867266591675,
+    "lo": -4.38765466816648,
+    "hi": 3.2062007874015728,
+    "upper": 2.518278965129358,
+    "se": 1.921384216649633,
+    "p": 0.030984507746126936
+   },
+   "D_last": {
+    "est": 0.6467941507311585,
+    "lo": -3.4026996625421817,
+    "hi": 4.513498312710911,
+    "upper": 3.754218222722159,
+    "se": 1.9997886610720175,
+    "p": 0.10994502748625687
+   }
+  },
+  "stored questions": {
+   "n": 127,
+   "D_SA": {
+    "est": -0.8231925554760207,
+    "lo": -4.328695418754474,
+    "hi": 2.362428418038652,
+    "upper": 1.9304760200429485,
+    "se": 1.7312742503961271,
+    "p": 0.01249375312343828
+   },
+   "D_AF": {
+    "est": -2.2215973003374576,
+    "lo": -5.512162542182226,
+    "hi": 0.9571850393700727,
+    "upper": 0.39440382452193434,
+    "se": 1.6387349124416044,
+    "p": 0.0009995002498750624
+   },
+   "D_last": {
+    "est": -1.4904386951631041,
+    "lo": -4.99156355455568,
+    "hi": 1.7575928008998873,
+    "upper": 1.2661698537682784,
+    "se": 1.7020622380073025,
+    "p": 0.004997501249375313
+   }
+  },
+  "new questions": {
+   "n": 126,
+   "D_SA": {
+    "est": 0.18037518037518024,
+    "lo": -3.2358555796055803,
+    "hi": 3.969531625781618,
+    "upper": 3.2981601731601726,
+    "se": 1.8377441887904544,
+    "p": 0.06646676661669165
+   },
+   "D_AF": {
+    "est": 0.113378684807256,
+    "lo": -2.5655470521541957,
+    "hi": 2.948200113378683,
+    "upper": 2.4100056689342395,
+    "se": 1.4127308678857475,
+    "p": 0.0239880059970015
+   },
+   "D_last": {
+    "est": 0.8503401360544217,
+    "lo": -1.9986536281179141,
+    "hi": 3.7567318594104244,
+    "upper": 3.316326530612245,
+    "se": 1.5128091744171401,
+    "p": 0.07496251874062969
+   }
+  }
+ },
+ "prompt_effect": {
+  "est": 0.7353318618140748,
+  "lo": -1.8670863063155554,
+  "hi": 3.351320945194462,
+  "upper": 2.9337345789914955,
+  "se": 1.3338273814226567,
+  "p": 0.047476261869065464
+ },
+ "last_prompt_effect": {
+  "est": 0.0012833016785584875,
+  "lo": -2.641644422770905,
+  "hi": 2.793416234621768,
+  "upper": 2.357104358092501,
+  "se": 1.3954102928073453,
+  "p": 0.015992003998001
+ },
+ "by_calls_up": {
+  "k": {
+   "SA": 3,
+   "AF": 3,
+   "last": 3
+  },
+  "accuracy": {
+   "SA": 68.40819259791591,
+   "AF": 68.75352907961603,
+   "last": 68.37944664031622
+  },
+  "all": {
+   "n": 253,
+   "D_SA": {
+    "est": -1.2145167085878552,
+    "lo": -3.698706431908013,
+    "hi": 1.2927820697089465,
+    "upper": 0.9352766798418971,
+    "se": 1.303292674149163,
+    "p": 0.0014992503748125937
+   },
+   "D_AF": {
+    "est": -1.5598531902879729,
+    "lo": -3.910396668548843,
+    "hi": 0.628352625635233,
+    "upper": 0.29679559570863884,
+    "se": 1.1791600446070014,
+    "p": 0.0004997501249375312
+   },
+   "D_last": {
+    "est": -1.1857707509881426,
+    "lo": -3.6070722755505367,
+    "hi": 1.0731931112365873,
+    "upper": 0.721343873517785,
+    "se": 1.2026927879445826,
+    "p": 0.0004997501249375312
+   }
+  },
+  "HotpotQA": {
+   "n": 126,
+   "D_SA": {
+    "est": 0.10822510822510814,
+    "lo": -2.871708152958153,
+    "hi": 3.3694985569985563,
+    "upper": 2.791305916305916,
+    "se": 1.5723162626570475,
+    "p": 0.03798100949525238
+   },
+   "D_AF": {
+    "est": -1.459750566893424,
+    "lo": -3.9965986394557826,
+    "hi": 0.694798752834465,
+    "upper": 0.44005102040816246,
+    "se": 1.2222855856922703,
+    "p": 0.0004997501249375312
+   },
+   "D_last": {
+    "est": -1.318027210884354,
+    "lo": -3.9399092970521545,
+    "hi": 1.1196145124716552,
+    "upper": 0.7660147392290242,
+    "se": 1.3106281168648688,
+    "p": 0.0004997501249375312
+   }
+  },
+  "MuSiQue": {
+   "n": 127,
+   "D_SA": {
+    "est": -2.5268432355046526,
+    "lo": -6.662580529706514,
+    "hi": 1.7132247673586223,
+    "upper": 0.9848783106657119,
+    "se": 2.116304462111331,
+    "p": 0.006496751624187906
+   },
+   "D_AF": {
+    "est": -1.6591676040494943,
+    "lo": -5.652769966254218,
+    "hi": 2.0532199100112467,
+    "upper": 1.4081833520809879,
+    "se": 1.93907066776168,
+    "p": 0.00849575212393803
+   },
+   "D_last": {
+    "est": -1.0545556805399325,
+    "lo": -5.019685039370079,
+    "hi": 2.6441226096737873,
+    "upper": 2.052868391451068,
+    "se": 1.9474017380085897,
+    "p": 0.01699150424787606
+   }
+  },
+  "stored questions": {
+   "n": 127,
+   "D_SA": {
+    "est": -1.9148174659985688,
+    "lo": -5.639137437365784,
+    "hi": 1.478525411596276,
+    "upper": 0.978167501789548,
+    "se": 1.7910108410215282,
+    "p": 0.0029985007496251873
+   },
+   "D_AF": {
+    "est": -2.9668166479190097,
+    "lo": -6.370922384701913,
+    "hi": 0.2952755905511809,
+    "upper": -0.28121484814398207,
+    "se": 1.6802089954434998,
+    "p": 0.0004997501249375312
+   },
+   "D_last": {
+    "est": -2.685601799775028,
+    "lo": -6.158956692913386,
+    "hi": 0.6337879640044934,
+    "upper": 0.028121484814397857,
+    "se": 1.6866299005905694,
+    "p": 0.0004997501249375312
+   }
+  },
+  "new questions": {
+   "n": 126,
+   "D_SA": {
+    "est": -0.5086580086580089,
+    "lo": -4.186643217893218,
+    "hi": 3.421762265512265,
+    "upper": 2.8914141414141405,
+    "se": 1.9983735933608142,
+    "p": 0.04547726136931534
+   },
+   "D_AF": {
+    "est": -0.14172335600907057,
+    "lo": -2.9761904761904763,
+    "hi": 2.947845804988662,
+    "upper": 2.380952380952381,
+    "se": 1.5063678052053253,
+    "p": 0.0239880059970015
+   },
+   "D_last": {
+    "est": 0.32596371882086134,
+    "lo": -2.6222363945578233,
+    "hi": 3.4587585034013566,
+    "upper": 2.9627267573696137,
+    "se": 1.5641965462678504,
+    "p": 0.04847576211894053
+   }
+  }
+ },
+ "by_dollars": {
+  "k": {
+   "SA": 2,
+   "AF": 4,
+   "last": 3
+  },
+  "accuracy": {
+   "SA": 67.51706791232482,
+   "AF": 69.00056465273856,
+   "last": 68.37944664031622
+  },
+  "all": {
+   "n": 253,
+   "D_SA": {
+    "est": -0.3233920229967664,
+    "lo": -2.699612229009462,
+    "hi": 2.0351613965744373,
+    "upper": 1.7353126122888967,
+    "se": 1.242112977259069,
+    "p": 0.004497751124437781
+   },
+   "D_AF": {
+    "est": -1.8068887634105024,
+    "lo": -4.160114342179559,
+    "hi": 0.41646668548842425,
+    "upper": 0.09069734613212856,
+    "se": 1.2110776673544177,
+    "p": 0.0004997501249375312
+   },
+   "D_last": {
+    "est": -1.1857707509881426,
+    "lo": -3.6070722755505367,
+    "hi": 1.0731931112365873,
+    "upper": 0.721343873517785,
+    "se": 1.2026927879445826,
+    "p": 0.0004997501249375312
+   }
+  },
+  "HotpotQA": {
+   "n": 126,
+   "D_SA": {
+    "est": 0.7034632034632032,
+    "lo": -2.206589706589707,
+    "hi": 3.8454485329485304,
+    "upper": 3.2563732563732555,
+    "se": 1.5366177178938907,
+    "p": 0.07296351824087956
+   },
+   "D_AF": {
+    "est": -1.8877551020408165,
+    "lo": -4.5041808390022675,
+    "hi": 0.33489229024943085,
+    "upper": 0.04535147392290251,
+    "se": 1.2440793495056643,
+    "p": 0.0004997501249375312
+   },
+   "D_last": {
+    "est": -1.318027210884354,
+    "lo": -3.9399092970521545,
+    "hi": 1.1196145124716552,
+    "upper": 0.7660147392290242,
+    "se": 1.3106281168648688,
+    "p": 0.0004997501249375312
+   }
+  },
+  "MuSiQue": {
+   "n": 127,
+   "D_SA": {
+    "est": -1.3421617752326411,
+    "lo": -5.273577308518253,
+    "hi": 2.4966445955619174,
+    "upper": 1.8284717251252682,
+    "se": 1.9577233069238522,
+    "p": 0.01249375312343828
+   },
+   "D_AF": {
+    "est": -1.7266591676040492,
+    "lo": -5.846526996625422,
+    "hi": 2.1317491563554545,
+    "upper": 1.4862204724409438,
+    "se": 2.0109576762520724,
+    "p": 0.00849575212393803
+   },
+   "D_last": {
+    "est": -1.0545556805399325,
+    "lo": -5.019685039370079,
+    "hi": 2.6441226096737873,
+    "upper": 2.052868391451068,
+    "se": 1.9474017380085897,
+    "p": 0.01699150424787606
+   }
+  },
+  "stored questions": {
+   "n": 127,
+   "D_SA": {
+    "est": -0.8231925554760207,
+    "lo": -4.328695418754474,
+    "hi": 2.362428418038652,
+    "upper": 1.9304760200429485,
+    "se": 1.7312742503961271,
+    "p": 0.01249375312343828
+   },
+   "D_AF": {
+    "est": -3.2283464566929134,
+    "lo": -6.7639904386951635,
+    "hi": 0.09969066366703466,
+    "upper": -0.4395388076490453,
+    "se": 1.724871386739653,
+    "p": 0.0004997501249375312
+   },
+   "D_last": {
+    "est": -2.685601799775028,
+    "lo": -6.158956692913386,
+    "hi": 0.6337879640044934,
+    "upper": 0.028121484814397857,
+    "se": 1.6866299005905694,
+    "p": 0.0004997501249375312
+   }
+  },
+  "new questions": {
+   "n": 126,
+   "D_SA": {
+    "est": 0.18037518037518024,
+    "lo": -3.2358555796055803,
+    "hi": 3.969531625781618,
+    "upper": 3.2981601731601726,
+    "se": 1.8377441887904544,
+    "p": 0.06646676661669165
+   },
+   "D_AF": {
+    "est": -0.37414965986394566,
+    "lo": -3.3419784580498866,
+    "hi": 2.814625850340136,
+    "upper": 2.318877551020408,
+    "se": 1.5699442044310519,
+    "p": 0.01699150424787606
+   },
+   "D_last": {
+    "est": 0.32596371882086134,
+    "lo": -2.6222363945578233,
+    "hi": 3.4587585034013566,
+    "upper": 2.9627267573696137,
+    "se": 1.5641965462678504,
+    "p": 0.04847576211894053
+   }
+  }
+ },
+ "verdict": "A",
+ "p_non_superiority": 0.004497751124437781,
+ "D_seed": {
+  "est": 37.30237154150198,
+  "lo": 32.95454545454545,
+  "hi": 41.60079051383399,
+  "upper": 40.812747035573125,
+  "se": 2.1963509023461123,
+  "p": 1.0
+ },
+ "D_single": {
+  "est": -0.06587615283267409,
+  "lo": -2.4048913043478257,
+  "hi": 2.306077075098812,
+  "upper": 1.9268774703557312,
+  "se": 1.2360168790659243,
+  "p": 0.006496751624187906
+ },
+ "stored_rungs": {
+  "L2-star n=4": {
+   "questions": 127,
+   "workflow": 64.96062992125984,
+   "rung": 66.92913385826772,
+   "difference": {
+    "est": -1.968503937007874,
+    "lo": -6.594488188976378,
+    "hi": 2.463090551181089,
+    "upper": 1.7716535433070866,
+    "se": 2.3546467652676717,
+    "p": 0.014992503748125937
+   }
+  },
+  "L2-star n=7": {
+   "questions": 127,
+   "workflow": 64.96062992125984,
+   "rung": 68.89763779527559,
+   "difference": {
+    "est": -3.937007874015748,
+    "lo": -7.775590551181103,
+    "hi": -0.6889763779527559,
+    "upper": -1.1811023622047243,
+    "se": 1.7970900255490962,
+    "p": 0.0004997501249375312
+   }
+  },
+  "L3p n=4": {
+   "questions": 127,
+   "workflow": 64.96062992125984,
+   "rung": 65.09448818897636,
+   "difference": {
+    "est": -0.13385826771653542,
+    "lo": -3.433267716535433,
+    "hi": 2.9426181102362112,
+    "upper": 2.453346456692913,
+    "se": 1.6222508945285345,
+    "p": 0.025487256371814093
+   }
+  },
+  "L3p n=7": {
+   "questions": 127,
+   "workflow": 64.96062992125984,
+   "rung": 65.94094488188975,
+   "difference": {
+    "est": -0.9803149606299211,
+    "lo": -4.685728346456693,
+    "hi": 2.4727362204724392,
+    "upper": 1.921259842519685,
+    "se": 1.787848278832714,
+    "p": 0.010994502748625687
+   }
+  },
+  "L4 n=4": {
+   "questions": 127,
+   "workflow": 64.96062992125984,
+   "rung": 65.94488188976378,
+   "difference": {
+    "est": -0.984251968503937,
+    "lo": -4.5279527559055115,
+    "hi": 2.516240157480312,
+    "upper": 1.8820866141732282,
+    "se": 1.7835653222327597,
+    "p": 0.010994502748625687
+   }
+  },
+  "L4 n=7": {
+   "questions": 127,
+   "workflow": 64.96062992125984,
+   "rung": 65.52755905511812,
+   "difference": {
+    "est": -0.5669291338582677,
+    "lo": -4.512598425196851,
+    "hi": 3.126082677165354,
+    "upper": 2.5751968503937004,
+    "se": 1.9102632862183884,
+    "p": 0.02948525737131434
+   }
+  }
+ },
+ "inside": {
+  "questions": 27,
+  "candidates": 69.9074074074074,
+  "workflow": 68.51851851851852,
+  "vote_in_code": 69.9074074074074,
+  "best_of_candidates": 69.9074074074074
+ },
+ "search": {
+  "rounds": 20,
+  "executions": 20000,
+  "usd_worker": 21.4388973,
+  "usd_designer": 1.9812,
+  "designer_calls": 19,
+  "calls_per_execution": 2.1538499999999994,
+  "succeeded": 7,
+  "changes": 19,
+  "beyond_two_se": 3,
+  "mean_sd_of_a_pass": 1.8751271862301082,
+  "rejected_replies": 0,
+  "validation": {
+   "selected": 69.3467336683417,
+   "seed": 24.295721029389373
+  },
+  "drop_to_test": {
+   "selected": 2.1530577790136363,
+   "seed": -5.595583318436713
+  },
+  "questions_for_a_vote_of_five": 8633.648284395571,
+  "trajectory": [
+   {
+    "round": 1,
+    "parent": null,
+    "mean": 24.295721029389373,
+    "sd": 0.7977782336597664,
+    "succeeded": null,
+    "calls": 0.992,
+    "usd": 0.3965645
+   },
+   {
+    "round": 2,
+    "parent": 1,
+    "mean": 64.22110552763819,
+    "sd": 1.5650664826530085,
+    "succeeded": true,
+    "calls": 0.995,
+    "usd": 0.4164791
+   },
+   {
+    "round": 3,
+    "parent": 2,
+    "mean": 65.72914572864322,
+    "sd": 1.6312062074024865,
+    "succeeded": true,
+    "calls": 1.099,
+    "usd": 0.4572062
+   },
+   {
+    "round": 4,
+    "parent": 2,
+    "mean": 64.76080402010051,
+    "sd": 1.9151188237517145,
+    "succeeded": true,
+    "calls": 1.992,
+    "usd": 0.8502778
+   },
+   {
+    "round": 5,
+    "parent": 2,
+    "mean": 56.38190954773869,
+    "sd": 4.314005232429096,
+    "succeeded": false,
+    "calls": 1.99,
+    "usd": 1.373772
+   },
+   {
+    "round": 6,
+    "parent": 3,
+    "mean": 67.93969849246231,
+    "sd": 0.7453465816176529,
+    "succeeded": true,
+    "calls": 1.103,
+    "usd": 0.449742
+   },
+   {
+    "round": 7,
+    "parent": 3,
+    "mean": 65.1608040201005,
+    "sd": 3.0862413604915497,
+    "succeeded": false,
+    "calls": 2.403,
+    "usd": 1.0220967
+   },
+   {
+    "round": 8,
+    "parent": 7,
+    "mean": 66.23115577889448,
+    "sd": 1.9911168599154716,
+    "succeeded": true,
+    "calls": 2.645,
+    "usd": 1.1250789
+   },
+   {
+    "round": 9,
+    "parent": 6,
+    "mean": 63.68944723618091,
+    "sd": 1.7634437817419548,
+    "succeeded": false,
+    "calls": 1.603,
+    "usd": 0.7237872
+   },
+   {
+    "round": 10,
+    "parent": 8,
+    "mean": 67.03517587939697,
+    "sd": 2.985618246736271,
+    "succeeded": true,
+    "calls": 3.234,
+    "usd": 1.5300092
+   },
+   {
+    "round": 11,
+    "parent": 6,
+    "mean": 67.40368509212729,
+    "sd": 1.4143940926354817,
+    "succeeded": false,
+    "calls": 1.15,
+    "usd": 0.4734772
+   },
+   {
+    "round": 12,
+    "parent": 8,
+    "mean": 60.74422110552764,
+    "sd": 2.1999380746132458,
+    "succeeded": false,
+    "calls": 3.345,
+    "usd": 1.6333842
+   },
+   {
+    "round": 13,
+    "parent": 11,
+    "mean": 65.79462971422771,
+    "sd": 1.233316679110216,
+    "succeeded": false,
+    "calls": 1.81,
+    "usd": 0.7278899
+   },
+   {
+    "round": 14,
+    "parent": 10,
+    "mean": 65.59057915841835,
+    "sd": 2.2959050862325117,
+    "succeeded": false,
+    "calls": 3.3,
+    "usd": 1.4825083000000001
+   },
+   {
+    "round": 15,
+    "parent": 11,
+    "mean": 69.3467336683417,
+    "sd": 1.1784964220661887,
+    "succeeded": true,
+    "calls": 2.096,
+    "usd": 1.394376
+   },
+   {
+    "round": 16,
+    "parent": 10,
+    "mean": 65.12562814070351,
+    "sd": 2.0596885961727867,
+    "succeeded": false,
+    "calls": 4.224,
+    "usd": 2.3491616
+   },
+   {
+    "round": 17,
+    "parent": 15,
+    "mean": 65.89919293436881,
+    "sd": 2.5393818565552295,
+    "succeeded": false,
+    "calls": 2.653,
+    "usd": 1.7146565
+   },
+   {
+    "round": 18,
+    "parent": 15,
+    "mean": 67.03517587939697,
+    "sd": 0.9795773210863286,
+    "succeeded": false,
+    "calls": 2.089,
+    "usd": 1.3908465
+   },
+   {
+    "round": 19,
+    "parent": 6,
+    "mean": 66.4669965991574,
+    "sd": 1.2020073613421305,
+    "succeeded": false,
+    "calls": 1.11,
+    "usd": 0.4287234
+   },
+   {
+    "round": 20,
+    "parent": 10,
+    "mean": 66.4321608040201,
+    "sd": 1.6048964243890746,
+    "succeeded": false,
+    "calls": 3.244,
+    "usd": 1.4988601
+   }
+  ]
+ },
+ "quality": {
+  "truncated": {
+   "workflow": [
+    0,
+    4342
+   ],
+   "seed": [
+    0,
+    2048
+   ],
+   "MV_AF": [
+    0,
+    2048
+   ],
+   "MV_last": [
+    0,
+    2048
+   ],
+   "MV_SA": [
+    0,
+    3072
+   ]
+  },
+  "raised": {
+   "workflow": 0,
+   "seed": 0
+  },
+  "no_answer": {
+   "MV_AF": 0,
+   "MV_last": 0
+  }
+ }
+}

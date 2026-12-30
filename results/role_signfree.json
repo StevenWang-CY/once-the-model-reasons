@@ -1,0 +1,245 @@
+{
+ "M": {
+  "by_effort": {
+   "minimal": {
+    "diff": -0.0459,
+    "ci": [
+     -0.0664,
+     -0.0245
+    ],
+    "within_3pts": false,
+    "n_contexts": 9
+   },
+   "low": {
+    "diff": -0.0092,
+    "ci": [
+     -0.0271,
+     0.0074
+    ],
+    "within_3pts": true,
+    "n_contexts": 9
+   },
+   "medium": {
+    "diff": 0.0156,
+    "ci": [
+     -0.0088,
+     0.0391
+    ],
+    "within_3pts": false,
+    "n_contexts": 4
+   },
+   "high": {
+    "diff": -0.0137,
+    "ci": [
+     -0.0449,
+     0.0176
+    ],
+    "within_3pts": false,
+    "n_contexts": 4
+   }
+  },
+  "signfree": {
+   "minimal-medium": {
+    "abs_level_1": 0.05566,
+    "abs_level_2": 0.01562,
+    "diff": 0.04004,
+    "ci": [
+     -0.00391,
+     0.08594
+    ],
+    "p_one_sided_gt0": 0.04548,
+    "n_groups": 16,
+    "signed_level_1": -0.05566,
+    "signed_level_2": 0.01562
+   },
+   "minimal-high": {
+    "abs_level_1": 0.08984,
+    "abs_level_2": 0.01367,
+    "diff": 0.07617,
+    "ci": [
+     0.00586,
+     0.14453
+    ],
+    "p_one_sided_gt0": 0.01499,
+    "n_groups": 8,
+    "signed_level_1": -0.08984,
+    "signed_level_2": -0.01367
+   },
+   "minimal-low": {
+    "abs_level_1": 0.04604,
+    "abs_level_2": 0.00923,
+    "diff": 0.03681,
+    "ci": [
+     0.00362,
+     0.06444
+    ],
+    "p_one_sided_gt0": 0.01699,
+    "n_groups": 36,
+    "signed_level_1": -0.04604,
+    "signed_level_2": -0.00923
+   }
+  }
+ },
+ "C": {
+  "by_effort": {
+   "minimal": {
+    "diff": -0.0244,
+    "ci": [
+     -0.0479,
+     -0.0015
+    ],
+    "within_3pts": false,
+    "n_contexts": 8
+   },
+   "low": {
+    "diff": -0.0225,
+    "ci": [
+     -0.0454,
+     -0.001
+    ],
+    "within_3pts": false,
+    "n_contexts": 8
+   },
+   "medium": {
+    "diff": -0.0352,
+    "ci": [
+     -0.0654,
+     -0.0039
+    ],
+    "within_3pts": false,
+    "n_contexts": 4
+   },
+   "high": {
+    "diff": -0.0312,
+    "ci": [
+     -0.0703,
+     0.0098
+    ],
+    "within_3pts": false,
+    "n_contexts": 4
+   }
+  },
+  "signfree": {
+   "minimal-medium": {
+    "abs_level_1": 0.04102,
+    "abs_level_2": 0.03516,
+    "diff": 0.00586,
+    "ci": [
+     -0.05469,
+     0.07131
+    ],
+    "p_one_sided_gt0": 0.42579,
+    "n_groups": 16,
+    "signed_level_1": -0.04102,
+    "signed_level_2": -0.03516
+   },
+   "minimal-high": {
+    "abs_level_1": 0.03711,
+    "abs_level_2": 0.03125,
+    "diff": 0.00586,
+    "ci": [
+     -0.04106,
+     0.06836
+    ],
+    "p_one_sided_gt0": 0.37681,
+    "n_groups": 8,
+    "signed_level_1": -0.03711,
+    "signed_level_2": -0.03125
+   },
+   "minimal-low": {
+    "abs_level_1": 0.02441,
+    "abs_level_2": 0.02246,
+    "diff": 0.00195,
+    "ci": [
+     -0.02197,
+     0.02736
+    ],
+    "p_one_sided_gt0": 0.44328,
+    "n_groups": 32,
+    "signed_level_1": -0.02441,
+    "signed_level_2": -0.02246
+   }
+  }
+ },
+ "Q": {
+  "by_effort": {
+   "minimal": {
+    "diff": -0.0195,
+    "ci": [
+     -0.0479,
+     0.0098
+    ],
+    "within_3pts": false,
+    "n_contexts": 4
+   },
+   "low": {
+    "diff": -0.0225,
+    "ci": [
+     -0.0498,
+     0.0049
+    ],
+    "within_3pts": false,
+    "n_contexts": 4
+   },
+   "medium": {
+    "diff": -0.0264,
+    "ci": [
+     -0.0527,
+     -0.002
+    ],
+    "within_3pts": false,
+    "n_contexts": 4
+   },
+   "high": {
+    "diff": 0.0,
+    "ci": [
+     -0.0371,
+     0.0371
+    ],
+    "within_3pts": false,
+    "n_contexts": 4
+   }
+  },
+  "signfree": {
+   "minimal-medium": {
+    "abs_level_1": 0.01953,
+    "abs_level_2": 0.02637,
+    "diff": -0.00684,
+    "ci": [
+     -0.03418,
+     0.01855
+    ],
+    "p_one_sided_gt0": 0.68516,
+    "n_groups": 16,
+    "signed_level_1": -0.01953,
+    "signed_level_2": -0.02637
+   },
+   "minimal-high": {
+    "abs_level_1": 0.00977,
+    "abs_level_2": 0.0,
+    "diff": 0.00977,
+    "ci": [
+     -0.01562,
+     0.0293
+    ],
+    "p_one_sided_gt0": 0.4083,
+    "n_groups": 8,
+    "signed_level_1": -0.00977,
+    "signed_level_2": 0.0
+   },
+   "minimal-low": {
+    "abs_level_1": 0.01953,
+    "abs_level_2": 0.02246,
+    "diff": -0.00293,
+    "ci": [
+     -0.0293,
+     0.02637
+    ],
+    "p_one_sided_gt0": 0.56722,
+    "n_groups": 16,
+    "signed_level_1": -0.01953,
+    "signed_level_2": -0.02246
+   }
+  }
+ }
+}

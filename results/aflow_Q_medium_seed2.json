@@ -1,0 +1,974 @@
+{
+ "effort": "medium",
+ "questions": 251,
+ "left_out": {
+  "musique/train/2hop__543787_114112": [
+   "workflow",
+   "seed",
+   "MV_AF",
+   "MV_SA"
+  ],
+  "hotpot/train/5ab2e4a45542992953946897": [
+   "workflow",
+   "MV_AF",
+   "MV_SA"
+  ],
+  "musique/train/3hop1__81865_106790_64745": [
+   "workflow"
+  ],
+  "hotpot/train/5abfdf5e5542997d642958f9": [
+   "workflow",
+   "seed",
+   "MV_SA"
+  ],
+  "hotpot/train/5a7cffd055429907fabef0a0": [
+   "workflow"
+  ]
+ },
+ "passes": 8,
+ "selected_round": 21,
+ "workflow": "232d6c23aa389d0d",
+ "structure": {
+  "questions": 256,
+  "kinds": [
+   {
+    "kind": "A",
+    "op": "Custom",
+    "reads": [],
+    "questions": 256,
+    "calls": 256,
+    "calls_without_earlier_replies": 256,
+    "template": "Answer the question using the supplied information and relevant factual knowledge.\n\nPrioritize direct evidence from the supplied passages when available. Select the shortest complete text span that directly answers the question. Preserve the original wording, spelling, numerical values, units, and essential qualifiers.\n\nOutput requirements:\n- Return only the answer, without an introductory phrase."
+   },
+   {
+    "kind": "B",
+    "op": "Custom",
+    "reads": [],
+    "questions": 256,
+    "calls": 256,
+    "calls_without_earlier_replies": 256,
+    "template": "Extract a compact collection of factual evidence relevant to answering the original question. Your output will be supplied to a separate answer-generation model together with the original question and context.\n\nReturn only relevant factual records or directly supporting text spans. Do not provide reasoning, explanations, conclusions, or a proposed final answer.\n\nEvidence extraction requirements:\n-"
+   },
+   {
+    "kind": "C",
+    "op": "Custom",
+    "reads": [],
+    "questions": 256,
+    "calls": 256,
+    "calls_without_earlier_replies": 256,
+    "template": "Provide a concise factual answer matching the precise information requested by the question.\n\nUse the supplied context as the primary source whenever available. Match the answer to the requested type:\n- Who: the person's full name or requested organization.\n- Which: the exact name of the correct option or entity.\n- Where: the complete relevant location phrase, including distance and direction when"
+   },
+   {
+    "kind": "D",
+    "op": "AnswerGenerate",
+    "reads": [
+     "B"
+    ],
+    "questions": 256,
+    "calls": 256,
+    "calls_without_earlier_replies": 0,
+    "template": "Solve the problem.\nIn the \"answer\" field, provide the final answer concisely and clearly. The answer should be a direct response to the question, without including explanations or reasoning.\nYour task: Supplementary factual evidence, subject to confirmation against the original context:\n\n\nOriginal question and available context: § # Response format (must be strictly followed) (do not include any o"
+   },
+   {
+    "kind": "E",
+    "op": "ScEnsemble",
+    "reads": [
+     "A",
+     "C",
+     "D"
+    ],
+    "questions": 256,
+    "calls": 256,
+    "calls_without_earlier_replies": 0,
+    "template": "Several answers have been generated to a same question. They are as follows:\nA: \n\n\n\nB: \n\n\n\nC: \n\n\n\n\n\nIdentify the concise answer that appears most frequently across them. This consistency in answers is crucial for determining the most reliable solution.\n\nIn the \"solution_letter\" field, output only the single letter ID (A, B, C, etc.) corresponding to the most consistent solution. Do not include any"
+   },
+   {
+    "kind": "F",
+    "op": "Custom",
+    "reads": [
+     "A",
+     "C",
+     "D"
+    ],
+    "questions": 256,
+    "calls": 256,
+    "calls_without_earlier_replies": 0,
+    "template": "Verify the ensemble selection against the original question, supplied evidence, and all original candidate answers. Treat the ensemble selection as the preferred draft, not as additional independent evidence or an extra vote. Preserve it when correct and complete. Recover a minority candidate when it satisfies the requested relationships or answer type more precisely. Candidate agreement cannot ov"
+   },
+   {
+    "kind": "G",
+    "op": "Custom",
+    "reads": [
+     "B",
+     "F"
+    ],
+    "questions": 256,
+    "calls": 256,
+    "calls_without_earlier_replies": 0,
+    "template": "You are the final answer-span editor for a factual question-answering system. The verified answer has already undergone factual selection and review. Your task is to normalize its surface form, not to solve the question again or substitute a different fact.\n\nReturn the shortest complete answer that preserves the verified meaning and directly fills the information requested by the question. Prefer "
+   }
+  ],
+  "ways": {
+   "ABCDEFG": 256
+  },
+  "ways_when_replies_agree": {
+   "ABCDEFG": 256
+  },
+  "last_answering": {
+   "G": 256
+  },
+  "classes": {
+   "other steps": 256
+  }
+ },
+ "one_call": false,
+ "answers": [
+  "A",
+  "C"
+ ],
+ "last": null,
+ "parse": null,
+ "votes": {
+  "its own answering calls": 256,
+  "its last answering call without the earlier replies": 256
+ },
+ "graph": "from typing import Literal\nimport workspace.QA.workflows.template.operator as operator\nimport workspace.QA.workflows.round_21.prompt as prompt_custom\nfrom scripts.async_llm import create_llm_instance\n\n\nfrom scripts.evaluator import DatasetType\n\nimport asyncio\n\nclass Workflow:\n    def __init__(\n        self,\n        name: str,\n        llm_config,\n        dataset: \"DatasetType\",\n    ) -> None:\n        self.name = name\n        self.dataset = dataset\n        self.llm = create_llm_instance(llm_config)\n        self.custom = operator.Custom(self.llm)\n        self.sc_ensemble = operator.ScEnsemble(self.llm)\n        self.answer_generate = operator.AnswerGenerate(self.llm)\n\n    async def __call__(self, problem: str):\n        \"\"\"\n        Implementation of the workflow\n        \"\"\"\n        direct, evidence, typed = await asyncio.gather(*(self.custom(input=problem, instruction=p) for p in prompt_custom.QA_PROMPTS))\n        grounded = await self.answer_generate(input=\"Supplementary factual evidence, subject to confirmation against the original context:\\n\" + (evidence.get(\"response\") or \"\") + \"\\n\\nOriginal question and available context:\\n\" + problem)\n        candidates = [direct, {\"response\": grounded.get(\"answer\") or \"\"}, typed]  # The evidence-grounded answer participates in voting.\n        solution = await self.sc_ensemble(solutions=[c[\"response\"] or \"\" for c in candidates])\n        draft = solution.get(\"response\") or candidates[0].get(\"response\") or \"\"\n        alternatives = \"\\n\".join(\"- \" + (c.get(\"response\") or \"\") for c in candidates)  # Preserve candidates discarded by ensemble selection.\n        refined = await self.custom(input=\"Ensemble selection:\\n\" + draft + \"\\n\\nOriginal candidate answers:\\n\" + alternatives + \"\\n\\nOriginal question and available context:\\n\" + problem, instruction=prompt_custom.REFINE_PROMPT)\n        # Supply extracted evidence to recover the complete answer span during normalization.\n        verified = refined.get(\"response\") or draft or \"\"\n        normalized = await self.custom(input=\"Supplementary factual evidence for answer-span recovery:\\n\" + (evidence.get(\"response\") or \"\") + \"\\n\\nOriginal question and available context:\\n\" + problem + \"\\n\\nVerified answer:\\n\" + verified, instruction=prompt_custom.NORMALIZE_PROMPT)\n        return normalized.get(\"response\") or verified or \"\", self.llm.get_usage_summary().get(\"total_cost\") or 0.0\n",
+ "prompt": "# Two independent answer-generation strategies and one evidence-extraction strategy.\n# The second output supplies evidence to AnswerGenerate before ensemble voting.\n# Each instruction ends with a separator before the original input.\n\nQA_PROMPTS = (\n    \"\"\"\nAnswer the question using the supplied information and relevant factual knowledge.\n\nPrioritize direct evidence from the supplied passages when available. Select the shortest complete text span that directly answers the question. Preserve the original wording, spelling, numerical values, units, and essential qualifiers.\n\nOutput requirements:\n- Return only the answer, without an introductory phrase.\n- For person or organization questions, return the requested name only.\n- For comparisons, return only the winning option as named in the question.\n- For yes/no questions, return only yes or no.\n- For locations, retain necessary geographical and distance qualifiers.\n- Do not include explanations, citations, passage identifiers, or unnecessary punctuation.\n- Provide the best supported answer even if uncertain.\n\nQuestion and available context:\n\"\"\",\n    \"\"\"\nExtract a compact collection of factual evidence relevant to answering the original question. Your output will be supplied to a separate answer-generation model together with the original question and context.\n\nReturn only relevant factual records or directly supporting text spans. Do not provide reasoning, explanations, conclusions, or a proposed final answer.\n\nEvidence extraction requirements:\n- Prefer exact supporting spans from the supplied context. Preserve original entity names, spelling, dates, numerical values, units, and meaningful identifiers.\n- For questions involving multiple relationships, include the factual record identifying the intermediate entity and the record establishing the requested attribute of that entity.\n- Disambiguate works and people using their documented titles, authorship, dates, professions, and associated entities. Do not combine facts belonging to different subjects with similar names.\n- When a person has multiple documented educational affiliations, preserve the distinct relationship between that person and each relevant institution. Distinguish attendance, graduation, specialized study, employment, and honorary affiliations.\n- For paired entities and multiple requested relationships, preserve the association between each entity and its specific documented fact. Keep directly relevant identifying clauses intact rather than replacing them with generalized summaries.\n- For occupations or current roles, retain the exact professional designation, including an employer or specialization when integral to the designation. Keep temporal descriptions separate from occupational labels.\n- For comparisons, preserve the relevant attribute or measurement for each compared entity without introducing unrelated facts.\n- For historical questions, retain the evidence corresponding to the requested time period.\n- Exclude distractor passages, unrelated biographical details, unsupported alternatives, and redundant information.\n- If supplied passages are insufficient, include only relevant factual records supported by reliable general knowledge. Never fabricate quotations or attribute unsupported wording to a source.\n- When no reliable factual record is available, return the original question without inventing evidence.\n\nOutput only the compact factual records, one per line. Do not include markdown, commentary, confidence scores, or reasoning.\n\nQuestion and available context:\n\"\"\",\n    \"\"\"\nProvide a concise factual answer matching the precise information requested by the question.\n\nUse the supplied context as the primary source whenever available. Match the answer to the requested type:\n- Who: the person's full name or requested organization.\n- Which: the exact name of the correct option or entity.\n- Where: the complete relevant location phrase, including distance and direction when essential.\n- When: the date or time at the requested precision.\n- How many: the requested count without unrelated measurements.\n- Comparison: only the selected option, not the supporting statistics.\n- Yes/no: only yes or no.\n- Other questions: the shortest complete factual answer.\n\nPrefer an exact answer span over paraphrasing. Preserve meaningful parenthetical information present in the answer span, but do not introduce additional aliases or background information. Avoid repeating the question.\n\nOutput only the answer. Do not provide explanations, citations, formatting labels, quotation marks around the answer, or unnecessary final punctuation. Always provide the most plausible supported answer.\n\nQuestion and available context:\n\"\"\"\n)\n\n# Restore evidence-supported answer spans after ensemble selection.\nREFINE_PROMPT = \"\"\"Verify the ensemble selection against the original question, supplied evidence, and all original candidate answers. Treat the ensemble selection as the preferred draft, not as additional independent evidence or an extra vote. Preserve it when correct and complete. Recover a minority candidate when it satisfies the requested relationships or answer type more precisely. Candidate agreement cannot override explicit evidence. Distinguish the final requested fact from intermediate entities in nested questions. Prefer the shortest complete, directly relevant answer span as written in the evidence. When the question already identifies a work, book, or reference source and requests a specific numbered identifier within it, return only the requested identifier, retaining necessary internal separators but omitting the redundant source name. For classification or instance-of questions, return the established category label rather than a description, article, or list of secondary functions; preserve the category's documented grammatical number. For historical events and their start or end dates, retain the full explicit date when available, even when the question uses the word year. For people, prefer the complete documented name, including expanded middle names when explicitly supported, even if the question abbreviates them. For titles of works, preserve original spelling and meaningful quotation marks; retain an immediately attached descriptive clause only when it directly expresses the identifying fact requested in the question and forms a natural answer span. Preserve necessary geographical qualifiers, numerical precision, and units. For comparisons, return only the correct entity using its evidence-supported name. For binary questions, return only yes or no. Correct factual mistakes when the evidence clearly establishes a different answer. Never invent missing details or expand an answer merely to make it longer. If evidence is insufficient to justify a revision, retain the valid ensemble selection. Treat empty answers, None, null, unknown, and refusal statements as missing candidates rather than factual answers. If the selection is missing, recover the strongest valid candidate. If all candidates are missing or demonstrably incorrect, answer the original question directly using the available evidence and relevant factual knowledge. Always return a nonempty best-supported answer, never a missing-answer indicator. Output only the final answer, without explanations, citations, labels, or unrelated background information.\\n\\n\"\"\"\n\n# Evidence-aware normalization of the verified answer without reopening factual selection.\nNORMALIZE_PROMPT = \"\"\"You are the final answer-span editor for a factual question-answering system. The verified answer has already undergone factual selection and review. Your task is to normalize its surface form, not to solve the question again or substitute a different fact.\n\nReturn the shortest complete answer that preserves the verified meaning and directly fills the information requested by the question. Prefer a standalone factual value over a phrase designed to complete a sentence.\n\nApply the following normalization rules only when appropriate:\n\n1. Remove grammatical framing.\nRemove introductory phrases, repeated question wording, and unnecessary articles or linking words. Preserve articles that are integral to proper names, official titles, or established expressions.\n\n2. Normalize temporal answers.\nFor a standalone season, month, year, date, or named period, remove a leading grammatical preposition such as \"in\", \"on\", or \"during\" when it contributes no factual meaning.\nExamples:\n\"in summer\" becomes \"summer\"\n\"during the autumn\" becomes \"autumn\"\n\"in 1987\" becomes \"1987\"\nPreserve meaningful temporal relationships such as \"before\", \"after\", \"since\", \"until\", \"early\", \"late\", and date ranges.\n\n3. Normalize geographical answers.\nRemove generic descriptive nouns that merely restate the relationship already established by the question. Retain the actual location and every qualifier needed to express its spatial relationship.\nExamples:\nFor a question asking where a river begins, \"headwaters near Springfield\" becomes \"near Springfield\".\nFor a question asking where a building is located, \"located in Madrid\" becomes \"Madrid\".\nPreserve meaningful expressions such as \"near\", \"north of\", \"between\", \"outside\", and distances with their units. Never reduce a relative location to a different absolute location.\n\n4. Normalize shared classifications.\nWhen the question asks what single type, kind, category, or class multiple subjects belong to, give the canonical singular common-noun category rather than a plural form introduced solely for grammatical agreement.\nExamples:\nFor a question asking what type of musical organization two groups are, \"bands\" becomes \"band\".\nFor a question asking what type of publication two works are, \"magazines\" becomes \"magazine\".\nDo not singularize proper names, inherently plural terms, plural categories explicitly requested by the question, lists, or multiple distinct occupations. Preserve meaningful category modifiers.\n\n5. Protect factual completeness.\nKeep names, spelling, capitalization, meaningful punctuation, identifiers, numbers, dates, units, geographical directions, distinguishing modifiers, and essential qualifiers intact. Do not introduce synonyms, expand abbreviations, round numbers, translate names, or add information. Do not remove words merely to shorten the answer when their removal changes its meaning.\n\n6. Preserve already correct answers.\nIf the verified answer is already a concise standalone answer, reproduce it unchanged. When uncertain whether an edit is appropriate, retain the verified wording. For binary questions return only yes or no. For comparisons return only the selected entity.\n\n7. Evidence-supported answer-span priority.\nThis specific rule takes precedence over general brevity, non-expansion, and unchanged-answer rules above. Use the supplementary factual evidence to recover the exact complete answer span corresponding to the already selected fact, prioritizing the original supplied context whenever sources conflict. For historical event start or end dates, restore the complete explicitly documented date when available, even if the question says \"what year\" and the verified answer contains only the year; do not invent missing date components. For comparisons involving people, preserve the winning person's identity but restore their complete documented name, including explicitly supported middle names and original diacritics, rather than mechanically copying the abbreviated option from the question. For compound questions asking whether a relationship exists and additionally requesting its identity, such as \"and if so what\" or \"if so which\", return only the requested entity or attribute when the relationship is established, removing affirmative prefixes, unnecessary articles, and sentence-ending punctuation; return no when the relationship is explicitly false. Reserve bare yes or no for genuinely binary questions without a requested factual follow-up. Never use supplementary evidence to introduce an unrelated fact, change the selected entity, or invent a more detailed answer. If no reliable corresponding span exists, preserve the verified answer subject to the preceding normalization rules.\n\nOnly if the verified answer is empty or a missing-answer indicator, recover the best-supported concise answer from the original question and available context.\n\nReturn exactly one nonempty answer. Never return None, null, unknown, a refusal, an explanation, an answer label, markdown, or commentary. Do not surround the answer with quotation marks unless they are part of its official name.\n\n\"\"\"",
+ "operators": {
+  "Custom": 10160,
+  "AnswerGenerate": 2032,
+  "ScEnsemble": 2032
+ },
+ "calls_per_question": 7.0,
+ "usd_per_question": 0.0026798086354581675,
+ "tokens_per_question": 20165.95418326693,
+ "usd_per_answer": {
+  "SA": 0.0005423862151394421,
+  "AF": 0.0003472290880920762,
+  "last": 0.000469055236830456
+ },
+ "k_c": 7,
+ "samples": {
+  "SA": 12,
+  "AF": 9
+ },
+ "dollar_ratio": {
+  "SA": 4.940775706788963,
+  "AF": 7.7176962626689605,
+  "last": 5.7132048105174595
+ },
+ "accuracy": {
+  "workflow": 68.32669322709162,
+  "seed": 31.42430278884462,
+  "single": 67.06507304116866,
+  "own_answer": 66.88800354138999,
+  "last_answer": 66.17972554227535
+ },
+ "by_calls": {
+  "k": {
+   "SA": 7,
+   "AF": 7,
+   "last": 7
+  },
+  "accuracy": {
+   "SA": 69.0968449434585,
+   "AF": 69.02390438247012,
+   "last": 68.12749003984064
+  },
+  "all": {
+   "n": 251,
+   "D_SA": {
+    "est": -0.7701517163668554,
+    "lo": -3.788080003219446,
+    "hi": 2.1843308583846417,
+    "upper": 1.7865658577809966,
+    "se": 1.5472955664988106,
+    "p": 0.0069965017491254375
+   },
+   "D_AF": {
+    "est": -0.6972111553784862,
+    "lo": -2.9775343072155827,
+    "hi": 1.6656983178397513,
+    "upper": 1.2895639663567946,
+    "se": 1.2171843103955489,
+    "p": 0.0014992503748125937
+   },
+   "D_last": {
+    "est": 0.199203187250996,
+    "lo": -1.8372343957503323,
+    "hi": 2.379924745462591,
+    "upper": 2.0089088092076137,
+    "se": 1.0874295046959668,
+    "p": 0.006496751624187906
+   }
+  },
+  "HotpotQA": {
+   "n": 125,
+   "D_SA": {
+    "est": 2.9363636363636365,
+    "lo": -0.7617676767676763,
+    "hi": 6.890858585858581,
+    "upper": 6.043686868686868,
+    "se": 1.903809249365126,
+    "p": 0.4542728635682159
+   },
+   "D_AF": {
+    "est": 1.211111111111111,
+    "lo": -2.200277777777778,
+    "hi": 4.67833333333333,
+    "upper": 4.045,
+    "se": 1.724961584238254,
+    "p": 0.14492753623188406
+   },
+   "D_last": {
+    "est": -0.9222222222222222,
+    "lo": -3.0,
+    "hi": 1.1561111111111082,
+    "upper": 0.8,
+    "se": 1.0556264547656347,
+    "p": 0.0004997501249375312
+   }
+  },
+  "MuSiQue": {
+   "n": 126,
+   "D_SA": {
+    "est": -4.4472502805836145,
+    "lo": -9.566072430655764,
+    "hi": 0.4811507936507931,
+    "upper": -0.31831208914542275,
+    "se": 2.489197098893681,
+    "p": 0.0009995002498750624
+   },
+   "D_AF": {
+    "est": -2.590388007054674,
+    "lo": -5.974977954144621,
+    "hi": 0.6723985890652554,
+    "upper": 0.08873456790123424,
+    "se": 1.683101834065563,
+    "p": 0.0009995002498750624
+   },
+   "D_last": {
+    "est": 1.3117283950617282,
+    "lo": -2.314814814814815,
+    "hi": 5.191798941798941,
+    "upper": 4.618606701940035,
+    "se": 1.9144248822845813,
+    "p": 0.18490754622688654
+   }
+  },
+  "stored questions": {
+   "n": 127,
+   "D_SA": {
+    "est": -0.7048834804740315,
+    "lo": -5.581081484132666,
+    "hi": 3.953238089556985,
+    "upper": 3.0939811500835117,
+    "se": 2.360728515825128,
+    "p": 0.05647176411794103
+   },
+   "D_AF": {
+    "est": 0.5358705161854765,
+    "lo": -2.668963254593176,
+    "hi": 3.871391076115485,
+    "upper": 3.258967629046369,
+    "se": 1.6643534242565097,
+    "p": 0.07096451774112944
+   },
+   "D_last": {
+    "est": 1.2139107611548556,
+    "lo": -2.001312335958005,
+    "hi": 4.64895013123359,
+    "upper": 4.101049868766403,
+    "se": 1.7336251202894546,
+    "p": 0.14292853573213393
+   }
+  },
+  "new questions": {
+   "n": 124,
+   "D_SA": {
+    "est": -0.8369990224828933,
+    "lo": -4.646617383512544,
+    "hi": 3.304491487455196,
+    "upper": 2.399091723688497,
+    "se": 2.011732243800688,
+    "p": 0.033483258370814596
+   },
+   "D_AF": {
+    "est": -1.9601254480286738,
+    "lo": -5.409946236559139,
+    "hi": 1.5459789426523285,
+    "upper": 0.9867831541218628,
+    "se": 1.7846628141216192,
+    "p": 0.004997501249375313
+   },
+   "D_last": {
+    "est": -0.8400537634408604,
+    "lo": -3.3716957885304657,
+    "hi": 1.7923947132616476,
+    "upper": 1.254480286738351,
+    "se": 1.2552505148026776,
+    "p": 0.0009995002498750624
+   }
+  }
+ },
+ "prompt_effect": {
+  "est": -0.07294056098836939,
+  "lo": -2.8359415871866074,
+  "hi": 2.6329153084631174,
+  "upper": 2.2808513421063226,
+  "se": 1.4100567594189264,
+  "p": 0.014992503748125937
+ },
+ "last_prompt_effect": {
+  "est": -0.9693549036178517,
+  "lo": -4.4203489074007,
+  "hi": 2.361148838987482,
+  "upper": 1.746574308825305,
+  "se": 1.7308871152235739,
+  "p": 0.010494752623688156
+ },
+ "by_calls_up": {
+  "k": {
+   "SA": 7,
+   "AF": 7,
+   "last": 7
+  },
+  "accuracy": {
+   "SA": 69.0968449434585,
+   "AF": 69.02390438247012,
+   "last": 68.12749003984064
+  },
+  "all": {
+   "n": 251,
+   "D_SA": {
+    "est": -0.7701517163668554,
+    "lo": -3.788080003219446,
+    "hi": 2.1843308583846417,
+    "upper": 1.7865658577809966,
+    "se": 1.5472955664988106,
+    "p": 0.0069965017491254375
+   },
+   "D_AF": {
+    "est": -0.6972111553784862,
+    "lo": -2.9775343072155827,
+    "hi": 1.6656983178397513,
+    "upper": 1.2895639663567946,
+    "se": 1.2171843103955489,
+    "p": 0.0014992503748125937
+   },
+   "D_last": {
+    "est": 0.199203187250996,
+    "lo": -1.8372343957503323,
+    "hi": 2.379924745462591,
+    "upper": 2.0089088092076137,
+    "se": 1.0874295046959668,
+    "p": 0.006496751624187906
+   }
+  },
+  "HotpotQA": {
+   "n": 125,
+   "D_SA": {
+    "est": 2.9363636363636365,
+    "lo": -0.7617676767676763,
+    "hi": 6.890858585858581,
+    "upper": 6.043686868686868,
+    "se": 1.903809249365126,
+    "p": 0.4542728635682159
+   },
+   "D_AF": {
+    "est": 1.211111111111111,
+    "lo": -2.200277777777778,
+    "hi": 4.67833333333333,
+    "upper": 4.045,
+    "se": 1.724961584238254,
+    "p": 0.14492753623188406
+   },
+   "D_last": {
+    "est": -0.9222222222222222,
+    "lo": -3.0,
+    "hi": 1.1561111111111082,
+    "upper": 0.8,
+    "se": 1.0556264547656347,
+    "p": 0.0004997501249375312
+   }
+  },
+  "MuSiQue": {
+   "n": 126,
+   "D_SA": {
+    "est": -4.4472502805836145,
+    "lo": -9.566072430655764,
+    "hi": 0.4811507936507931,
+    "upper": -0.31831208914542275,
+    "se": 2.489197098893681,
+    "p": 0.0009995002498750624
+   },
+   "D_AF": {
+    "est": -2.590388007054674,
+    "lo": -5.974977954144621,
+    "hi": 0.6723985890652554,
+    "upper": 0.08873456790123424,
+    "se": 1.683101834065563,
+    "p": 0.0009995002498750624
+   },
+   "D_last": {
+    "est": 1.3117283950617282,
+    "lo": -2.314814814814815,
+    "hi": 5.191798941798941,
+    "upper": 4.618606701940035,
+    "se": 1.9144248822845813,
+    "p": 0.18490754622688654
+   }
+  },
+  "stored questions": {
+   "n": 127,
+   "D_SA": {
+    "est": -0.7048834804740315,
+    "lo": -5.581081484132666,
+    "hi": 3.953238089556985,
+    "upper": 3.0939811500835117,
+    "se": 2.360728515825128,
+    "p": 0.05647176411794103
+   },
+   "D_AF": {
+    "est": 0.5358705161854765,
+    "lo": -2.668963254593176,
+    "hi": 3.871391076115485,
+    "upper": 3.258967629046369,
+    "se": 1.6643534242565097,
+    "p": 0.07096451774112944
+   },
+   "D_last": {
+    "est": 1.2139107611548556,
+    "lo": -2.001312335958005,
+    "hi": 4.64895013123359,
+    "upper": 4.101049868766403,
+    "se": 1.7336251202894546,
+    "p": 0.14292853573213393
+   }
+  },
+  "new questions": {
+   "n": 124,
+   "D_SA": {
+    "est": -0.8369990224828933,
+    "lo": -4.646617383512544,
+    "hi": 3.304491487455196,
+    "upper": 2.399091723688497,
+    "se": 2.011732243800688,
+    "p": 0.033483258370814596
+   },
+   "D_AF": {
+    "est": -1.9601254480286738,
+    "lo": -5.409946236559139,
+    "hi": 1.5459789426523285,
+    "upper": 0.9867831541218628,
+    "se": 1.7846628141216192,
+    "p": 0.004997501249375313
+   },
+   "D_last": {
+    "est": -0.8400537634408604,
+    "lo": -3.3716957885304657,
+    "hi": 1.7923947132616476,
+    "upper": 1.254480286738351,
+    "se": 1.2552505148026776,
+    "p": 0.0009995002498750624
+   }
+  }
+ },
+ "by_dollars": {
+  "k": {
+   "SA": 4,
+   "AF": 7,
+   "last": 5
+  },
+  "accuracy": {
+   "SA": 68.31663246005874,
+   "AF": 69.02390438247012,
+   "last": 67.82078037058116
+  },
+  "all": {
+   "n": 251,
+   "D_SA": {
+    "est": 0.010060767032878533,
+    "lo": -2.954220994808644,
+    "hi": 2.987373737373735,
+    "upper": 2.561597046158799,
+    "se": 1.527574149287592,
+    "p": 0.025487256371814093
+   },
+   "D_AF": {
+    "est": -0.6972111553784862,
+    "lo": -2.9775343072155827,
+    "hi": 1.6656983178397513,
+    "upper": 1.2895639663567946,
+    "se": 1.2171843103955489,
+    "p": 0.0014992503748125937
+   },
+   "D_last": {
+    "est": 0.5059128565104659,
+    "lo": -1.441891165496743,
+    "hi": 2.562191709353063,
+    "upper": 2.2130525516979698,
+    "se": 1.0029495136642397,
+    "p": 0.0074962518740629685
+   }
+  },
+  "HotpotQA": {
+   "n": 125,
+   "D_SA": {
+    "est": 3.328282828282828,
+    "lo": -0.3884595959595957,
+    "hi": 7.059823232323229,
+    "upper": 6.539404040404041,
+    "se": 1.8892904951365985,
+    "p": 0.5462268865567217
+   },
+   "D_AF": {
+    "est": 1.211111111111111,
+    "lo": -2.200277777777778,
+    "hi": 4.67833333333333,
+    "upper": 4.045,
+    "se": 1.724961584238254,
+    "p": 0.14492753623188406
+   },
+   "D_last": {
+    "est": -0.9666666666666668,
+    "lo": -2.809880952380953,
+    "hi": 0.9771428571428518,
+    "upper": 0.6380952380952379,
+    "se": 0.9559956292598757,
+    "p": 0.0004997501249375312
+   }
+  },
+  "MuSiQue": {
+   "n": 126,
+   "D_SA": {
+    "est": -3.2818261984928654,
+    "lo": -8.43103655603656,
+    "hi": 1.5183932579765829,
+    "upper": 0.788650392817059,
+    "se": 2.443457487918981,
+    "p": 0.0034982508745627187
+   },
+   "D_AF": {
+    "est": -2.590388007054674,
+    "lo": -5.974977954144621,
+    "hi": 0.6723985890652554,
+    "upper": 0.08873456790123424,
+    "se": 1.683101834065563,
+    "p": 0.0009995002498750624
+   },
+   "D_last": {
+    "est": 1.9668052406147645,
+    "lo": -1.3794406651549505,
+    "hi": 5.615551776266062,
+    "upper": 5.089915595867976,
+    "se": 1.783427958534325,
+    "p": 0.2848575712143928
+   }
+  },
+  "stored questions": {
+   "n": 127,
+   "D_SA": {
+    "est": -0.2065934939950689,
+    "lo": -4.919321164399904,
+    "hi": 4.416810824783261,
+    "upper": 3.57420663326175,
+    "se": 2.3394786226065194,
+    "p": 0.07946026986506746
+   },
+   "D_AF": {
+    "est": 0.5358705161854765,
+    "lo": -2.668963254593176,
+    "hi": 3.871391076115485,
+    "upper": 3.258967629046369,
+    "se": 1.6643534242565097,
+    "p": 0.07096451774112944
+   },
+   "D_last": {
+    "est": 1.4701287339082614,
+    "lo": -1.5294963129608796,
+    "hi": 4.732260029996249,
+    "upper": 4.1511217347831515,
+    "se": 1.5931780296728955,
+    "p": 0.1634182908545727
+   }
+  },
+  "new questions": {
+   "n": 124,
+   "D_SA": {
+    "est": 0.23195666340827628,
+    "lo": -3.710950228087325,
+    "hi": 4.2065564923427825,
+    "upper": 3.4557775333985,
+    "se": 2.0079980042711414,
+    "p": 0.079960019990005
+   },
+   "D_AF": {
+    "est": -1.9601254480286738,
+    "lo": -5.409946236559139,
+    "hi": 1.5459789426523285,
+    "upper": 0.9867831541218628,
+    "se": 1.7846628141216192,
+    "p": 0.004997501249375313
+   },
+   "D_last": {
+    "est": -0.48163082437275984,
+    "lo": -2.8243407578085002,
+    "hi": 2.0081285202252945,
+    "upper": 1.5218573988735278,
+    "se": 1.1824294842051135,
+    "p": 0.0014992503748125937
+   }
+  }
+ },
+ "verdict": "A",
+ "p_non_superiority": 0.0069965017491254375,
+ "D_seed": {
+  "est": 36.90239043824701,
+  "lo": 32.96688247011952,
+  "hi": 40.93625498007968,
+  "upper": 40.2390438247012,
+  "se": 2.042565816592425,
+  "p": 1.0
+ },
+ "D_single": {
+  "est": 1.2616201859229752,
+  "lo": -1.5438247011952186,
+  "hi": 4.150066401062417,
+  "upper": 3.6022576361221783,
+  "se": 1.433269382273334,
+  "p": 0.11894052973513243
+ },
+ "stored_rungs": {
+  "L2-star n=4": {
+   "questions": 127,
+   "workflow": 66.83070866141733,
+   "rung": 66.92913385826772,
+   "difference": {
+    "est": -0.0984251968503937,
+    "lo": -5.9079724409448815,
+    "hi": 5.216535433070866,
+    "upper": 4.330708661417323,
+    "se": 2.824972513693363,
+    "p": 0.12843578210894552
+   }
+  },
+  "L2-star n=7": {
+   "questions": 127,
+   "workflow": 66.83070866141733,
+   "rung": 68.89763779527559,
+   "difference": {
+    "est": -2.0669291338582676,
+    "lo": -7.381889763779528,
+    "hi": 2.952755905511811,
+    "upper": 2.0669291338582676,
+    "se": 2.571396096345007,
+    "p": 0.0239880059970015
+   }
+  },
+  "L3p n=4": {
+   "questions": 127,
+   "workflow": 66.83070866141733,
+   "rung": 65.09448818897636,
+   "difference": {
+    "est": 1.736220472440945,
+    "lo": -2.791437007874016,
+    "hi": 6.37037401574803,
+    "upper": 5.535629921259842,
+    "se": 2.312986991258403,
+    "p": 0.28085957021489255
+   }
+  },
+  "L3p n=7": {
+   "questions": 127,
+   "workflow": 66.83070866141733,
+   "rung": 65.94094488188975,
+   "difference": {
+    "est": 0.889763779527559,
+    "lo": -3.9256889763779528,
+    "hi": 5.586712598425196,
+    "upper": 4.728346456692913,
+    "se": 2.389427734846769,
+    "p": 0.1794102948525737
+   }
+  },
+  "L4 n=4": {
+   "questions": 127,
+   "workflow": 66.83070866141733,
+   "rung": 65.94488188976378,
+   "difference": {
+    "est": 0.8858267716535433,
+    "lo": -4.118307086614173,
+    "hi": 5.874704724409446,
+    "upper": 5.012401574803149,
+    "se": 2.47658549270599,
+    "p": 0.18640679660169915
+   }
+  },
+  "L4 n=7": {
+   "questions": 127,
+   "workflow": 66.83070866141733,
+   "rung": 65.52755905511812,
+   "difference": {
+    "est": 1.3031496062992125,
+    "lo": -3.476574803149606,
+    "hi": 5.901968503937006,
+    "upper": 5.2637795275590555,
+    "se": 2.4311130708572284,
+    "p": 0.2318840579710145
+   }
+  }
+ },
+ "inside": {
+  "questions": 251,
+  "candidates": 66.2101593625498,
+  "workflow": 68.32669322709162,
+  "vote_in_code": 66.58366533864542,
+  "best_of_candidates": 71.61354581673307
+ },
+ "search": {
+  "rounds": 21,
+  "executions": 21000,
+  "usd_worker": 38.1556931,
+  "usd_designer": 2.3302,
+  "designer_calls": 22,
+  "calls_per_execution": 4.73647619047619,
+  "succeeded": 11,
+  "changes": 20,
+  "beyond_two_se": 2,
+  "mean_sd_of_a_pass": 1.595820846015077,
+  "rejected_replies": 2,
+  "validation": {
+   "selected": 70.25125628140702,
+   "seed": 26.40830414699761
+  },
+  "drop_to_test": {
+   "selected": 1.9245630543153993,
+   "seed": -5.015998641847009
+  },
+  "questions_for_a_vote_of_five": 14928.806068418047,
+  "trajectory": [
+   {
+    "round": 1,
+    "parent": null,
+    "mean": 26.40830414699761,
+    "sd": 2.7411500959968724,
+    "succeeded": null,
+    "calls": 0.992,
+    "usd": 0.4034174
+   },
+   {
+    "round": 2,
+    "parent": 1,
+    "mean": 64.52261306532662,
+    "sd": 1.997447931090634,
+    "succeeded": true,
+    "calls": 1.99,
+    "usd": 0.8005533
+   },
+   {
+    "round": 3,
+    "parent": 1,
+    "mean": 68.04020100502512,
+    "sd": 1.3577141795081715,
+    "succeeded": true,
+    "calls": 3.98,
+    "usd": 1.4656339
+   },
+   {
+    "round": 4,
+    "parent": 2,
+    "mean": 64.55628140703517,
+    "sd": 1.9413800740723715,
+    "succeeded": true,
+    "calls": 1.992,
+    "usd": 0.7639367
+   },
+   {
+    "round": 5,
+    "parent": 4,
+    "mean": 65.15979899497488,
+    "sd": 1.237152863798096,
+    "succeeded": true,
+    "calls": 1.992,
+    "usd": 0.7790479
+   },
+   {
+    "round": 6,
+    "parent": 5,
+    "mean": 65.8639662961271,
+    "sd": 1.567890958551742,
+    "succeeded": true,
+    "calls": 1.992,
+    "usd": 0.7388867
+   },
+   {
+    "round": 7,
+    "parent": 3,
+    "mean": 67.73869346733669,
+    "sd": 1.4389769912840567,
+    "succeeded": false,
+    "calls": 4.975,
+    "usd": 1.8537075
+   },
+   {
+    "round": 8,
+    "parent": 7,
+    "mean": 66.73366834170855,
+    "sd": 1.7188574247725699,
+    "succeeded": false,
+    "calls": 5.97,
+    "usd": 2.1617572
+   },
+   {
+    "round": 9,
+    "parent": 3,
+    "mean": 66.53266331658291,
+    "sd": 1.8667513186941425,
+    "succeeded": false,
+    "calls": 3.98,
+    "usd": 1.5462543
+   },
+   {
+    "round": 10,
+    "parent": 9,
+    "mean": 67.7067153951576,
+    "sd": 0.8746229124616235,
+    "succeeded": true,
+    "calls": 3.976,
+    "usd": 1.4993823
+   },
+   {
+    "round": 11,
+    "parent": 8,
+    "mean": 67.50368001624282,
+    "sd": 1.4846641040824973,
+    "succeeded": true,
+    "calls": 5.964,
+    "usd": 2.1754054
+   },
+   {
+    "round": 12,
+    "parent": 10,
+    "mean": 65.89462463834323,
+    "sd": 1.3700615207891609,
+    "succeeded": false,
+    "calls": 4.97,
+    "usd": 1.9745329
+   },
+   {
+    "round": 13,
+    "parent": 11,
+    "mean": 67.17070199482261,
+    "sd": 1.704478680511064,
+    "succeeded": false,
+    "calls": 6.951,
+    "usd": 3.0657185
+   },
+   {
+    "round": 14,
+    "parent": 7,
+    "mean": 67.73869346733669,
+    "sd": 2.7843005381296644,
+    "succeeded": false,
+    "calls": 4.975,
+    "usd": 1.7891688
+   },
+   {
+    "round": 15,
+    "parent": 14,
+    "mean": 68.74371859296483,
+    "sd": 1.0894212758130037,
+    "succeeded": true,
+    "calls": 5.97,
+    "usd": 2.1531638
+   },
+   {
+    "round": 16,
+    "parent": 15,
+    "mean": 67.53768844221105,
+    "sd": 1.210210510431387,
+    "succeeded": false,
+    "calls": 5.97,
+    "usd": 2.1922241
+   },
+   {
+    "round": 17,
+    "parent": 15,
+    "mean": 67.0037053956652,
+    "sd": 1.2056085821217448,
+    "succeeded": false,
+    "calls": 6.963,
+    "usd": 2.5760272
+   },
+   {
+    "round": 18,
+    "parent": 14,
+    "mean": 68.71021775544388,
+    "sd": 1.9368294163567525,
+    "succeeded": true,
+    "calls": 5.964,
+    "usd": 2.4612046
+   },
+   {
+    "round": 19,
+    "parent": 18,
+    "mean": 68.5427135678392,
+    "sd": 1.6892197300473957,
+    "succeeded": false,
+    "calls": 5.97,
+    "usd": 2.4408619
+   },
+   {
+    "round": 20,
+    "parent": 18,
+    "mean": 69.34742906451449,
+    "sd": 1.1495937079552883,
+    "succeeded": true,
+    "calls": 6.965,
+    "usd": 2.6481585
+   },
+   {
+    "round": 21,
+    "parent": 20,
+    "mean": 70.25125628140702,
+    "sd": 1.1459049498483806,
+    "succeeded": true,
+    "calls": 6.965,
+    "usd": 2.6666502
+   }
+  ]
+ },
+ "quality": {
+  "truncated": {
+   "workflow": [
+    0,
+    14282
+   ],
+   "seed": [
+    0,
+    2048
+   ],
+   "MV_AF": [
+    0,
+    2304
+   ],
+   "MV_last": [
+    0,
+    2304
+   ],
+   "MV_SA": [
+    0,
+    3072
+   ]
+  },
+  "raised": {
+   "workflow": 0,
+   "seed": 0
+  },
+  "no_answer": {
+   "MV_AF": 0,
+   "MV_last": 0
+  }
+ }
+}

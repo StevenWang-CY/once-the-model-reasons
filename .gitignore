@@ -1,0 +1,33 @@
+# run records, benchmark files and grader images (extracted or produced locally)
+outputs/
+
+# row caches and node grades written by the analysis
+analysis/cache/
+
+# markdown summaries that the analysis scripts write next to their JSON output
+results/*.md
+!results/README.md
+
+# secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# editors and operating system
+.DS_Store
+.idea/
+.vscode/
+
+# the manuscript and its LaTeX sources are not part of this repository
+paper/
+*.tex
+*.bib
+*.bst
+*.cls
+*.sty
